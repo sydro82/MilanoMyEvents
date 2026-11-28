@@ -40,6 +40,21 @@ h1{font-family:Fraunces,serif;font-weight:700;font-size:34px;margin:0;letter-spa
 .brand{display:flex;align-items:center;gap:12px}
 .brand img{width:44px;height:44px;border-radius:10px;flex:none}
 .seg.off{opacity:.35;pointer-events:none}
+.hsearch{flex:1;min-width:0;max-width:320px}
+.mcal-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:30;display:flex;align-items:flex-start;justify-content:center;padding:70px 16px 16px}
+.mcal-bg[hidden]{display:none}
+.mcal{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:14px;width:100%;max-width:340px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.mcal-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.mcal-h b{font-family:Fraunces,serif;font-size:18px;text-transform:capitalize}
+.mcal-h button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:16px}
+.mcal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
+.mcal-g .dn{font-size:10px;color:var(--muted);text-transform:uppercase;padding:4px 0}
+.mcal-g button{position:relative;border:0;background:none;color:var(--ink);font:inherit;font-size:14px;height:38px;border-radius:10px;cursor:pointer}
+.mcal-g button:disabled{color:var(--muted);opacity:.45;cursor:default}
+.mcal-g button.has::after{content:"";position:absolute;left:50%;bottom:5px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--c-concerti)}
+.mcal-g button.has:hover{background:var(--line)}
+.mcal-g button.tod{outline:2px solid var(--c-concerti)}
+.mcal-close{margin-top:10px;width:100%;border:1px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:7px;cursor:pointer;font:inherit}
 .iconbtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
 .iconbtn.on{background:var(--accent);color:var(--bg)}
 input[type=search][hidden]{display:none}
@@ -108,7 +123,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <header>
   <h1 class="brand"><img src="logo.png" alt="MME" width="44" height="44">Milano My Events</h1>
   <div class="sub">Concerti, ritrovi ed eventi unificati dalle tue fonti · aggiornato il <span id="upd"></span></div>
-  <div class="actions"><a class="propose" href="https://docs.google.com/forms/d/e/1FAIpQLSfFnA3kNeLXcWYXN6R-b5OzC9S1ODKIlm3F49-tJBzIdMUWrA/viewform" target="_blank" rel="noopener">＋ Proponi un evento o una fonte</a><button class="sharebtn" aria-label="Condividi" title="Condividi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button></div>
+  <div class="actions"><a class="propose" href="https://docs.google.com/forms/d/e/1FAIpQLSfFnA3kNeLXcWYXN6R-b5OzC9S1ODKIlm3F49-tJBzIdMUWrA/viewform" target="_blank" rel="noopener">＋ Proponi un evento o una fonte</a><button class="sharebtn" aria-label="Condividi" title="Condividi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button><button id="qbtn" class="sharebtn" aria-label="Cerca" title="Cerca"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button><input type="search" id="q" class="hsearch" placeholder="Cerca artista, luogo, titolo…" hidden></div>
 </header>
 <div class="wrap">
   <div class="stats" id="stats"></div>
@@ -119,8 +134,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
     <div class="seg" id="range">
       <button data-r="oggi">Oggi</button><button data-r="domani">Domani</button><button data-r="weekend">Weekend</button><button data-r="all" class="on">All</button>
     </div>
-    <button id="qbtn" class="iconbtn" aria-label="Cerca" title="Cerca"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
-    <input type="search" id="q" placeholder="Cerca artista, luogo, titolo…" hidden>
+    <button id="calbtn" class="iconbtn" aria-label="Vai a un giorno" title="Vai a un giorno"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></button>
   </div>
     <div class="lbl">Categoria</div><div class="chips" id="groups"></div>
   <details class="acc"><summary>Filtri avanzati <span id="advN"></span></summary>
@@ -141,6 +155,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
     </aside>
   </div>
 </div>
+<div class="mcal-bg" id="mcalbg" hidden><div class="mcal" role="dialog" aria-label="Scegli un giorno"><div class="mcal-h"><button id="mcp" aria-label="Mese precedente">‹</button><b id="mct"></b><button id="mcn" aria-label="Mese successivo">›</button></div><div class="mcal-g" id="mcg"></div><button class="mcal-close" id="mcx">Chiudi</button></div></div>
 <script>
 const DATA = __DATA__;
 const META = __META__;
@@ -272,6 +287,32 @@ document.querySelectorAll(".sharebtn").forEach(b=>b.onclick=async()=>{
   try{ if(navigator.share){await navigator.share(data);return;} }catch(e){ if(e&&e.name==="AbortError")return; }
   try{ await navigator.clipboard.writeText(SHARE_URL); toast("Link copiato"); }catch(e){ toast(SHARE_URL); }
 });
+
+let mcMonth=null;
+function eventDays(){const all=DATA.filter(match).filter(e=>!isLong(e));const d=occurrences(all,today,"9999-12-31");return d;}
+function drawMini(){
+  const days=eventDays();const [y,m]=mcMonth.split("-").map(Number);const first=new Date(y,m-1,1);
+  $("#mct").textContent=first.toLocaleDateString("it-IT",{month:"long",year:"numeric"});
+  let h=["lun","mar","mer","gio","ven","sab","dom"].map(d=>`<div class="dn">${d}</div>`).join("");
+  const lead=(first.getDay()+6)%7; for(let i=0;i<lead;i++) h+="<span></span>";
+  const n=new Date(y,m,0).getDate();
+  for(let d=1;d<=n;d++){const k=mcMonth+"-"+String(d).padStart(2,"0");const has=!!days[k];
+    h+=`<button data-k="${k}" class="${has?"has":""}${k===today?" tod":""}" ${has?"":"disabled"}>${d}</button>`;}
+  $("#mcg").innerHTML=h;
+  $("#mcp").disabled = mcMonth<=today.slice(0,7);
+}
+function openMini(){mcMonth=today.slice(0,7);drawMini();$("#mcalbg").hidden=false;}
+function closeMini(){$("#mcalbg").hidden=true;}
+$("#calbtn").onclick=openMini;
+$("#mcx").onclick=closeMini;
+$("#mcalbg").addEventListener("click",e=>{if(e.target.id==="mcalbg")closeMini();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#mcalbg").hidden)closeMini();});
+$("#mcp").onclick=()=>{const [y,m]=mcMonth.split("-").map(Number);mcMonth=iso(new Date(y,m-2,1)).slice(0,7);drawMini();};
+$("#mcn").onclick=()=>{const [y,m]=mcMonth.split("-").map(Number);mcMonth=iso(new Date(y,m,1)).slice(0,7);drawMini();};
+$("#mcg").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(!b||b.disabled)return;const k=b.dataset.k;closeMini();
+  st.view="agenda";document.querySelectorAll("#view button").forEach(x=>x.classList.toggle("on",x.dataset.v==="agenda"));
+  const [f,tt]=rangeBounds(); if(k<f||k>tt){st.range="all";document.querySelectorAll("#range button").forEach(x=>x.classList.toggle("on",x.dataset.r==="all"));}
+  render();const a=document.getElementById("d-"+k);if(a)a.scrollIntoView({behavior:"smooth",block:"start"});});
 $("#q").oninput=e=>{st.q=e.target.value.trim();render();};
 $("#qbtn").onclick=()=>{const q=$("#q");const show=q.hidden;q.hidden=!show;$("#qbtn").classList.toggle("on",show);
   if(show){q.focus();}else{q.value="";if(st.q){st.q="";render();}}};
