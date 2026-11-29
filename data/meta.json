@@ -1,6 +1,6 @@
 {
- "snapshot": "2026-11-29",
- "updated": "29 novembre 2026, 15:36",
+ "snapshot": "2026-11-30",
+ "updated": "30 novembre 2026, 00:25",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -53,8 +53,14 @@
   {
    "name": "Triennale Milano",
    "url": "https://triennale.org/en/program",
-   "status": "Parziale · serve il browser",
-   "cls": "warn"
+   "status": "OK · 17",
+   "cls": "ok"
+  },
+  {
+   "name": "BookCity Milano",
+   "url": "https://www.bookcitymilano.it/eventi",
+   "status": "Manuale · edizione 2026 conclusa",
+   "cls": "ok"
   },
   {
    "name": "Milano da Scrocco",

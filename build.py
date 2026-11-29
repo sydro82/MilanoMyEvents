@@ -28,7 +28,8 @@ SOURCES = {
     "parteciprato-newsletter":   ("ParteciPrato (newsletter)", "Altro", False),
     "teatro-carcano":            ("Teatro Carcano", "Teatro", False),
     "manuali-vari":              ("Instagram (manuale)", "Altro", False),
-    "triennale":                 ("Triennale Milano", "Altro", False),
+    "triennale":                 ("Triennale Milano", "Altro", True),
+    "bookcity":                  ("BookCity Milano", "Altro", False),
     "proposte":                  ("Proposte dal modulo", "Altro", False),
 }
 CAT_GROUP = {"Cinema": "Cinema", "Corso": "Corsi", "Teatro": "Teatro", "Stand-up": "Teatro"}
