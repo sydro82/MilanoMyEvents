@@ -1,6 +1,6 @@
 {
- "snapshot": "2026-11-28",
- "updated": "28 novembre 2026, 16:45",
+ "snapshot": "2026-11-29",
+ "updated": "29 novembre 2026, 15:36",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -49,6 +49,12 @@
    "url": "https://www.teatrocarcano.com/",
    "status": "Manuale · link singoli",
    "cls": "ok"
+  },
+  {
+   "name": "Triennale Milano",
+   "url": "https://triennale.org/en/program",
+   "status": "Parziale · serve il browser",
+   "cls": "warn"
   },
   {
    "name": "Milano da Scrocco",
