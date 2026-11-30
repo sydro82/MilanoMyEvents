@@ -180,14 +180,14 @@
   "cat": "Cinema"
  },
  {
-  "title": "KONG JAM 空 > Cinemusic",
+  "title": "BEATLES NIGHT!",
   "start": "2026-12-09",
   "end": "2026-12-09",
-  "time": "21:30",
+  "time": "21:00",
   "end_time": "23:30",
   "venue": "Corte dei Miracoli, via Mortara 4",
   "price": "5€",
-  "url": "https://www.latigredicarta.it/corte_dei_miracoli/evento/kong-jam-%e7%a9%ba/",
+  "url": "https://www.latigredicarta.it/corte_dei_miracoli/evento/beatles-night/",
   "note": "",
   "cat": "Concerto"
  },
@@ -356,18 +356,6 @@
   "venue": "Corte dei Miracoli, via Mortara 4",
   "price": "5€",
   "url": "https://www.latigredicarta.it/corte_dei_miracoli/evento/jam-natalizia-ke-delizia/",
-  "note": "",
-  "cat": "Concerto"
- },
- {
-  "title": "BEATLES NIGHT!",
-  "start": "2027-01-14",
-  "end": "2027-01-14",
-  "time": "21:00",
-  "end_time": "23:30",
-  "venue": "Corte dei Miracoli, via Mortara 4",
-  "price": "5€",
-  "url": "https://www.latigredicarta.it/corte_dei_miracoli/evento/beatles-night/",
   "note": "",
   "cat": "Concerto"
  }

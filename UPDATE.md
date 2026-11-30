@@ -35,6 +35,8 @@ La pagina è generata da `build.py` a partire da `template.html`, `data/meta.jso
 
 ## Fonti automatiche
 
+Se WebFetch non è disponibile o non è autorizzato in questa esecuzione, leggi le stesse pagine con il **browser integrato** (`navigate` + `get_page_text`) prima di dichiarare la fonte in errore.
+
 | File | Fonte | Come leggerla |
 |---|---|---|
 | `corte-dei-miracoli` | https://www.latigredicarta.it/corte_dei_miracoli/calendario/ | WebFetch. venue `Corte dei Miracoli, via Mortara 4`. cat: Concerto per jam/concerti, Cinema per proiezioni/cineforum, Incontro per letture/incontri. |
