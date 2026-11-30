@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-11-30",
- "updated": "30 novembre 2026, 15:24",
+ "updated": "30 novembre 2026, 17:42",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -60,6 +60,24 @@
    "name": "BookCity Milano",
    "url": "https://www.bookcitymilano.it/eventi",
    "status": "Manuale · edizione 2026 conclusa",
+   "cls": "ok"
+  },
+  {
+   "name": "BAM – Biblioteca degli Alberi",
+   "url": "https://bam.milano.it/programma/",
+   "status": "OK · nessun evento in inverno",
+   "cls": "ok"
+  },
+  {
+   "name": "Volontari per Milano",
+   "url": "https://volontariato.comune.milano.it/eventi/volontari-per-milano",
+   "status": "OK · 16 continuativi",
+   "cls": "ok"
+  },
+  {
+   "name": "Biblioteche di Milano",
+   "url": "https://milano.biblioteche.it/events",
+   "status": "OK · 163",
    "cls": "ok"
   },
   {

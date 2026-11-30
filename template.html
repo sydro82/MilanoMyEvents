@@ -162,7 +162,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <script>
 const DATA = __DATA__;
 const META = __META__;
-const GROUP_COL = {"Concerti":"var(--c-concerti)","Better":"var(--c-bt)","Teatro":"#be185d","Cinema":"#4f46e5","Corsi":"#a16207","Bambini":"#2563eb","Gratis":"#15803d","Altro":"var(--c-altro)"};
+const GROUP_COL = {"Concerti":"var(--c-concerti)","Better":"var(--c-bt)","Teatro":"#be185d","Cinema":"#4f46e5","Corsi":"#a16207","Volontariato":"#db2777","Bambini":"#2563eb","Gratis":"#15803d","Altro":"var(--c-altro)"};
 const LONG_DAYS = 7;
 const st = {view:"agenda", range:"all", q:"", kids:"", groups:new Set(), cats:new Set(), srcs:new Set(), month:null};
 const $ = s => document.querySelector(s);
@@ -238,8 +238,9 @@ function occurrences(list, from, to){
 function renderAgenda(short){
   const [from,to]=rangeBounds(); const days=occurrences(short,from,to);
   const keys=Object.keys(days).sort();
-  if(!keys.length) return `<div class="empty">Nessun evento con questi filtri.</div>`;
-  return keys.map((k,i)=>`<div class="anchor" id="d-${k}"></div><div class="day${k===today?" today":""}">${fmtD(k,{weekday:"long",day:"numeric",month:"long"})}<span class="dnav"><button class="dcal" data-cal="${k}" aria-label="Vai a un giorno" title="Vai a un giorno"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></button><button data-go="${keys[i-1]||""}" ${i?"":"disabled"} aria-label="Giorno precedente">‹</button><button data-go="${keys[i+1]||""}" ${i<keys.length-1?"":"disabled"} aria-label="Giorno successivo">›</button></span></div>`+days[k].map(evCard).join("")).join("");
+  const volHint = st.groups.has("Volontariato") ? `<div class="empty" style="padding:12px 0">Le opportunità di volontariato continuativo sono nel riquadro <b>In corso</b>${window.innerWidth<860?" qui sotto":" a destra"}.</div>` : "";
+  if(!keys.length) return volHint || `<div class="empty">Nessun evento con questi filtri.</div>`;
+  return volHint + keys.map((k,i)=>`<div class="anchor" id="d-${k}"></div><div class="day${k===today?" today":""}">${fmtD(k,{weekday:"long",day:"numeric",month:"long"})}<span class="dnav"><button class="dcal" data-cal="${k}" aria-label="Vai a un giorno" title="Vai a un giorno"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></button><button data-go="${keys[i-1]||""}" ${i?"":"disabled"} aria-label="Giorno precedente">‹</button><button data-go="${keys[i+1]||""}" ${i<keys.length-1?"":"disabled"} aria-label="Giorno successivo">›</button></span></div>`+days[k].map(evCard).join("")).join("");
 }
 function renderMonth(short){
   const [y,m]=st.month.split("-").map(Number); const first=new Date(y,m-1,1);
@@ -257,7 +258,7 @@ function renderMonth(short){
 function render(){
   const all=DATA.filter(match);
   const short=all.filter(e=>!isLong(e)), long=all.filter(isLong);
-  chipRow($("#groups"),"groups",["Better","Concerti","Teatro","Cinema","Corsi","Bambini","Gratis","Altro"],g=>GROUP_COL[g]);
+  chipRow($("#groups"),"groups",["Better","Concerti","Teatro","Cinema","Corsi","Volontariato","Bambini","Gratis","Altro"],g=>GROUP_COL[g]);
   chipRow($("#cats"),"cats",[...new Set(DATA.map(e=>e.cat))].sort());
   chipRow($("#srcs"),"srcs",[...new Set(DATA.map(e=>e.source))]);
   const [from,to]=rangeBounds(); const inRange=short.filter(e=>e.start<=to&&e.end>=from);

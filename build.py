@@ -30,9 +30,12 @@ SOURCES = {
     "manuali-vari":              ("Instagram (manuale)", "Altro", False),
     "triennale":                 ("Triennale Milano", "Altro", True),
     "bookcity":                  ("BookCity Milano", "Altro", False),
+    "biblioteche-milano":        ("Biblioteche di Milano", "Altro", True),
+    "volontari-per-milano":      ("Volontari per Milano", "Volontariato", True),
+    "bam":                       ("BAM – Biblioteca degli Alberi", "Altro", True),
     "proposte":                  ("Proposte dal modulo", "Altro", False),
 }
-CAT_GROUP = {"Cinema": "Cinema", "Corso": "Corsi", "Teatro": "Teatro", "Stand-up": "Teatro"}
+CAT_GROUP = {"Cinema": "Cinema", "Corso": "Corsi", "Teatro": "Teatro", "Stand-up": "Teatro", "Volontariato": "Volontariato"}
 
 KIDS_PER = ["in una goccia", "benvenuta catastrofe", "il senno tra le rime", "teatro ragazzi", "per bambini", "laboratorio per bambini"]
 KIDS_ADATTO = ["villaggio delle meraviglie", "villa litta", "nativitas", "artigiano in fiera", "milano al duomo", "brueghel",
