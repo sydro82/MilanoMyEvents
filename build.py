@@ -33,6 +33,7 @@ SOURCES = {
     "biblioteche-milano":        ("Biblioteche di Milano", "Altro", True),
     "volontari-per-milano":      ("Volontari per Milano", "Volontariato", True),
     "bam":                       ("BAM – Biblioteca degli Alberi", "Altro", True),
+    "natale-solidale":           ("Natale solidale (manuale)", "Altro", False),
     "proposte":                  ("Proposte dal modulo", "Altro", False),
 }
 CAT_GROUP = {"Cinema": "Cinema", "Corso": "Corsi", "Teatro": "Teatro", "Stand-up": "Teatro", "Volontariato": "Volontariato"}

@@ -1,6 +1,6 @@
 {
- "snapshot": "2026-11-30",
- "updated": "30 novembre 2026, 17:42",
+ "snapshot": "2026-12-01",
+ "updated": "1 dicembre 2026, 16:51",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -72,6 +72,12 @@
    "name": "Volontari per Milano",
    "url": "https://volontariato.comune.milano.it/eventi/volontari-per-milano",
    "status": "OK · 16 continuativi",
+   "cls": "ok"
+  },
+  {
+   "name": "Natale solidale (manuale)",
+   "url": "https://www.ilgiorno.it/cosa-fare/dove-comprare-regali-solidali-per-natale-tra-temporary-shop-e-acquisti-online-6c2122ca",
+   "status": "Manuale · 7",
    "cls": "ok"
   },
   {

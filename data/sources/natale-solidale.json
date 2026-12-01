@@ -1,0 +1,86 @@
+[
+ {
+  "title": "ActionAid Christmas Market – regali solidali",
+  "start": "2026-12-01",
+  "end": "2026-12-18",
+  "time": "10:00",
+  "end_time": "18:00",
+  "venue": "Sede ActionAid, via Carlo Tenca 14",
+  "price": "",
+  "url": "https://www.regaliperunsogno.it/",
+  "note": "Lun–ven 10–18 · panettoni, dolci, cosmetici e regali artigianali a sostegno dei diritti dei bambini · porta il volantino e ricevi un omaggio",
+  "cat": "Mercatino"
+ },
+ {
+  "title": "Banco di Garabombo – mercato etico di Natale",
+  "start": "2026-10-31",
+  "end": "2027-01-10",
+  "time": "09:00",
+  "end_time": "20:00",
+  "venue": "Parcheggio M1 Pagano, accesso da via del Burchiello",
+  "price": "",
+  "url": "https://www.ilgiorno.it/milano/cosa-fare/mercatini-novembre-2026-szagydwd",
+  "note": "Tutti i giorni 9–20 · commercio equo e solidale (Giuste Terre, Radio Popolare, Librerie in Piazza)",
+  "cat": "Mercatino"
+ },
+ {
+  "title": "Negozio di Natale di Emergency",
+  "start": "2026-11-22",
+  "end": "2026-12-23",
+  "time": "11:00",
+  "end_time": "19:30",
+  "venue": "Casa Emergency, via Santa Croce 19",
+  "price": "",
+  "url": "https://www.ilgiorno.it/cosa-fare/dove-comprare-regali-solidali-per-natale-tra-temporary-shop-e-acquisti-online-6c2122ca",
+  "note": "Tutti i giorni 11–19:30 · regali solidali",
+  "cat": "Mercatino"
+ },
+ {
+  "title": "Boutique dei Nasi Rossi – Associazione Veronica Sacchi",
+  "start": "2026-12-01",
+  "end": "2026-12-24",
+  "time": "10:30",
+  "end_time": "19:30",
+  "venue": "Via Don Guanella 11, interno 2-4",
+  "price": "",
+  "url": "https://www.ilgiorno.it/cosa-fare/dove-comprare-regali-solidali-per-natale-tra-temporary-shop-e-acquisti-online-6c2122ca",
+  "note": "Tutti i giorni 10:30–19:30 · regali solidali",
+  "cat": "Mercatino"
+ },
+ {
+  "title": "Banchetto solidale Fondazione Theodora",
+  "start": "2026-12-08",
+  "end": "2026-12-08",
+  "time": "16:00",
+  "end_time": "18:00",
+  "venue": "Teatro Franco Parenti, via Pier Lombardo 14 (foyer)",
+  "price": "",
+  "url": "https://www.ilgiorno.it/cosa-fare/dove-comprare-regali-solidali-per-natale-tra-temporary-shop-e-acquisti-online-6c2122ca",
+  "note": "Regali solidali per i bambini in ospedale",
+  "cat": "Mercatino"
+ },
+ {
+  "title": "Banchetto solidale Fondazione Theodora",
+  "start": "2026-12-14",
+  "end": "2026-12-14",
+  "time": "09:00",
+  "end_time": "16:30",
+  "venue": "Istituto Nazionale dei Tumori, via Venezian 1 (atrio)",
+  "price": "",
+  "url": "https://www.ilgiorno.it/cosa-fare/dove-comprare-regali-solidali-per-natale-tra-temporary-shop-e-acquisti-online-6c2122ca",
+  "note": "Regali solidali per i bambini in ospedale",
+  "cat": "Mercatino"
+ },
+ {
+  "title": "Banchetto solidale Fondazione Theodora",
+  "start": "2026-12-15",
+  "end": "2026-12-15",
+  "time": "09:00",
+  "end_time": "16:30",
+  "venue": "Istituto Neurologico Carlo Besta, via Celoria 11 (atrio)",
+  "price": "",
+  "url": "https://www.ilgiorno.it/cosa-fare/dove-comprare-regali-solidali-per-natale-tra-temporary-shop-e-acquisti-online-6c2122ca",
+  "note": "Regali solidali per i bambini in ospedale",
+  "cat": "Mercatino"
+ }
+]
