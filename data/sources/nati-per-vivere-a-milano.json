@@ -1,1 +1,74 @@
-[]
+[
+ {
+  "title": "KO=GHEI – mostra di alto artigianato giapponese",
+  "start": "2026-12-01",
+  "end": "2026-12-08",
+  "time": "10:30",
+  "end_time": "20:00",
+  "venue": "ADI Design Museum, piazza Compasso d'Oro 1",
+  "price": "Ingresso gratuito senza prenotazione",
+  "url": "https://www.instagram.com/natipervivereamilano/reel/DgcGEyRR_JT/",
+  "note": "1/12 10:30–18; 2, 3 e 5–8/12 10:30–20; chiuso il 4/12. Dal post Instagram del 02/12",
+  "cat": "Mostra"
+ },
+ {
+  "title": "Mercatini di Natale in Duomo",
+  "start": "2026-12-01",
+  "end": "2027-01-06",
+  "time": "09:00",
+  "end_time": "21:00",
+  "venue": "Piazza Duomo",
+  "price": "Ingresso libero",
+  "url": "https://www.instagram.com/natipervivereamilano/reel/Dgagyq1RF04/",
+  "note": "78 bancarelle; casetta di Babbo Natale e presepe. Dal post Instagram del 01/12",
+  "cat": "Mercatino"
+ },
+ {
+  "title": "Accensione albero di Natale – Galleria Vittorio Emanuele",
+  "start": "2026-12-03",
+  "end": "2026-12-03",
+  "time": "17:00",
+  "end_time": "18:00",
+  "venue": "Galleria Vittorio Emanuele II",
+  "price": "",
+  "url": "https://www.instagram.com/natipervivereamilano/reel/DgPXduHxGul/",
+  "note": "Orario indicativo tra le 17 e le 18, può variare. Dal post Instagram del 27/11",
+  "cat": "Festa"
+ },
+ {
+  "title": "Accensione albero di Natale – Piazza Duomo",
+  "start": "2026-12-04",
+  "end": "2026-12-04",
+  "time": "17:00",
+  "end_time": "",
+  "venue": "Piazza Duomo",
+  "price": "",
+  "url": "https://www.instagram.com/natipervivereamilano/reel/DgFd8saR9Xw/",
+  "note": "Dal post Instagram del 23/11",
+  "cat": "Festa"
+ },
+ {
+  "title": "Accensione albero di Natale Harry Potter – Piazza della Scala",
+  "start": "2026-12-05",
+  "end": "2026-12-05",
+  "time": "17:00",
+  "end_time": "18:00",
+  "venue": "Piazza della Scala",
+  "price": "",
+  "url": "https://www.instagram.com/natipervivereamilano/reel/DgPXduHxGul/",
+  "note": "Orario indicativo tra le 17 e le 18, può variare. Dal post Instagram del 27/11",
+  "cat": "Festa"
+ },
+ {
+  "title": "Accensione albero di Natale – Piazza San Babila",
+  "start": "2026-12-06",
+  "end": "2026-12-06",
+  "time": "17:00",
+  "end_time": "18:00",
+  "venue": "Piazza San Babila",
+  "price": "",
+  "url": "https://www.instagram.com/natipervivereamilano/reel/DgPXduHxGul/",
+  "note": "Orario indicativo tra le 17 e le 18, può variare. Dal post Instagram del 27/11",
+  "cat": "Festa"
+ }
+]

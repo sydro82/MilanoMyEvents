@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-02",
- "updated": "2 dicembre 2026, 18:15",
+ "updated": "2 dicembre 2026, 18:17",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -107,8 +107,8 @@
   {
    "name": "Nati per vivere a Milano (IG)",
    "url": "https://www.instagram.com/natipervivereamilano/",
-   "status": "In attesa · primo giro col Mac acceso",
-   "cls": "ko"
+   "status": "OK · 6",
+   "cls": "ok"
   }
  ]
 }
