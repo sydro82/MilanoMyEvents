@@ -35,6 +35,7 @@ SOURCES = {
     "bam":                       ("BAM – Biblioteca degli Alberi", "Altro", True),
     "natale-solidale":           ("Natale solidale (manuale)", "Altro", False),
     "nati-per-vivere-a-milano":  ("Nati per vivere a Milano (IG)", "Altro", True),
+    "dice":                      ("DICE (< 20 €)", "Altro", True),
     "proposte":                  ("Proposte dal modulo", "Altro", False),
 }
 CAT_GROUP = {"Cinema": "Cinema", "Corso": "Corsi", "Teatro": "Teatro", "Stand-up": "Teatro", "Volontariato": "Volontariato"}

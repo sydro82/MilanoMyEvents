@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-02",
- "updated": "2 dicembre 2026, 18:17",
+ "updated": "2 dicembre 2026, 18:21",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -108,6 +108,12 @@
    "name": "Nati per vivere a Milano (IG)",
    "url": "https://www.instagram.com/natipervivereamilano/",
    "status": "OK · 6",
+   "cls": "ok"
+  },
+  {
+   "name": "DICE (< 20 €)",
+   "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
+   "status": "OK · 140",
    "cls": "ok"
   }
  ]
