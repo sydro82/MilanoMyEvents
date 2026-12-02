@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-02",
- "updated": "2 dicembre 2026, 10:52",
+ "updated": "2 dicembre 2026, 11:05",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -27,7 +27,7 @@
    "cls": "ok"
   },
   {
-   "name": "Better Together (Instagram)",
+   "name": "Better Together (IG)",
    "url": "https://www.instagram.com/better.together.space/",
    "status": "OK · 7",
    "cls": "ok"
@@ -103,12 +103,6 @@
    "url": "https://mailchi.mp/26b169cc6c44/bnewsletter_parteciprato-12758817",
    "status": "Manuale · newsletter",
    "cls": "ok"
-  },
-  {
-   "name": "MilanoToday",
-   "url": "https://www.milanotoday.it/eventi/tipo/concerti~corsi~mostre~sport~teatri/",
-   "status": "Bloccato (403)",
-   "cls": "ko"
   }
  ]
 }

@@ -20,7 +20,7 @@ SOURCES = {
     "biko":                      ("Biko", "Concerti", True),
     "nidaba":                    ("Nidaba", "Concerti", True),
     "better-together-sito":      ("Better Together (sito)", "Better", True),
-    "better-together-instagram": ("Better Together (Instagram)", "Better", True),
+    "better-together-instagram": ("Better Together (IG)", "Better", True),
     "milano-da-scrocco":         ("Milano da Scrocco", "Altro", True),
     "teatri-possibili":          ("Teatri Possibili", "Altro", True),
     "planetario":                ("Planetario", "Altro", True),

@@ -52,7 +52,7 @@ Se WebFetch non è disponibile o non è autorizzato in questa esecuzione, leggi 
 | `bam` | https://bam.milano.it/programma/ | WebFetch o browser. Eventi gratuiti della Biblioteca degli Alberi; d'inverno spesso "Nessun evento disponibile" → file vuoto `[]`. venue `BAM – Biblioteca degli Alberi, via De Castillia`, price `Gratuito`. |
 | `planetario` | https://booking.lofficina.eu/Sito/Default.aspx?partner=PLAN | WebFetch. title `Planetario · <titolo>`, venue `Civico Planetario Ulrico Hoepli, corso Venezia 57`, cat Planetario, url = link Acquisto.aspx dell'evento, note `Prenotazione online su LOfficina`. |
 
-MilanoToday (https://www.milanotoday.it/eventi/…) blocca le letture automatiche (403): non riprovare.
+MilanoToday è stata rimossa dalle fonti (bloccata, 403): non aggiungerla.
 
 ## Proposte dal modulo
 
