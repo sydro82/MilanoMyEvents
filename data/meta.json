@@ -1,17 +1,17 @@
 {
- "snapshot": "2026-12-01",
- "updated": "1 dicembre 2026, 16:51",
+ "snapshot": "2026-12-02",
+ "updated": "2 dicembre 2026, 10:52",
  "sources": [
   {
    "name": "Corte dei Miracoli",
    "url": "https://www.latigredicarta.it/corte_dei_miracoli/calendario/",
-   "status": "OK · 30",
+   "status": "OK · 24",
    "cls": "ok"
   },
   {
    "name": "Biko",
    "url": "https://www.bikoclub.net/",
-   "status": "OK · 18",
+   "status": "OK · 16",
    "cls": "ok"
   },
   {
@@ -23,7 +23,7 @@
   {
    "name": "Better Together (sito)",
    "url": "https://www.bettertogetherspace.it/#ritrovi",
-   "status": "OK · 16",
+   "status": "OK · 14",
    "cls": "ok"
   },
   {
@@ -41,7 +41,7 @@
   {
    "name": "Planetario",
    "url": "https://booking.lofficina.eu/Sito/Default.aspx?partner=PLAN",
-   "status": "OK · 69",
+   "status": "OK · 65",
    "cls": "ok"
   },
   {
@@ -53,7 +53,7 @@
   {
    "name": "Triennale Milano",
    "url": "https://triennale.org/en/program",
-   "status": "OK · 17",
+   "status": "OK · 19",
    "cls": "ok"
   },
   {
@@ -71,7 +71,7 @@
   {
    "name": "Volontari per Milano",
    "url": "https://volontariato.comune.milano.it/eventi/volontari-per-milano",
-   "status": "OK · 16 continuativi",
+   "status": "OK · 15 continuativi",
    "cls": "ok"
   },
   {
@@ -83,13 +83,13 @@
   {
    "name": "Biblioteche di Milano",
    "url": "https://milano.biblioteche.it/events",
-   "status": "OK · 163",
+   "status": "OK · 156",
    "cls": "ok"
   },
   {
    "name": "Milano da Scrocco",
    "url": "https://www.milanodascrocco.com/eventi.php",
-   "status": "OK · 34",
+   "status": "OK · 35",
    "cls": "ok"
   },
   {

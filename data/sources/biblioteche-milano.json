@@ -1,29 +1,5 @@
 [
  {
-  "title": "Pc e web per tutti",
-  "start": "2026-11-30",
-  "end": "2026-11-30",
-  "time": "10:00",
-  "end_time": "12:30",
-  "venue": "Biblioteca Sormani",
-  "price": "Gratuito",
-  "url": "https://milano.biblioteche.it/library/sormani/calendario/pc-e-web-per-tutti-3/",
-  "note": "Biblioteche di Milano · Digitale - Nuove tecnologie; CORSI - LABORATORI",
-  "cat": "Corso"
- },
- {
-  "title": "Introduzione alla lingua araba",
-  "start": "2026-11-30",
-  "end": "2026-11-30",
-  "time": "16:00",
-  "end_time": "18:00",
-  "venue": "Biblioteca Calvairate",
-  "price": "",
-  "url": "https://milano.biblioteche.it/library/calvairate/calendario/introduzione-alla-lingua-araba/",
-  "note": "Biblioteche di Milano · CORSI - LABORATORI",
-  "cat": "Corso"
- },
- {
   "title": "Frammenti di portfolio",
   "start": "2026-11-30",
   "end": "2026-12-11",
@@ -71,66 +47,6 @@
   "note": "Biblioteche di Milano · Bambini - Ragazzi; CORSI - LABORATORI",
   "cat": "Corso",
   "kids": "per"
- },
- {
-  "title": "TEATRO DIETRO L’ANGOLO 26-27 Secondo incontro",
-  "start": "2026-11-30",
-  "end": "2026-11-30",
-  "time": "18:00",
-  "end_time": "",
-  "venue": "Biblioteca Crescenzago",
-  "price": "Gratuito",
-  "url": "https://milano.biblioteche.it/library/crescenzago/eventi/teatro-dietro-l-angolo-26-27-secondo-incontro/",
-  "note": "Biblioteche di Milano · INCONTRI - CONFERENZE - DIBATTITI",
-  "cat": "Incontro"
- },
- {
-  "title": "Corso di taiji",
-  "start": "2026-12-01",
-  "end": "2026-12-01",
-  "time": "09:00",
-  "end_time": "11:00",
-  "venue": "Biblioteca Parco Sempione",
-  "price": "Gratuito",
-  "url": "https://milano.biblioteche.it/library/parco/eventi/corso-di-taiji-46/",
-  "note": "Biblioteche di Milano · Biblioteca diffusa; CORSI - LABORATORI",
-  "cat": "Corso"
- },
- {
-  "title": "Disostruzione pediatrica",
-  "start": "2026-12-01",
-  "end": "2026-12-01",
-  "time": "09:30",
-  "end_time": "12:00",
-  "venue": "Biblioteca Villapizzone",
-  "price": "Gratuito",
-  "url": "https://milano.biblioteche.it/library/villapizzone/eventi/disostruzione-pediatrica/",
-  "note": "Biblioteche di Milano · CORSI - LABORATORI",
-  "cat": "Corso"
- },
- {
-  "title": "Corso di scacchi",
-  "start": "2026-12-01",
-  "end": "2026-12-01",
-  "time": "17:00",
-  "end_time": "18:00",
-  "venue": "Biblioteca Calvairate",
-  "price": "",
-  "url": "https://milano.biblioteche.it/library/calvairate/calendario/corso-di-scacchi/",
-  "note": "Biblioteche di Milano · CORSI - LABORATORI; GIOCHI",
-  "cat": "Corso"
- },
- {
-  "title": "La ricerca del benessere interiore- quarto incontro",
-  "start": "2026-12-01",
-  "end": "2026-12-01",
-  "time": "20:30",
-  "end_time": "22:30",
-  "venue": "Biblioteca Crescenzago",
-  "price": "Gratuito",
-  "url": "https://milano.biblioteche.it/library/crescenzago/eventi/la-ricerca-del-benessere-interiore-quarto-incontro/",
-  "note": "Biblioteche di Milano · INCONTRI - CONFERENZE - DIBATTITI",
-  "cat": "Incontro"
  },
  {
   "title": "Pausa mindful 2026/27",
