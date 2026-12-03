@@ -193,7 +193,7 @@ function chipRow(el, key, values, colorFn){
   el.innerHTML = "";
   values.forEach(v=>{
     const b=document.createElement("button"); b.className="chip"+(st[key].has(v)?" on":"");
-    b.innerHTML=(v==="Preferiti"&&key==="groups"?`<span style="color:#eab308;font-size:13px;line-height:1">★</span>`:colorFn?`<span class="dot" style="background:${colorFn(v)}"></span>`:"")+esc(v);
+    b.innerHTML=(v==="Preferiti"&&key==="groups"?`<span style="color:#eab308;font-size:12px;line-height:1;margin-right:5px">★</span>`:colorFn?`<span class="dot" style="background:${colorFn(v)}"></span>`:"")+esc(v);
     b.onclick=()=>{st[key].has(v)?st[key].delete(v):st[key].add(v);render();};
     el.appendChild(b);
   });
