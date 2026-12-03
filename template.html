@@ -147,7 +147,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
     </div>
     <button id="calbtn" class="iconbtn" aria-label="Vai a un giorno" title="Vai a un giorno"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></button>
   </div>
-    <div class="lbl">Categoria</div><div class="chips" id="groups"></div>
+    <div class="lbl">Tag categorie</div><div class="chips" id="groups"></div>
   <details class="acc"><summary>Filtri avanzati <span id="advN"></span></summary>
     <div class="lbl">Tipo</div><div class="chips" id="cats"></div>
     <div class="lbl">Fonte</div><div class="chips" id="srcs"></div>
@@ -193,7 +193,7 @@ function chipRow(el, key, values, colorFn){
   el.innerHTML = "";
   values.forEach(v=>{
     const b=document.createElement("button"); b.className="chip"+(st[key].has(v)?" on":"");
-    b.innerHTML=(colorFn?`<span class="dot" style="background:${colorFn(v)}"></span>`:"")+esc(v);
+    b.innerHTML=(v==="Preferiti"&&key==="groups"?`<span style="color:#eab308;font-size:13px;line-height:1">★</span>`:colorFn?`<span class="dot" style="background:${colorFn(v)}"></span>`:"")+esc(v);
     b.onclick=()=>{st[key].has(v)?st[key].delete(v):st[key].add(v);render();};
     el.appendChild(b);
   });
