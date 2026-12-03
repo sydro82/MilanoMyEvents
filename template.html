@@ -162,7 +162,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <script>
 const DATA = __DATA__;
 const META = __META__;
-const GROUP_COL = {"Concerti":"var(--c-concerti)","Better":"var(--c-bt)","Teatro":"#be185d","Cinema":"#4f46e5","Corsi":"#a16207","Volontariato":"#db2777","Bambini":"#2563eb","Gratis":"#15803d","Altro":"var(--c-altro)"};
+const GROUP_COL = {"Concerti":"var(--c-concerti)","Better":"var(--c-bt)","Teatro":"#be185d","Cinema":"#4f46e5","Corsi":"#a16207","Mostre e visite":"#0e7490","Planetario":"#7c3aed","Volontariato":"#db2777","Bambini":"#2563eb","Gratis":"#15803d","Altro":"var(--c-altro)"};
 const LONG_DAYS = 7;
 const st = {view:"agenda", range:"all", q:"", kids:"", groups:new Set(), cats:new Set(), srcs:new Set(), month:null};
 const $ = s => document.querySelector(s);
@@ -258,7 +258,7 @@ function renderMonth(short){
 function render(){
   const all=DATA.filter(match);
   const short=all.filter(e=>!isLong(e)), long=all.filter(isLong);
-  chipRow($("#groups"),"groups",["Better","Concerti","Teatro","Cinema","Corsi","Volontariato","Bambini","Gratis","Altro"],g=>GROUP_COL[g]);
+  chipRow($("#groups"),"groups",["Better","Concerti","Teatro","Cinema","Mostre e visite","Planetario","Corsi","Volontariato","Bambini","Gratis","Altro"],g=>GROUP_COL[g]);
   chipRow($("#cats"),"cats",[...new Set(DATA.map(e=>e.cat))].sort());
   chipRow($("#srcs"),"srcs",[...new Set(DATA.map(e=>e.source))]);
   const [from,to]=rangeBounds(); const inRange=short.filter(e=>e.start<=to&&e.end>=from);

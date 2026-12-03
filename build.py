@@ -36,9 +36,10 @@ SOURCES = {
     "natale-solidale":           ("Natale solidale (manuale)", "Altro", False),
     "nati-per-vivere-a-milano":  ("Nati per vivere a Milano (IG)", "Altro", True),
     "dice":                      ("DICE (< 20 €)", "Altro", True),
+    "milanoguida":               ("Milanoguida (visite guidate)", "Mostre e visite", True),
     "proposte":                  ("Proposte dal modulo", "Altro", False),
 }
-CAT_GROUP = {"Cinema": "Cinema", "Corso": "Corsi", "Teatro": "Teatro", "Stand-up": "Teatro", "Volontariato": "Volontariato"}
+CAT_GROUP = {"Mostra": "Mostre e visite", "Visita": "Mostre e visite", "Planetario": "Planetario", "Concerto": "Concerti", "Musica": "Concerti", "Cinema": "Cinema", "Corso": "Corsi", "Teatro": "Teatro", "Stand-up": "Teatro", "Volontariato": "Volontariato"}
 
 KIDS_PER = ["in una goccia", "benvenuta catastrofe", "il senno tra le rime", "teatro ragazzi", "per bambini", "laboratorio per bambini"]
 KIDS_ADATTO = ["villaggio delle meraviglie", "villa litta", "nativitas", "artigiano in fiera", "milano al duomo", "brueghel",
@@ -101,7 +102,7 @@ def load():
             if not re.fullmatch(r"\d{4}-\d\d-\d\d", e["start"]) or not re.fullmatch(r"\d{4}-\d\d-\d\d", e["end"]):
                 sys.exit(f"{key}: data non valida in {e['title']}")
             e["source"] = name
-            if "group" not in e:
+            if "group" not in e or e["group"] == "Altro":
                 e["group"] = group_for(e, default_group)
             if "kids" not in e:
                 e["kids"] = kids_for(e)
