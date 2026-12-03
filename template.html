@@ -86,6 +86,14 @@ input[type=search]{flex:1;min-width:180px;border:1px solid var(--line);backgroun
 .dnav button{width:30px;height:30px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
 .dnav button:disabled{opacity:.3;cursor:default}
 .ev{display:grid;grid-template-columns:58px 1fr;gap:10px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--g);border-radius:10px;padding:10px 12px;margin:6px 0}
+.ev{position:relative}
+.ev .fav{position:absolute;top:6px;right:8px}
+.fav{background:none;border:0;cursor:pointer;font-size:19px;line-height:1;color:#c8c3b8;padding:2px 4px}
+.fav.on{color:#eab308}
+.fav:hover{color:#eab308}
+.ev a.title{padding-right:26px}
+.long{position:relative;padding-right:28px!important}
+.long .fav{position:absolute;right:0;top:5px;font-size:17px}
 .ev .t{font-weight:600;font-variant-numeric:tabular-nums}
 .ev .t small{display:block;font-weight:400;color:var(--muted);font-size:11.5px}
 .ev a.title{color:var(--ink);text-decoration:none;font-weight:600}
@@ -162,10 +170,15 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <script>
 const DATA = __DATA__;
 const META = __META__;
-const GROUP_COL = {"Concerti":"var(--c-concerti)","Better":"var(--c-bt)","Teatro":"#be185d","Cinema":"#4f46e5","Corsi":"#a16207","Mostre e visite":"#0e7490","Planetario":"#7c3aed","Feste":"#ea580c","Volontariato":"#db2777","Bambini":"#2563eb","Gratis":"#15803d","Altro":"var(--c-altro)"};
+const GROUP_COL = {"Concerti":"var(--c-concerti)","Better":"var(--c-bt)","Teatro":"#be185d","Cinema":"#4f46e5","Corsi":"#a16207","Mostre e visite":"#0e7490","Planetario":"#7c3aed","Preferiti":"#eab308","Feste":"#ea580c","Volontariato":"#db2777","Bambini":"#2563eb","Gratis":"#15803d","Altro":"var(--c-altro)"};
 const LONG_DAYS = 3;
 const st = {view:"agenda", range:"all", q:"", kids:"", groups:new Set(), cats:new Set(), srcs:new Set(), month:null};
 const $ = s => document.querySelector(s);
+const favKey = e => (e.url||e.title)+"|"+e.start+"|"+(e.time||"");
+let FAV = new Set();
+try { FAV = new Set(JSON.parse(localStorage.getItem("mme_fav")||"[]")); } catch(_) {}
+const saveFav = () => { try { localStorage.setItem("mme_fav", JSON.stringify([...FAV])); } catch(_) {} };
+const favBtn = e => { const k=favKey(e), on=FAV.has(k); return `<button class="fav${on?" on":""}" data-fav="${esc(k)}" aria-label="${on?"Togli dai preferiti":"Aggiungi ai preferiti"}" title="${on?"Togli dai preferiti":"Aggiungi ai preferiti"}">${on?"★":"☆"}</button>`; };
 const pd = s => { const [y,m,d]=s.split("-").map(Number); return new Date(y,m-1,d); };
 const iso = d => d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const span = e => (pd(e.end)-pd(e.start))/864e5;
@@ -187,7 +200,7 @@ function chipRow(el, key, values, colorFn){
 }
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
 function match(e){
-  if(st.groups.size && !(st.groups.has(e.group) || (st.groups.has("Bambini") && e.kids) || (st.groups.has("Gratis") && e.free))) return false;
+  if(st.groups.size && !(st.groups.has(e.group) || (st.groups.has("Bambini") && e.kids) || (st.groups.has("Gratis") && e.free) || (st.groups.has("Preferiti") && FAV.has(favKey(e))))) return false;
   if(st.cats.size && !st.cats.has(e.cat)) return false;
   if(st.srcs.size && !st.srcs.has(e.source)) return false;
   if(st.q){const q=st.q.toLowerCase(); if(!(e.title+" "+e.venue+" "+e.source+" "+e.cat).toLowerCase().includes(q)) return false;}
@@ -219,7 +232,7 @@ function evCard(e){
   const col=GROUP_COL[e.group];
   const time=e.time?esc(e.time)+(e.end_time?`<small>→ ${esc(e.end_time)}</small>`:""):"<small>tutto il giorno</small>";
   const multi=e.start!==e.end?` · fino al ${fmtD(e.end,{day:"numeric",month:"short"})}`:"";
-  return `<div class="ev" style="--g:${col}"><div class="t">${time}</div><div>
+  return `<div class="ev" style="--g:${col}">${favBtn(e)}<div class="t">${time}</div><div>
     ${e.url?`<a class="title" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>`:`<span class="title" style="font-weight:600">${esc(e.title)}</span>`}
     <div class="meta">${esc(e.venue)}${multi}${e.price?" · "+esc(e.price):""}</div>
     <div class="tags"><span class="tag">${esc(e.cat)}</span>${e.free?`<span class="tag" style="--g:#15803d">Gratis</span>`:""}${e.kids?`<span class="tag" style="--g:#2563eb">${e.kids==="per"?"Per bambini":"Adatto ai bambini"}</span>`:""}<span class="tag" style="--g:var(--muted)">${esc(e.source)}</span>
@@ -258,7 +271,7 @@ function renderMonth(short){
 function render(){
   const all=DATA.filter(match);
   const short=all.filter(e=>!isLong(e)), long=all.filter(isLong);
-  chipRow($("#groups"),"groups",["Better","Concerti","Teatro","Cinema","Mostre e visite","Planetario","Feste","Corsi","Volontariato","Bambini","Gratis","Altro"],g=>GROUP_COL[g]);
+  chipRow($("#groups"),"groups",["Preferiti","Better","Concerti","Teatro","Cinema","Mostre e visite","Planetario","Feste","Corsi","Volontariato","Bambini","Gratis","Altro"],g=>GROUP_COL[g]);
   chipRow($("#cats"),"cats",[...new Set(DATA.map(e=>e.cat))].sort());
   chipRow($("#srcs"),"srcs",[...new Set(DATA.map(e=>e.source))]);
   const [from,to]=rangeBounds(); const inRange=short.filter(e=>e.start<=to&&e.end>=from);
@@ -273,7 +286,7 @@ function render(){
     document.querySelectorAll(".cell").forEach(c=>c.onclick=()=>{const k=c.dataset.d;const ev=occurrences(short,k,k)[k]||[];
       $("#main").insertAdjacentHTML("beforeend",""); showDay(k,ev);});
   }
-  $("#long").innerHTML = long.length ? long.sort((a,b)=>a.end.localeCompare(b.end)).map(e=>`<div class="long"><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a><small>fino al ${fmtD(e.end,{day:"numeric",month:"short",year:"numeric"})}${e.time?" · "+e.time+(e.end_time?"–"+e.end_time:""):""} · ${esc(e.source)}</small></div>`).join("") : `<div class="meta">Nessuna.</div>`;
+  $("#long").innerHTML = long.length ? long.sort((a,b)=>a.end.localeCompare(b.end)).map(e=>`<div class="long">${favBtn(e)}<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a><small>fino al ${fmtD(e.end,{day:"numeric",month:"short",year:"numeric"})}${e.time?" · "+e.time+(e.end_time?"–"+e.end_time:""):""} · ${esc(e.source)}</small></div>`).join("") : `<div class="meta">Nessuna.</div>`;
 }
 function showDay(k,ev){
   let box=document.getElementById("dayDetail"); if(!box){box=document.createElement("div");box.id="dayDetail";$("#main").appendChild(box);}
@@ -283,6 +296,9 @@ function showDay(k,ev){
 $("#status").innerHTML = META.sources.map(s=>`<div class="src"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a><span class="${s.cls}">${esc(s.status)}</span></div>`).join("");
 document.querySelectorAll("#view button").forEach(b=>b.onclick=()=>{st.view=b.dataset.v;document.querySelectorAll("#view button").forEach(x=>x.classList.toggle("on",x===b));render();});
 document.querySelectorAll("#range button").forEach(b=>b.onclick=()=>{st.range=b.dataset.r;document.querySelectorAll("#range button").forEach(x=>x.classList.toggle("on",x===b));render();});
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-fav]");if(!b)return;ev.preventDefault();ev.stopPropagation();const k=b.dataset.fav;FAV.has(k)?FAV.delete(k):FAV.add(k);saveFav();
+  if(st.groups.has("Preferiti")){render();return;}
+  document.querySelectorAll("[data-fav]").forEach(x=>{if(x.dataset.fav!==k)return;const on=FAV.has(k);x.classList.toggle("on",on);x.textContent=on?"★":"☆";x.title=x.ariaLabel=on?"Togli dai preferiti":"Aggiungi ai preferiti";});},true);
 $("#main").addEventListener("click",e=>{const c=e.target.closest("[data-cal]");if(c){openMini(c.dataset.cal);return;}const b=e.target.closest("[data-go]");if(!b||!b.dataset.go)return;const a=document.getElementById("d-"+b.dataset.go);if(a)a.scrollIntoView({behavior:"smooth",block:"start"});});
 const SHARE_URL="https://sydro82.github.io/MilanoMyEvents/";
 function toast(msg){let el=document.getElementById("toast");if(!el){el=document.createElement("div");el.id="toast";el.className="toast";document.body.appendChild(el);}el.textContent=msg;el.classList.add("on");clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove("on"),2000);}
