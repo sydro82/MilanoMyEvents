@@ -1,7 +1,7 @@
 [
  {
   "title": "Correspondences – Soundwalk Collective & Patti Smith",
-  "start": "2026-12-02",
+  "start": "2026-12-03",
   "end": "2027-03-07",
   "time": "",
   "end_time": "",
@@ -13,7 +13,7 @@
  },
  {
   "title": "Ettore Sottsass. Design Metaphors",
-  "start": "2026-12-02",
+  "start": "2026-12-03",
   "end": "2027-01-17",
   "time": "",
   "end_time": "",
@@ -25,7 +25,7 @@
  },
  {
   "title": "Collezione Giovanni Sacchi",
-  "start": "2026-12-02",
+  "start": "2026-12-03",
   "end": "2027-01-24",
   "time": "",
   "end_time": "",
@@ -46,42 +46,6 @@
   "url": "https://triennale.org/eventi/paolo-tilche-liberta-design-tutti-giorni",
   "note": "",
   "cat": "Mostra"
- },
- {
-  "title": "Dieci icone del bue – uno spettacolo zen sulla ricerca di sé",
-  "start": "2026-12-01",
-  "end": "2026-12-01",
-  "time": "19:30",
-  "end_time": "",
-  "venue": "Triennale Milano, viale Alemagna 6",
-  "price": "",
-  "url": "https://triennale.org/eventi/dieci-icone-del-bue-ubi",
-  "note": "",
-  "cat": "Teatro"
- },
- {
-  "title": "Sound Chronicles – presentazione volume e vinile",
-  "start": "2026-12-01",
-  "end": "2026-12-01",
-  "time": "19:00",
-  "end_time": "",
-  "venue": "Triennale Milano, viale Alemagna 6",
-  "price": "Gratuito",
-  "url": "https://triennale.org/eventi/sound-chronicles",
-  "note": "",
-  "cat": "Incontro"
- },
- {
-  "title": "Rapture – serata clubbing (Pinky Rossi e Nicola Guiducci)",
-  "start": "2026-12-02",
-  "end": "2026-12-02",
-  "time": "21:00",
-  "end_time": "",
-  "venue": "Triennale Milano, viale Alemagna 6",
-  "price": "",
-  "url": "https://triennale.org/eventi/rapture-dicembre-2026",
-  "note": "",
-  "cat": "Ballo"
  },
  {
   "title": "Asma Mhalla – Work in progress",
@@ -227,5 +191,41 @@
   "note": "",
   "cat": "Laboratorio",
   "kids": "adatto"
+ },
+ {
+  "title": "Nino, un film su Nino Rota – incontro",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "12:00",
+  "end_time": "",
+  "venue": "Triennale Milano, viale Alemagna 6",
+  "price": "Gratuito",
+  "url": "https://triennale.org/eventi/nino-rota",
+  "note": "Rassegna SLAM",
+  "cat": "Incontro"
+ },
+ {
+  "title": "muse – performance (anteprima a Pirelli HangarBicocca)",
+  "start": "2027-02-04",
+  "end": "2027-02-04",
+  "time": "18:30",
+  "end_time": "",
+  "venue": "Pirelli HangarBicocca, via Chiese 2",
+  "price": "Gratuito",
+  "url": "https://triennale.org/eventi/muse",
+  "note": "Rassegna FOG · public program della mostra di Luciano Fabro",
+  "cat": "Musica"
+ },
+ {
+  "title": "FORSYTHE/HAUERT – danza contemporanea",
+  "start": "2027-02-06",
+  "end": "2027-02-07",
+  "time": "",
+  "end_time": "",
+  "venue": "Triennale Milano, viale Alemagna 6",
+  "price": "",
+  "url": "https://triennale.org/eventi/forsythe-hauert-dfdc-fog-2027",
+  "note": "Rassegna FOG",
+  "cat": "Teatro"
  }
 ]

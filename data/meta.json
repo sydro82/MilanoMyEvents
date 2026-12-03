@@ -1,6 +1,6 @@
 {
- "snapshot": "2026-12-02",
- "updated": "2 dicembre 2026, 22:29",
+ "snapshot": "2026-12-03",
+ "updated": "3 dicembre 2026, 10:33",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -65,13 +65,13 @@
   {
    "name": "BAM – Biblioteca degli Alberi",
    "url": "https://bam.milano.it/programma/",
-   "status": "OK · nessun evento in inverno",
+   "status": "OK · 0",
    "cls": "ok"
   },
   {
    "name": "Volontari per Milano",
    "url": "https://volontariato.comune.milano.it/eventi/volontari-per-milano",
-   "status": "OK · 15 continuativi",
+   "status": "OK · 15",
    "cls": "ok"
   },
   {
@@ -89,13 +89,13 @@
   {
    "name": "Milano da Scrocco",
    "url": "https://www.milanodascrocco.com/eventi.php",
-   "status": "OK · 35",
+   "status": "OK · 37",
    "cls": "ok"
   },
   {
    "name": "Teatri Possibili",
    "url": "https://www.teatripossibili.it/eventi/elenco/",
-   "status": "OK · 12",
+   "status": "OK · 15",
    "cls": "ok"
   },
   {
@@ -113,7 +113,7 @@
   {
    "name": "DICE (< 20 €)",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-   "status": "OK · 140",
+   "status": "OK · 135",
    "cls": "ok"
   }
  ]

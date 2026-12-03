@@ -1,5 +1,17 @@
 [
  {
+  "title": "La poesia nel corpo – incontro con Claudio Nordio",
+  "start": "2026-12-04",
+  "end": "2026-12-04",
+  "time": "19:30",
+  "end_time": "21:00",
+  "venue": "Teatri Possibili, via Voghera 9",
+  "price": "",
+  "url": "https://www.teatripossibili.it/evento/la-poesia-nel-corpo-incontro-con-claudio-nordio/",
+  "note": "",
+  "cat": "Incontro"
+ },
+ {
   "title": "Seminario con Danio Manfredini",
   "start": "2026-12-11",
   "end": "2026-12-13",
@@ -8,6 +20,18 @@
   "venue": "Teatri Possibili, via Voghera 9",
   "price": "",
   "url": "https://www.teatripossibili.it/evento/seminario-con-danio-manfredini/",
+  "note": "",
+  "cat": "Corso"
+ },
+ {
+  "title": "Oggi ti insegno… a cantare! – con Vittoria Licari",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "20:00",
+  "end_time": "21:00",
+  "venue": "Teatri Possibili, via Voghera 9",
+  "price": "",
+  "url": "https://www.teatripossibili.it/evento/oggi-ti-insegno-a-cantare-con-vittoria-licari/",
   "note": "",
   "cat": "Corso"
  },
@@ -22,6 +46,18 @@
   "url": "https://www.teatripossibili.it/evento/nina-teatro-corvetto/",
   "note": "",
   "cat": "Teatro"
+ },
+ {
+  "title": "Visita guidata \"Il Castello di Milano\" – con Anna Colombo",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "15:00",
+  "end_time": "17:00",
+  "venue": "Castello Sforzesco",
+  "price": "",
+  "url": "https://www.teatripossibili.it/evento/visita-guidata-il-castello-di-milano-con-anna-colombo/",
+  "note": "",
+  "cat": "Visita"
  },
  {
   "title": "Festa di Natale di Teatri Possibili",

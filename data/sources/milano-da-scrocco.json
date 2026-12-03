@@ -487,5 +487,29 @@
   "note": "",
   "kids": "adatto",
   "free": true
+ },
+ {
+  "title": "Scintille di Musica – concerto gratuito in Duomo",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "time": "",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1895_concerto-gratuito-in-duomo-a-milano-dal-2-dicembre-aprono-le-prenotazioni-per-scintille-di-musica",
+  "note": "Prenotazioni aperte dal 2 dicembre",
+  "cat": "Concerto"
+ },
+ {
+  "title": "Natale al Parco Trotter – villaggio con pattinaggio, mercatino e spettacoli",
+  "start": "2026-12-05",
+  "end": "2027-01-10",
+  "time": "",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1892_natale-a-milano-2026-il-parco-trotter-si-trasforma-in-un-villaggio-natalizio-tra-pattinaggio-mercatino-e-spettacoli",
+  "note": "",
+  "cat": "Natale"
  }
 ]
