@@ -390,6 +390,19 @@
   "cat": "Cinema"
  },
  {
+  "title": "Toshiki Soejima live a Magnolia",
+  "start": "2026-12-04",
+  "end": "2026-12-04",
+  "time": "20:00",
+  "end_time": "23:00",
+  "venue": "Circolo Magnolia (Indoor), Via Circonvallazione Idroscalo (Segrate)",
+  "price": "23 €",
+  "url": "https://dice.fm/event/6aa1712b05c1750001f349dc",
+  "note": "Biglietti su DICE",
+  "cat": "Concerto",
+  "group": "Concerti"
+ },
+ {
   "title": "Una Notte per Pino Daniele",
   "start": "2026-12-04",
   "end": "2026-12-04",
@@ -695,6 +708,18 @@
   "cat": "Mostra"
  },
  {
+  "title": "THE DOLLS KIKI BALL VOL. 3 — THE VILLAINS EDITION",
+  "start": "2026-12-05",
+  "end": "2026-12-06",
+  "time": "15:00",
+  "end_time": "04:00",
+  "venue": "BASE Milano, Via Bergognone",
+  "price": "25 €",
+  "url": "https://dice.fm/event/6aa94e19943afb0001d60291",
+  "note": "Biglietti su DICE",
+  "cat": "Party"
+ },
+ {
   "title": "Succederà questa notte",
   "start": "2026-12-05",
   "end": "2026-12-05",
@@ -705,6 +730,18 @@
   "url": "https://dice.fm/event/6b0d920ede815e00014b68d2",
   "note": "Biglietti su DICE",
   "cat": "Cinema"
+ },
+ {
+  "title": "WORKSHOP LINOCUT a cura di Luca d'Urbino",
+  "start": "2026-12-05",
+  "end": "2026-12-05",
+  "time": "16:00",
+  "end_time": "19:00",
+  "venue": "Department 184, Via Varesina 184",
+  "price": "32,70 €",
+  "url": "https://dice.fm/event/6af31a3350a43e0001bdc515",
+  "note": "Biglietti su DICE",
+  "cat": "Corso"
  },
  {
   "title": "Fjord",
@@ -766,6 +803,19 @@
   "url": "https://dice.fm/event/6b0d9e1a7c3bdd00018a64cf",
   "note": "Biglietti su DICE",
   "cat": "Party"
+ },
+ {
+  "title": "WesGhost | If It's Not Forever live a Magnolia",
+  "start": "2026-12-05",
+  "end": "2026-12-05",
+  "time": "20:00",
+  "end_time": "23:00",
+  "venue": "Circolo Magnolia (Indoor), Via Circonvallazione Idroscalo (Segrate)",
+  "price": "Da 24,86 €",
+  "url": "https://dice.fm/event/69fe0059005c800001a96914",
+  "note": "Biglietti su DICE",
+  "cat": "Concerto",
+  "group": "Concerti"
  },
  {
   "title": "Succederà questa notte",
@@ -1058,6 +1108,18 @@
   "cat": "Party"
  },
  {
+  "title": "WORKSHOP DI RAMMENDO VISIBILE",
+  "start": "2026-12-07",
+  "end": "2026-12-07",
+  "time": "17:00",
+  "end_time": "19:30",
+  "venue": "Department 184, Via Varesina 184",
+  "price": "21,80 €",
+  "url": "https://dice.fm/event/6af31c0050a43e0001cce7c7",
+  "note": "Biglietti su DICE",
+  "cat": "Corso"
+ },
+ {
   "title": "Prima diffusa | Otello di Giuseppe Verdi",
   "start": "2026-12-07",
   "end": "2026-12-07",
@@ -1202,6 +1264,18 @@
   "cat": "Socialità"
  },
  {
+  "title": "TECHNO PILATES 3rd Edition",
+  "start": "2026-12-11",
+  "end": "2026-12-12",
+  "time": "18:45",
+  "end_time": "05:00",
+  "venue": "Q Club, Via Padova 21",
+  "price": "32,70 €",
+  "url": "https://dice.fm/event/6af4c831a2483d00012f0863",
+  "note": "Biglietti su DICE",
+  "cat": "Benessere"
+ },
+ {
   "title": "Greenchmas Plant Bingo",
   "start": "2026-12-11",
   "end": "2026-12-11",
@@ -1260,6 +1334,18 @@
   "url": "https://dice.fm/event/6ae9c757a68f1a000185f1db",
   "note": "Biglietti su DICE",
   "cat": "Party"
+ },
+ {
+  "title": "Apollo Icons presents Folamour",
+  "start": "2026-12-11",
+  "end": "2026-12-12",
+  "time": "23:30",
+  "end_time": "05:00",
+  "venue": "APOLLO CLUB MILANO, Via Giosuè Borsi",
+  "price": "20 €",
+  "url": "https://dice.fm/event/6afc87d25a36ed00015a3ad0",
+  "note": "Biglietti su DICE",
+  "cat": "DJ set"
  },
  {
   "title": "Natale in cascina",
@@ -1346,6 +1432,18 @@
   "cat": "Party"
  },
  {
+  "title": "CHAINSAW NITE PRIVATE PARTY",
+  "start": "2026-12-12",
+  "end": "2026-12-13",
+  "time": "23:00",
+  "end_time": "05:00",
+  "venue": "Black Hole, Viale Umbria 118",
+  "price": "20 €",
+  "url": "https://dice.fm/event/6b0455581ce85d0001e01688",
+  "note": "Biglietti su DICE",
+  "cat": "Party"
+ },
+ {
   "title": "\"Il baule di Natale\" 3/7 anni",
   "start": "2026-12-13",
   "end": "2026-12-13",
@@ -1369,6 +1467,30 @@
   "url": "https://dice.fm/event/6b06bdd3da2afa0001bfe76c",
   "note": "Biglietti su DICE",
   "cat": "Evento"
+ },
+ {
+  "title": "Salvo Di Paola: Stand-Up Comedy a Milano",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "19:00",
+  "end_time": "20:30",
+  "venue": "Santeria Toscana 31, Viale Toscana",
+  "price": "23,58 €",
+  "url": "https://dice.fm/event/6b085e995ad8cd00012b8831",
+  "note": "Biglietti su DICE",
+  "cat": "Stand-up"
+ },
+ {
+  "title": "Salvo Di Paola: Stand-Up Comedy a Milano",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "21:00",
+  "end_time": "23:00",
+  "venue": "Santeria Toscana 31, Viale Toscana",
+  "price": "25,88 €",
+  "url": "https://dice.fm/event/6aa036932ca7f50001618221",
+  "note": "Biglietti su DICE · sold out",
+  "cat": "Stand-up"
  },
  {
   "title": "Magnolia Secret Comedy | Ep 2",
@@ -1527,6 +1649,18 @@
   "cat": "Stand-up"
  },
  {
+  "title": "Valerio Lundini & I Vazzanikki – Tombolata musicale di buon 2027",
+  "start": "2027-01-02",
+  "end": "2027-01-02",
+  "time": "21:00",
+  "end_time": "23:30",
+  "venue": "Santeria Toscana 31, Viale Toscana",
+  "price": "23 €",
+  "url": "https://dice.fm/event/6b082a9e3dc572000141ee3e",
+  "note": "Biglietti su DICE",
+  "cat": "Evento"
+ },
+ {
   "title": "Filippo Spreafico - Anteprima dello Spettacolo Precedente",
   "start": "2027-01-07",
   "end": "2027-01-07",
@@ -1576,6 +1710,18 @@
   "cat": "Incontro"
  },
  {
+  "title": "STEVE MOZZ - MILANO",
+  "start": "2027-01-19",
+  "end": "2027-01-19",
+  "time": "21:00",
+  "end_time": "23:00",
+  "venue": "Teatro Principe, Viale Bligny",
+  "price": "30,81 €",
+  "url": "https://dice.fm/event/6abd28d043db070001267bb0",
+  "note": "Biglietti su DICE · sold out",
+  "cat": "Stand-up"
+ },
+ {
   "title": "IRBIS37",
   "start": "2027-01-20",
   "end": "2027-01-20",
@@ -1600,5 +1746,17 @@
   "note": "Biglietti su DICE",
   "cat": "Teatro",
   "kids": "per"
+ },
+ {
+  "title": "Time Together vol.1",
+  "start": "2027-01-30",
+  "end": "2027-01-31",
+  "time": "15:00",
+  "end_time": "01:00",
+  "venue": "BASE Milano, Via Bergognone",
+  "price": "23,98 €",
+  "url": "https://dice.fm/event/6b06bee9ede4b10001ab6f56",
+  "note": "Biglietti su DICE",
+  "cat": "Evento"
  }
 ]
