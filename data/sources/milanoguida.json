@@ -241,6 +241,18 @@
   "cat": "Visita"
  },
  {
+  "title": "Visita guidata con il Tram storico di Milano",
+  "start": "2026-12-06",
+  "end": "2026-12-30",
+  "time": "",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "36 €",
+  "url": "https://www.milanoguida.com/visite-guidate/itinerari-milano/visita-guidata-tram-storico-milano/",
+  "note": "Visita guidata Milanoguida, più date: 6/12, 19/12, 20/12, 27/12, 30/12 · orari e posti sul link",
+  "cat": "Visita"
+ },
+ {
   "title": "Scultura e terrazze del Duomo di Milano: salita in ascensore",
   "start": "2026-12-06",
   "end": "2026-12-27",
@@ -399,6 +411,18 @@
   "cat": "Visita"
  },
  {
+  "title": "Teatro Gerolamo con aperitivo e spettacolo",
+  "start": "2026-12-12",
+  "end": "2026-12-21",
+  "time": "",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "39 €",
+  "url": "https://www.milanoguida.com/visite-guidate/altri-monumenti-milano/teatro-gerolamo/",
+  "note": "Visita guidata Milanoguida, più date: 12/12, 17/12, 21/12 · orari e posti sul link",
+  "cat": "Visita"
+ },
+ {
   "title": "Padiglione Reale della Stazione Centrale",
   "start": "2026-12-12",
   "end": "2026-12-12",
@@ -529,18 +553,6 @@
   "price": "15 €",
   "url": "https://www.milanoguida.com/visite-guidate/chiese-e-basiliche-milano/santa-maria-incoronata/",
   "note": "Visita guidata Milanoguida · durata 1h30m · prenotazione online",
-  "cat": "Visita"
- },
- {
-  "title": "Mostra \"Oriana Fallaci\" a Milano",
-  "start": "2026-12-13",
-  "end": "2026-12-30",
-  "time": "",
-  "end_time": "",
-  "venue": "Milano",
-  "price": "28 €",
-  "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-fallaci-milano/",
-  "note": "Visita guidata Milanoguida, più date: 13/12, 19/12, 30/12 · orari e posti sul link",
   "cat": "Visita"
  },
  {

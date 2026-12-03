@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-03",
- "updated": "3 dicembre 2026, 11:37",
+ "updated": "3 dicembre 2026, 11:44",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -111,15 +111,15 @@
    "cls": "ok"
   },
   {
-   "name": "DICE (< 35 €)",
+   "name": "DICE (< 40 €)",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-   "status": "OK · 145",
+   "status": "OK · 146",
    "cls": "ok"
   },
   {
    "name": "Milanoguida (visite guidate)",
    "url": "https://www.milanoguida.com/calendario/",
-   "status": "OK · 101",
+   "status": "OK · 102",
    "cls": "ok"
   }
  ]

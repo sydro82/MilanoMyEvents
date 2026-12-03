@@ -35,7 +35,7 @@ SOURCES = {
     "bam":                       ("BAM – Biblioteca degli Alberi", "Altro", True),
     "natale-solidale":           ("Natale solidale (manuale)", "Altro", False),
     "nati-per-vivere-a-milano":  ("Nati per vivere a Milano (IG)", "Altro", True),
-    "dice":                      ("DICE (< 35 €)", "Altro", True),
+    "dice":                      ("DICE (< 40 €)", "Altro", True),
     "milanoguida":               ("Milanoguida (visite guidate)", "Mostre e visite", True),
     "proposte":                  ("Proposte dal modulo", "Altro", False),
 }
@@ -84,7 +84,7 @@ def free_for(e):
     return bool(re.search(r"gratis|gratuit|ingresso libero", t))
 
 
-PRICE_MAX = 35  # euro: si scartano gli eventi il cui prezzo minimo indicato è >= PRICE_MAX
+PRICE_MAX = 40  # euro: si scartano gli eventi il cui prezzo minimo indicato è >= PRICE_MAX
 
 
 def min_price(p):
