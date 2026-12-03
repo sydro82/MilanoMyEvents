@@ -39,7 +39,7 @@ SOURCES = {
     "milanoguida":               ("Milanoguida (visite guidate)", "Mostre e visite", True),
     "proposte":                  ("Proposte dal modulo", "Altro", False),
 }
-CAT_GROUP = {"Mostra": "Mostre e visite", "Visita": "Mostre e visite", "Planetario": "Planetario", "Concerto": "Concerti", "Musica": "Concerti", "Cinema": "Cinema", "Corso": "Corsi", "Teatro": "Teatro", "Stand-up": "Teatro", "Volontariato": "Volontariato"}
+CAT_GROUP = {"DJ set": "Feste", "Party": "Feste", "Mostra": "Mostre e visite", "Visita": "Mostre e visite", "Planetario": "Planetario", "Concerto": "Concerti", "Musica": "Concerti", "Cinema": "Cinema", "Corso": "Corsi", "Teatro": "Teatro", "Stand-up": "Teatro", "Volontariato": "Volontariato"}
 
 KIDS_PER = ["in una goccia", "benvenuta catastrofe", "il senno tra le rime", "teatro ragazzi", "per bambini", "laboratorio per bambini"]
 KIDS_ADATTO = ["villaggio delle meraviglie", "villa litta", "nativitas", "artigiano in fiera", "milano al duomo", "brueghel",
