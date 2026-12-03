@@ -35,7 +35,7 @@ SOURCES = {
     "bam":                       ("BAM – Biblioteca degli Alberi", "Altro", True),
     "natale-solidale":           ("Natale solidale (manuale)", "Altro", False),
     "nati-per-vivere-a-milano":  ("Nati per vivere a Milano (IG)", "Altro", True),
-    "dice":                      ("DICE (< 40 €)", "Altro", True),
+    "dice":                      ("DICE", "Altro", True),
     "milanoguida":               ("Milanoguida (visite guidate)", "Mostre e visite", True),
     "proposte":                  ("Proposte dal modulo", "Altro", False),
 }

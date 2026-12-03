@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-03",
- "updated": "3 dicembre 2026, 11:44",
+ "updated": "3 dicembre 2026, 11:52",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -111,7 +111,7 @@
    "cls": "ok"
   },
   {
-   "name": "DICE (< 40 €)",
+   "name": "DICE",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
    "status": "OK · 146",
    "cls": "ok"
