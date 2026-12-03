@@ -31,6 +31,7 @@ La pagina è generata da `build.py` a partire da `template.html`, `data/meta.jso
 - `group`, `kids`, `free` **non vanno messi**: li calcola `build.py` (Cinema→Cinema, Corso→Corsi, Teatro/Stand-up→Teatro, Better Together→Better; bambini e gratis con parole chiave).
   Mettili solo per forzare un valore diverso dalla regola.
 - Titoli: in italiano come sulla fonte, accorciati a ~70 caratteri se troppo lunghi (tieni il soggetto, togli frasi promozionali).
+- Niente doppioni: se un evento (stesso titolo/luogo e stesse date) è già presente in un'altra fonte, non aggiungerlo di nuovo.
 - Non inventare nulla: prezzi, orari e luoghi solo se la fonte li riporta.
 
 ## Fonti automatiche

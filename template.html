@@ -169,7 +169,7 @@ const $ = s => document.querySelector(s);
 const pd = s => { const [y,m,d]=s.split("-").map(Number); return new Date(y,m-1,d); };
 const iso = d => d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const span = e => (pd(e.end)-pd(e.start))/864e5;
-const isLong = e => span(e) > LONG_DAYS;
+const isLong = e => span(e) > LONG_DAYS || (e.cat==="Mostra" && span(e) >= 2);
 const fmtD = (s,opt) => pd(s).toLocaleDateString("it-IT",opt);
 let today = iso(new Date());
 if (today < META.snapshot) today = META.snapshot;
