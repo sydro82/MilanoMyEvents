@@ -163,13 +163,13 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 const DATA = __DATA__;
 const META = __META__;
 const GROUP_COL = {"Concerti":"var(--c-concerti)","Better":"var(--c-bt)","Teatro":"#be185d","Cinema":"#4f46e5","Corsi":"#a16207","Mostre e visite":"#0e7490","Planetario":"#7c3aed","Feste":"#ea580c","Volontariato":"#db2777","Bambini":"#2563eb","Gratis":"#15803d","Altro":"var(--c-altro)"};
-const LONG_DAYS = 7;
+const LONG_DAYS = 3;
 const st = {view:"agenda", range:"all", q:"", kids:"", groups:new Set(), cats:new Set(), srcs:new Set(), month:null};
 const $ = s => document.querySelector(s);
 const pd = s => { const [y,m,d]=s.split("-").map(Number); return new Date(y,m-1,d); };
 const iso = d => d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const span = e => (pd(e.end)-pd(e.start))/864e5;
-const isLong = e => span(e) > LONG_DAYS || (e.cat==="Mostra" && span(e) >= 2);
+const isLong = e => span(e)+1 > LONG_DAYS || (e.cat==="Mostra" && span(e) >= 1);
 const fmtD = (s,opt) => pd(s).toLocaleDateString("it-IT",opt);
 let today = iso(new Date());
 if (today < META.snapshot) today = META.snapshot;
