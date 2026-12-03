@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-03",
- "updated": "3 dicembre 2026, 11:24",
+ "updated": "3 dicembre 2026, 11:27",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -83,7 +83,7 @@
   {
    "name": "Biblioteche di Milano",
    "url": "https://milano.biblioteche.it/events",
-   "status": "OK · 156",
+   "status": "OK · 149",
    "cls": "ok"
   },
   {
@@ -113,13 +113,13 @@
   {
    "name": "DICE (< 20 €)",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-   "status": "OK · 135",
+   "status": "OK · 132",
    "cls": "ok"
   },
   {
    "name": "Milanoguida (visite guidate)",
    "url": "https://www.milanoguida.com/calendario/",
-   "status": "OK · 268",
+   "status": "OK · 271",
    "cls": "ok"
   }
  ]

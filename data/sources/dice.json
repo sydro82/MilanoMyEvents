@@ -1,30 +1,5 @@
 [
  {
-  "title": "This is CLab Jazz // The Jam Session",
-  "start": "2026-12-02",
-  "end": "2026-12-03",
-  "time": "21:00",
-  "end_time": "01:00",
-  "venue": "Bachelite cLab, Via Vertoiba",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6b07008a3dd7eb0001fcc8ef",
-  "note": "Biglietti su DICE",
-  "cat": "Concerto",
-  "group": "Concerti"
- },
- {
-  "title": "La Meneghina: Il tango a Milano",
-  "start": "2026-12-02",
-  "end": "2026-12-03",
-  "time": "21:30",
-  "end_time": "01:30",
-  "venue": "Club Dept 184, Via Varesina 184",
-  "price": "11,50 €",
-  "url": "https://dice.fm/event/6b01a804ad89d000017a5a4b",
-  "note": "Biglietti su DICE",
-  "cat": "DJ set"
- },
- {
   "title": "Succederà questa notte",
   "start": "2026-12-03",
   "end": "2026-12-03",
@@ -265,7 +240,7 @@
   "venue": "Mas Milano, Ripa Di Porta Ticinese 11",
   "price": "Gratis",
   "url": "https://dice.fm/event/6b0d477d0a3078000117b0a6",
-  "note": "Biglietti su DICE",
+  "note": "Biglietti su DICE · sold out",
   "cat": "Stand-up"
  },
  {
@@ -277,19 +252,6 @@
   "venue": "mare culturale urbano - cascina torrette, Via Quinto Cenni 11",
   "price": "Gratis",
   "url": "https://dice.fm/event/6b0b011bab270800015bb1a5",
-  "note": "Biglietti su DICE",
-  "cat": "Concerto",
-  "group": "Concerti"
- },
- {
-  "title": "System Olympia",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
-  "time": "21:30",
-  "end_time": "23:00",
-  "venue": "ARCI Bellezza, Via Giovanni Bellezza",
-  "price": "Da 14,95 €",
-  "url": "https://dice.fm/event/6a37b77f03ccf500017485ac",
   "note": "Biglietti su DICE",
   "cat": "Concerto",
   "group": "Concerti"
@@ -1116,7 +1078,7 @@
   "venue": "mare culturale urbano - cascina torrette, Via Quinto Cenni 11",
   "price": "Gratis",
   "url": "https://dice.fm/event/6ab52ff14fd1560001c123a7",
-  "note": "Biglietti su DICE",
+  "note": "Biglietti su DICE · sold out",
   "cat": "Teatro"
  },
  {

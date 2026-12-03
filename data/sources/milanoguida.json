@@ -1448,6 +1448,18 @@
   "cat": "Visita"
  },
  {
+  "title": "Mostra \"Oriana Fallaci\" a Milano",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "15:30",
+  "end_time": "17:00",
+  "venue": "Milano",
+  "price": "28 €",
+  "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-fallaci-milano/",
+  "note": "Visita guidata Milanoguida · durata 1h30m · prenotazione online",
+  "cat": "Visita"
+ },
+ {
   "title": "La Casa di Riposo per Musicisti Giuseppe Verdi",
   "start": "2026-12-13",
   "end": "2026-12-13",
@@ -1843,6 +1855,18 @@
   "venue": "Milano",
   "price": "24 €",
   "url": "https://www.milanoguida.com/visite-guidate/musei-milano/museo-teatro-alla-scala/",
+  "note": "Visita guidata Milanoguida · durata 1h30m · prenotazione online",
+  "cat": "Visita"
+ },
+ {
+  "title": "Mostra \"Oriana Fallaci\" a Milano",
+  "start": "2026-12-19",
+  "end": "2026-12-19",
+  "time": "14:45",
+  "end_time": "16:15",
+  "venue": "Milano",
+  "price": "28 €",
+  "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-fallaci-milano/",
   "note": "Visita guidata Milanoguida · durata 1h30m · prenotazione online",
   "cat": "Visita"
  },
@@ -3017,6 +3041,18 @@
   "price": "27 €",
   "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-brueghel-milano/",
   "note": "Visita guidata Milanoguida · durata 1h15m · prenotazione online",
+  "cat": "Visita"
+ },
+ {
+  "title": "Mostra \"Oriana Fallaci\" a Milano",
+  "start": "2026-12-30",
+  "end": "2026-12-30",
+  "time": "15:30",
+  "end_time": "17:00",
+  "venue": "Milano",
+  "price": "28 €",
+  "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-fallaci-milano/",
+  "note": "Visita guidata Milanoguida · durata 1h30m · prenotazione online",
   "cat": "Visita"
  },
  {

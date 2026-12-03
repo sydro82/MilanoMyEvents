@@ -49,78 +49,6 @@
   "kids": "per"
  },
  {
-  "title": "Pausa mindful 2026/27",
-  "start": "2026-12-02",
-  "end": "2026-12-02",
-  "time": "12:45",
-  "end_time": "",
-  "venue": "Biblioteca Gallaratese",
-  "price": "Gratuito",
-  "url": "https://milano.biblioteche.it/library/gallaratese/cal/pausa-mindful-2026-27/",
-  "note": "Biblioteche di Milano · CORSI - LABORATORI",
-  "cat": "Corso"
- },
- {
-  "title": "Parole in circolo - Gruppo di conversazione in italiano",
-  "start": "2026-12-02",
-  "end": "2026-12-02",
-  "time": "14:30",
-  "end_time": "16:00",
-  "venue": "Biblioteca Sormani",
-  "price": "",
-  "url": "https://milano.biblioteche.it/library/sormani/calendario/parole-in-circolo-gruppo-di-conversazione-in-italiano/",
-  "note": "Biblioteche di Milano · CORSI - LABORATORI",
-  "cat": "Corso"
- },
- {
-  "title": "Parole in circolo - Gruppo di conversazione in italiano",
-  "start": "2026-12-02",
-  "end": "2026-12-02",
-  "time": "14:30",
-  "end_time": "16:00",
-  "venue": "Biblioteca Sormani",
-  "price": "",
-  "url": "https://milano.biblioteche.it/library/sormani/calendario/parole-in-circolo-gruppo-di-conversazione-in-italiano-2/",
-  "note": "Biblioteche di Milano · CORSI - LABORATORI",
-  "cat": "Corso"
- },
- {
-  "title": "Cantiamo insieme !",
-  "start": "2026-12-02",
-  "end": "2026-12-02",
-  "time": "17:00",
-  "end_time": "",
-  "venue": "Biblioteca Harar",
-  "price": "Gratuito",
-  "url": "https://milano.biblioteche.it/library/harar/cal/cantiamo-insieme-6/",
-  "note": "Biblioteche di Milano · CORSI - LABORATORI",
-  "cat": "Corso"
- },
- {
-  "title": "Freguj del milanes",
-  "start": "2026-12-02",
-  "end": "2026-12-02",
-  "time": "18:00",
-  "end_time": "",
-  "venue": "Biblioteca Gallaratese",
-  "price": "",
-  "url": "https://milano.biblioteche.it/library/gallaratese/cal/freguj-del-milanes/",
-  "note": "Biblioteche di Milano · Milano - Storia locale; INCONTRI - CONFERENZE - DIBATTITI",
-  "cat": "Incontro"
- },
- {
-  "title": "Mephisto di Klaus Mann - Lettura",
-  "start": "2026-12-02",
-  "end": "2026-12-02",
-  "time": "18:00",
-  "end_time": "",
-  "venue": "Biblioteca Sormani",
-  "price": "Gratuito",
-  "url": "https://milano.biblioteche.it/library/sormani/calendario/mephisto-di-klaus-mann-lettura-a-puntate/",
-  "note": "Biblioteche di Milano",
-  "cat": "Incontro"
- },
- {
   "title": "Trame d'autunno",
   "start": "2026-12-03",
   "end": "2026-12-03",
@@ -988,18 +916,6 @@
   "note": "Biblioteche di Milano · Bambini - Ragazzi; GRUPPI DI LETTURA",
   "cat": "Incontro",
   "kids": "per"
- },
- {
-  "title": "Corso di arabo",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "15:30",
-  "end_time": "",
-  "venue": "Biblioteca Gallaratese",
-  "price": "",
-  "url": "https://milano.biblioteche.it/library/gallaratese/cal/corso-di-arabo/",
-  "note": "Biblioteche di Milano",
-  "cat": "Corso"
  },
  {
   "title": "GdL^2 = Gruppo di lettura alla seconda",
