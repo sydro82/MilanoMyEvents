@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-04",
- "updated": "4 dicembre 2026, 12:18",
+ "updated": "4 dicembre 2026, 12:26",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -186,6 +186,12 @@
    "name": "Fondazione Carlo Perini (Villa Scheibler)",
    "url": "https://www.eventbrite.it/o/72964137573",
    "status": "OK · 2",
+   "cls": "ok"
+  },
+  {
+   "name": "Lombardia Experience (Regione)",
+   "url": "https://experience.regione.lombardia.it/it/esplora-eventi?day=all",
+   "status": "OK · 5",
    "cls": "ok"
   }
  ]

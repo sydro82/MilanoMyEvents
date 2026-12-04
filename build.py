@@ -48,6 +48,7 @@ SOURCES = {
     "compagnia-carnevale": ("Compagnia Carnevale (La Pagoda)", "Altro", True),
     "instituto-cervantes": ("Instituto Cervantes Milano", "Altro", True),
     "fondazione-perini": ("Fondazione Carlo Perini (Villa Scheibler)", "Altro", True),
+    "regione-lombardia": ("Lombardia Experience (Regione)", "Altro", True),
     "proposte":                  ("Proposte dal modulo", "Altro", False),
 }
 CAT_GROUP = {"DJ set": "Feste", "Party": "Feste", "Mostra": "Mostre e visite", "Visita": "Mostre e visite", "Planetario": "Planetario", "Concerto": "Concerti", "Musica": "Concerti", "Cinema": "Cinema", "Corso": "Corsi", "Teatro": "Teatro", "Stand-up": "Teatro", "Volontariato": "Volontariato"}

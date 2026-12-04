@@ -1,0 +1,62 @@
+[
+ {
+  "title": "JAGO. ACQUA – installazione al Belvedere di Palazzo Lombardia",
+  "start": "2026-11-12",
+  "end": "2027-01-10",
+  "time": "",
+  "end_time": "",
+  "venue": "Palazzo Lombardia, Belvedere (39° piano)",
+  "price": "",
+  "url": "https://experience.regione.lombardia.it/it/jago-acqua",
+  "note": "30 lastre di marmo scolpite ispirate al mare di Capri, a cura di Tommaso Zijno. Orari e accesso sul link",
+  "cat": "Mostra"
+ },
+ {
+  "title": "Radici nel tempo – gli alberi monumentali della Lombardia (mostra fotografica)",
+  "start": "2026-11-25",
+  "end": "2027-01-30",
+  "time": "09:30",
+  "end_time": "16:30",
+  "venue": "Orto Botanico di Brera, via Brera 28",
+  "price": "",
+  "url": "https://experience.regione.lombardia.it/it/mostra-fotografica-radici-nel-tempo",
+  "note": "Mostra fotografica diffusa nell'Orto Botanico",
+  "cat": "Mostra"
+ },
+ {
+  "title": "Festival CortAlp 2026 – cortometraggi di montagna",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "19:30",
+  "end_time": "23:30",
+  "venue": "Palazzo Lombardia, piazza Città di Lombardia 1",
+  "price": "Gratuito",
+  "url": "https://experience.regione.lombardia.it/it/cortalp-2026",
+  "note": "Giornata internazionale della Montagna: proiezioni, incontri e premiazioni. Prenotazione su Eventbrite (Alpi+Milano)",
+  "cat": "Cinema"
+ },
+ {
+  "title": "Un Canto di Natale – Orchestra da Camera Canova",
+  "start": "2026-12-21",
+  "end": "2026-12-21",
+  "time": "19:00",
+  "end_time": "20:00",
+  "venue": "Palazzo Lombardia, Auditorium Testori",
+  "price": "",
+  "url": "https://experience.regione.lombardia.it/it/un-canto-di-natale",
+  "note": "Letture e musica barocca (Händel). Ingresso dalle 18:15, prenotazione sul link",
+  "cat": "Concerto"
+ },
+ {
+  "title": "I Segreti di Stradivari – lezione-concerto",
+  "start": "2026-12-22",
+  "end": "2026-12-22",
+  "time": "18:00",
+  "end_time": "20:00",
+  "venue": "Palazzo Lombardia, Auditorium Testori",
+  "price": "",
+  "url": "https://experience.regione.lombardia.it/it/i-segreti-di-stradivari",
+  "note": "Fabrizio von Arx al violino Stradivari \"The Angel\" (1720) e Antonio Valentino al pianoforte. Ingresso dalle 17:15, prenotazione sul link",
+  "cat": "Concerto"
+ }
+]
