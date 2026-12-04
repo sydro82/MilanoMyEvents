@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-04",
- "updated": "4 dicembre 2026, 11:44",
+ "updated": "4 dicembre 2026, 11:47",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -126,6 +126,12 @@
    "name": "Libri Corti | Bookclub",
    "url": "https://www.eventbrite.it/o/121390550061",
    "status": "OK · 1",
+   "cls": "ok"
+  },
+  {
+   "name": "Eventbrite – presentazioni libri",
+   "url": "https://www.eventbrite.it/d/italy--milano/presentazione-libro/",
+   "status": "OK · 19",
    "cls": "ok"
   }
  ]
