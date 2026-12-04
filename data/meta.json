@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-04",
- "updated": "4 dicembre 2026, 12:17",
+ "updated": "4 dicembre 2026, 12:18",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -179,6 +179,12 @@
   {
    "name": "Instituto Cervantes Milano",
    "url": "https://www.eventbrite.it/o/29492052301",
+   "status": "OK · 2",
+   "cls": "ok"
+  },
+  {
+   "name": "Fondazione Carlo Perini (Villa Scheibler)",
+   "url": "https://www.eventbrite.it/o/72964137573",
    "status": "OK · 2",
    "cls": "ok"
   }
