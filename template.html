@@ -128,6 +128,7 @@ aside h3{font-family:Fraunces,serif;margin:0 0 8px;font-size:17px}
 .empty{color:var(--muted);padding:30px 0;text-align:center}
 footer{color:var(--muted);font-size:12px;margin-top:28px}
 </style>
+<script data-goatcounter="https://milanomyevents.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header>
@@ -177,6 +178,7 @@ const $ = s => document.querySelector(s);
 const favKey = e => (e.url||e.title)+"|"+e.start+"|"+(e.time||"");
 let FAV = new Set();
 try { FAV = new Set(JSON.parse(localStorage.getItem("mme_fav")||"[]")); } catch(_) {}
+const gc = (path, title) => { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: path.slice(0,200), title: (title||path).slice(0,200), event: true }); } catch(_) {} };
 const saveFav = () => { try { localStorage.setItem("mme_fav", JSON.stringify([...FAV])); } catch(_) {} };
 const favBtn = e => { const k=favKey(e), on=FAV.has(k); return `<button class="fav${on?" on":""}" data-fav="${esc(k)}" aria-label="${on?"Togli dai preferiti":"Aggiungi ai preferiti"}" title="${on?"Togli dai preferiti":"Aggiungi ai preferiti"}">${on?"★":"☆"}</button>`; };
 const pd = s => { const [y,m,d]=s.split("-").map(Number); return new Date(y,m-1,d); };
@@ -194,7 +196,7 @@ function chipRow(el, key, values, colorFn){
   values.forEach(v=>{
     const b=document.createElement("button"); b.className="chip"+(st[key].has(v)?" on":"");
     b.innerHTML=(v==="Preferiti"&&key==="groups"?`<span style="color:#eab308;font-size:12px;line-height:1;margin-right:5px">★</span>`:colorFn?`<span class="dot" style="background:${colorFn(v)}"></span>`:"")+esc(v);
-    b.onclick=()=>{st[key].has(v)?st[key].delete(v):st[key].add(v);render();};
+    b.onclick=()=>{if(st[key].has(v)){st[key].delete(v);}else{st[key].add(v);gc("filtro/"+v,"Filtro: "+v);}render();};
     el.appendChild(b);
   });
 }
@@ -296,7 +298,13 @@ function showDay(k,ev){
 $("#status").innerHTML = META.sources.map(s=>`<div class="src"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a><span class="${s.cls}">${esc(s.status)}</span></div>`).join("");
 document.querySelectorAll("#view button").forEach(b=>b.onclick=()=>{st.view=b.dataset.v;document.querySelectorAll("#view button").forEach(x=>x.classList.toggle("on",x===b));render();});
 document.querySelectorAll("#range button").forEach(b=>b.onclick=()=>{st.range=b.dataset.r;document.querySelectorAll("#range button").forEach(x=>x.classList.toggle("on",x===b));render();});
-document.addEventListener("click",ev=>{const b=ev.target.closest("[data-fav]");if(!b)return;ev.preventDefault();ev.stopPropagation();const k=b.dataset.fav;FAV.has(k)?FAV.delete(k):FAV.add(k);saveFav();
+document.addEventListener("click",ev=>{const t=ev.target;
+  if(t.closest("a.propose")) gc("azione/proponi","Proponi");
+  else if(t.closest(".sharebtn") && !t.closest("#qbtn")) gc("azione/condividi","Condividi");
+  else if(t.closest("a.gcal")){const c=t.closest(".ev");const n=c&&c.querySelector(".title");gc("calendar/"+(n?n.textContent:""),"Google Calendar");}
+  else { const a=t.closest(".ev a.title, .long > a"); if(a) gc("apri/"+a.textContent, a.textContent); }
+},true);
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-fav]");if(!b)return;ev.preventDefault();ev.stopPropagation();const k=b.dataset.fav;if(FAV.has(k)){FAV.delete(k);}else{FAV.add(k);const e=DATA.find(x=>favKey(x)===k);if(e)gc("stella/"+e.title,e.title+" · "+e.start);}saveFav();
   if(st.groups.has("Preferiti")){render();return;}
   document.querySelectorAll("[data-fav]").forEach(x=>{if(x.dataset.fav!==k)return;const on=FAV.has(k);x.classList.toggle("on",on);x.textContent=on?"★":"☆";x.title=x.ariaLabel=on?"Togli dai preferiti":"Aggiungi ai preferiti";});},true);
 $("#main").addEventListener("click",e=>{const c=e.target.closest("[data-cal]");if(c){openMini(c.dataset.cal);return;}const b=e.target.closest("[data-go]");if(!b||!b.dataset.go)return;const a=document.getElementById("d-"+b.dataset.go);if(a)a.scrollIntoView({behavior:"smooth",block:"start"});});
