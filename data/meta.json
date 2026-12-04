@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-04",
- "updated": "4 dicembre 2026, 12:03",
+ "updated": "4 dicembre 2026, 12:17",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -132,6 +132,54 @@
    "name": "Eventbrite – presentazioni libri",
    "url": "https://www.eventbrite.it/d/italy--milano/presentazione-libro/",
    "status": "OK · 23",
+   "cls": "ok"
+  },
+  {
+   "name": "Materia Talk (Librokilo)",
+   "url": "https://www.eventbrite.it/o/47245085683",
+   "status": "OK · 1",
+   "cls": "ok"
+  },
+  {
+   "name": "LaFil – Filarmonica di Milano",
+   "url": "https://www.eventbrite.it/o/66305017763",
+   "status": "OK · 6",
+   "cls": "ok"
+  },
+  {
+   "name": "Spazio Teatro No'hma",
+   "url": "https://www.eventbrite.it/o/17477006626",
+   "status": "OK · 2",
+   "cls": "ok"
+  },
+  {
+   "name": "Istituto Svizzero",
+   "url": "https://www.eventbrite.it/o/31055758153",
+   "status": "OK · 2",
+   "cls": "ok"
+  },
+  {
+   "name": "Centro Culturale di Milano",
+   "url": "https://www.eventbrite.it/o/17358545160",
+   "status": "OK · 1",
+   "cls": "ok"
+  },
+  {
+   "name": "Alveare Culturale Studio",
+   "url": "https://www.eventbrite.it/o/110497569241",
+   "status": "OK · 2",
+   "cls": "ok"
+  },
+  {
+   "name": "Compagnia Carnevale (La Pagoda)",
+   "url": "https://www.eventbrite.it/o/18026064313",
+   "status": "OK · 6",
+   "cls": "ok"
+  },
+  {
+   "name": "Instituto Cervantes Milano",
+   "url": "https://www.eventbrite.it/o/29492052301",
+   "status": "OK · 2",
    "cls": "ok"
   }
  ]

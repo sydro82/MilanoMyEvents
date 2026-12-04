@@ -39,6 +39,14 @@ SOURCES = {
     "milanoguida":               ("Milanoguida (visite guidate)", "Mostre e visite", True),
     "libri-corti":               ("Libri Corti | Bookclub", "Altro", True),
     "eventbrite-libri":          ("Eventbrite – presentazioni libri", "Altro", True),
+    "materia-talk": ("Materia Talk (Librokilo)", "Altro", True),
+    "lafil": ("LaFil – Filarmonica di Milano", "Concerti", True),
+    "nohma": ("Spazio Teatro No'hma", "Teatro", True),
+    "istituto-svizzero": ("Istituto Svizzero", "Altro", True),
+    "centro-culturale-milano": ("Centro Culturale di Milano", "Altro", True),
+    "alveare": ("Alveare Culturale Studio", "Altro", True),
+    "compagnia-carnevale": ("Compagnia Carnevale (La Pagoda)", "Altro", True),
+    "instituto-cervantes": ("Instituto Cervantes Milano", "Altro", True),
     "proposte":                  ("Proposte dal modulo", "Altro", False),
 }
 CAT_GROUP = {"DJ set": "Feste", "Party": "Feste", "Mostra": "Mostre e visite", "Visita": "Mostre e visite", "Planetario": "Planetario", "Concerto": "Concerti", "Musica": "Concerti", "Cinema": "Cinema", "Corso": "Corsi", "Teatro": "Teatro", "Stand-up": "Teatro", "Volontariato": "Volontariato"}
