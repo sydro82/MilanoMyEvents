@@ -1,0 +1,26 @@
+[
+ {
+  "title": "Open day – corsi di disegno e pittura",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "10:30",
+  "end_time": "12:30",
+  "venue": "Milano Painting Academy, via De Sanctis 34",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/biglietti-open-day-corsi-di-disegno-e-pittura-milano-painting-academy-172957489507",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Corso"
+ },
+ {
+  "title": "Milano Sketching Club – serata di disegno",
+  "start": "2026-12-15",
+  "end": "2026-12-15",
+  "time": "19:00",
+  "end_time": "21:00",
+  "venue": "Milano Painting Academy, via De Sanctis 34",
+  "price": "15 €",
+  "url": "https://www.eventbrite.it/e/serata-di-disegno-milano-sketching-club-tickets-2002195614982",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Corso"
+ }
+]

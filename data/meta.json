@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-04",
- "updated": "4 dicembre 2026, 12:26",
+ "updated": "4 dicembre 2026, 12:30",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -192,6 +192,96 @@
    "name": "Lombardia Experience (Regione)",
    "url": "https://experience.regione.lombardia.it/it/esplora-eventi?day=all",
    "status": "OK · 5",
+   "cls": "ok"
+  },
+  {
+   "name": "Cascina Cuccagna",
+   "url": "https://www.eventbrite.it/o/105751608451",
+   "status": "OK · 10",
+   "cls": "ok"
+  },
+  {
+   "name": "Boristene ETS",
+   "url": "https://www.eventbrite.it/o/120545596501",
+   "status": "OK · 1",
+   "cls": "ok"
+  },
+  {
+   "name": "ResQ – People Saving People",
+   "url": "https://www.eventbrite.it/o/63915054313",
+   "status": "OK · 1",
+   "cls": "ok"
+  },
+  {
+   "name": "Italia In Tour (visite Milano)",
+   "url": "https://www.eventbrite.it/o/89839282453",
+   "status": "Nessun evento a Milano al momento",
+   "cls": "ok"
+  },
+  {
+   "name": "Slow Lake Como (visite Milano)",
+   "url": "https://www.eventbrite.it/o/121684589026",
+   "status": "OK · 1",
+   "cls": "ok"
+  },
+  {
+   "name": "Museo Vigili del Fuoco Milano",
+   "url": "https://www.eventbrite.it/o/54404926173",
+   "status": "Nessun evento a Milano al momento",
+   "cls": "ok"
+  },
+  {
+   "name": "Deodato Arte",
+   "url": "https://www.eventbrite.it/o/17808631866",
+   "status": "OK · 1",
+   "cls": "ok"
+  },
+  {
+   "name": "Alpi+Milano",
+   "url": "https://www.eventbrite.it/o/102598812291",
+   "status": "Nessun evento a Milano al momento",
+   "cls": "ok"
+  },
+  {
+   "name": "Arte Milano",
+   "url": "https://www.eventbrite.it/o/17504169444",
+   "status": "OK · 1",
+   "cls": "ok"
+  },
+  {
+   "name": "Opera e Lirica",
+   "url": "https://www.eventbrite.it/o/15994801312",
+   "status": "OK · 1",
+   "cls": "ok"
+  },
+  {
+   "name": "Milano Painting Academy",
+   "url": "https://www.eventbrite.it/o/34754499363",
+   "status": "OK · 2",
+   "cls": "ok"
+  },
+  {
+   "name": "Art and Wine Lab Milano",
+   "url": "https://www.eventbrite.it/o/104288618711",
+   "status": "OK · 3",
+   "cls": "ok"
+  },
+  {
+   "name": "Ostello Bello (Centrale e Duomo)",
+   "url": "https://www.eventbrite.it/o/39378955533",
+   "status": "OK · 13",
+   "cls": "ok"
+  },
+  {
+   "name": "spazioBACCA",
+   "url": "https://www.eventbrite.it/o/121095047925",
+   "status": "OK · 1",
+   "cls": "ok"
+  },
+  {
+   "name": "EKADEA Studio",
+   "url": "https://www.eventbrite.it/o/122035327126",
+   "status": "OK · 1",
    "cls": "ok"
   }
  ]
