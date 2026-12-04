@@ -1,17 +1,5 @@
 [
  {
-  "title": "Frammenti di portfolio",
-  "start": "2026-11-30",
-  "end": "2026-12-11",
-  "time": "",
-  "end_time": "",
-  "venue": "Biblioteca Baggio",
-  "price": "Gratuito",
-  "url": "https://milano.biblioteche.it/library/baggio/cal/frammenti-di-portfolio/",
-  "note": "Biblioteche di Milano · MOSTRE",
-  "cat": "Mostra"
- },
- {
   "title": "filoSOFIA",
   "start": "2026-03-29",
   "end": "2026-12-31",
@@ -49,89 +37,16 @@
   "kids": "per"
  },
  {
-  "title": "Trame d'autunno",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
+  "title": "Frammenti di portfolio",
+  "start": "2026-11-30",
+  "end": "2026-12-11",
   "time": "",
   "end_time": "",
-  "venue": "Biblioteca Gallaratese",
-  "price": "Gratuito",
-  "url": "https://milano.biblioteche.it/library/gallaratese/cal/trame-d-autunno/",
-  "note": "Biblioteche di Milano · CORSI - LABORATORI",
-  "cat": "Corso"
- },
- {
-  "title": "Sportello di supporto informatico",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
-  "time": "09:30",
-  "end_time": "12:30",
   "venue": "Biblioteca Baggio",
   "price": "Gratuito",
-  "url": "https://milano.biblioteche.it/library/baggio/cal/sportello-di-supporto-informatico-2/",
-  "note": "Biblioteche di Milano · Digitale - Nuove tecnologie; INCONTRI - CONFERENZE - DIBATTITI",
-  "cat": "Incontro"
- },
- {
-  "title": "Lettura e salute",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
-  "time": "10:30",
-  "end_time": "12:00",
-  "venue": "Biblioteca Vigentina",
-  "price": "",
-  "url": "https://milano.biblioteche.it/library/vigentina/eventi/lettura-e-salute-16/",
-  "note": "Biblioteche di Milano · Bambini - Ragazzi",
-  "cat": "Incontro",
-  "kids": "per"
- },
- {
-  "title": "Ad alta voce",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
-  "time": "10:30",
-  "end_time": "12:00",
-  "venue": "Biblioteca Sant'Ambrogio",
-  "price": "Gratuito",
-  "url": "https://milano.biblioteche.it/library/santambrogio/eventi/alta/",
-  "note": "Biblioteche di Milano · LETTURE",
-  "cat": "Incontro"
- },
- {
-  "title": "Sor-mani al lavoro",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
-  "time": "16:00",
-  "end_time": "18:00",
-  "venue": "Biblioteca Sormani",
-  "price": "",
-  "url": "https://milano.biblioteche.it/library/sormani/calendario/sor-mani-al-lavoro-12/",
-  "note": "Biblioteche di Milano · CORSI - LABORATORI",
-  "cat": "Corso"
- },
- {
-  "title": "L'angolo della musica. Parliamo della musica che ci piace",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
-  "time": "19:30",
-  "end_time": "",
-  "venue": "Biblioteca Chiesa Rossa",
-  "price": "",
-  "url": "https://milano.biblioteche.it/library/chiesarossa/cal-2/l-angolo-della-musica-parliamo-della-musica-che-ci-piace-26/",
-  "note": "Biblioteche di Milano · GRUPPI DI LETTURA; Musica",
-  "cat": "Incontro"
- },
- {
-  "title": "Niguarda cineclub - Saving Mr. Banks",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
-  "time": "20:30",
-  "end_time": "23:00",
-  "venue": "Biblioteca Niguarda",
-  "price": "Gratuito",
-  "url": "https://milano.biblioteche.it/library/niguarda/cal/niguarda-cineclub-saving-mr-banks/",
-  "note": "Biblioteche di Milano · SPETTACOLI - CONCERTI",
-  "cat": "Cinema"
+  "url": "https://milano.biblioteche.it/library/baggio/cal/frammenti-di-portfolio/",
+  "note": "Biblioteche di Milano · MOSTRE",
+  "cat": "Mostra"
  },
  {
   "title": "\"e l'oscar va a...\"",
@@ -916,6 +831,18 @@
   "note": "Biblioteche di Milano · Bambini - Ragazzi; GRUPPI DI LETTURA",
   "cat": "Incontro",
   "kids": "per"
+ },
+ {
+  "title": "Corso di arabo",
+  "start": "2026-12-19",
+  "end": "2026-12-19",
+  "time": "15:30",
+  "end_time": "",
+  "venue": "Biblioteca Gallaratese",
+  "price": "",
+  "url": "https://milano.biblioteche.it/library/gallaratese/cal/corso-di-arabo/",
+  "note": "Biblioteche di Milano",
+  "cat": "Corso"
  },
  {
   "title": "GdL^2 = Gruppo di lettura alla seconda",

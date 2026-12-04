@@ -24,18 +24,6 @@
   "cat": "Presentazione libro"
  },
  {
-  "title": "Il club del libro e delle pisoire",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "19:30",
-  "end_time": "21:30",
-  "venue": "Unacosa bistrot, via Scaldasole 7",
-  "price": "Gratuito",
-  "url": "https://www.eventbrite.it/e/il-club-del-libro-e-delle-pisoire-tickets-2005078705383",
-  "note": "Prenotazione su Eventbrite",
-  "cat": "Bookclub"
- },
- {
   "title": "Bestiola di Jonathan Bazzi – presentazione",
   "start": "2026-12-09",
   "end": "2026-12-09",
@@ -46,6 +34,18 @@
   "url": "https://www.eventbrite.it/e/presentazione-del-libro-bestiola-di-jonathan-bazzi-tickets-2005627576070",
   "note": "Prenotazione su Eventbrite",
   "cat": "Presentazione libro"
+ },
+ {
+  "title": "Il club del libro e delle pisoire",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "time": "19:30",
+  "end_time": "21:30",
+  "venue": "Unacosa bistrot, via Scaldasole 7",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/il-club-del-libro-e-delle-pisoire-tickets-2005078705383",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Bookclub"
  },
  {
   "title": "\"Europa è Patria\" di Emma Bonino – presentazione",
@@ -68,6 +68,18 @@
   "venue": "Libreria Egea, viale Bligny 22",
   "price": "Gratuito",
   "url": "https://www.eventbrite.it/e/biglietti-distribuire-futuro-2004280654391",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Presentazione libro"
+ },
+ {
+  "title": "\"Paradigma\" di Fulvio Ravagnani – presentazione",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "time": "19:00",
+  "end_time": "21:00",
+  "venue": "Cadore 33, via Cadore 33",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/presentazione-di-paradigma-di-fulvio-ravagnani-tickets-2005501550123",
   "note": "Prenotazione su Eventbrite",
   "cat": "Presentazione libro"
  },
@@ -169,6 +181,18 @@
   "cat": "Bookclub"
  },
  {
+  "title": "Passengers – gruppo di lettura ragazzi 14–18: Poirot a Styles Court",
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "time": "15:30",
+  "end_time": "",
+  "venue": "Biblioteca Tilane, piazza della Divina Commedia 3, Paderno Dugnano",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/biglietti-passengers-poirot-a-styles-court-di-agatha-christie-2003072042400",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Bookclub"
+ },
+ {
   "title": "Libellula BookClub – Gli uomini mi spiegano le cose, Rebecca Solnit",
   "start": "2026-12-16",
   "end": "2026-12-16",
@@ -227,5 +251,29 @@
   "url": "https://www.eventbrite.it/e/biglietti-storia-del-natale-incontro-con-alessandro-vanoli-2004661651965",
   "note": "Prenotazione su Eventbrite",
   "cat": "Presentazione libro"
+ },
+ {
+  "title": "Finché il caffè è caldo – gruppo di lettura: La bastarda di Istanbul di Elif Shafak",
+  "start": "2027-01-18",
+  "end": "2027-01-18",
+  "time": "10:00",
+  "end_time": "12:00",
+  "venue": "Biblioteca Tilane, piazza della Divina Commedia 3, Paderno Dugnano",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/biglietti-la-bastarda-di-istanbul-di-elif-shafak-finche-il-caffe-e-caldo-1997553190365",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Bookclub"
+ },
+ {
+  "title": "Parole rampanti – gruppo di lettura: Amatissima di Toni Morrison",
+  "start": "2027-01-19",
+  "end": "2027-01-19",
+  "time": "20:45",
+  "end_time": "22:00",
+  "venue": "Biblioteca Tilane, piazza della Divina Commedia 3, Paderno Dugnano",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/biglietti-amatissima-di-toni-morrison-parole-rampanti-1999163461730",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Bookclub"
  }
 ]

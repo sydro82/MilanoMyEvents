@@ -1,7 +1,7 @@
 [
  {
   "title": "Correspondences – Soundwalk Collective & Patti Smith",
-  "start": "2026-12-03",
+  "start": "2026-12-04",
   "end": "2027-03-07",
   "time": "",
   "end_time": "",
@@ -13,7 +13,7 @@
  },
  {
   "title": "Ettore Sottsass. Design Metaphors",
-  "start": "2026-12-03",
+  "start": "2026-12-04",
   "end": "2027-01-17",
   "time": "",
   "end_time": "",
@@ -25,25 +25,13 @@
  },
  {
   "title": "Collezione Giovanni Sacchi",
-  "start": "2026-12-03",
+  "start": "2026-12-04",
   "end": "2027-01-24",
   "time": "",
   "end_time": "",
   "venue": "Triennale Milano, viale Alemagna 6",
   "price": "",
   "url": "https://triennale.org/eventi/collezione-giovanni-sacchi",
-  "note": "",
-  "cat": "Mostra"
- },
- {
-  "title": "Paolo Tilche. La libertà del design di tutti i giorni",
-  "start": "2026-12-11",
-  "end": "2027-03-21",
-  "time": "",
-  "end_time": "",
-  "venue": "Triennale Milano, viale Alemagna 6",
-  "price": "Gratuito",
-  "url": "https://triennale.org/eventi/paolo-tilche-liberta-design-tutti-giorni",
   "note": "",
   "cat": "Mostra"
  },
@@ -84,28 +72,28 @@
   "cat": "Incontro"
  },
  {
-  "title": "Cinémathèque Psychédélique – listening session",
-  "start": "2026-12-11",
-  "end": "2026-12-11",
-  "time": "11:30",
+  "title": "Ascolti d'autore: Colapesce presenta “Musica per alberghi”",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "time": "19:00",
   "end_time": "",
   "venue": "Triennale Milano, viale Alemagna 6",
   "price": "Gratuito",
-  "url": "https://triennale.org/eventi/cinematheque-psychedelique",
-  "note": "Rassegna SLAM",
+  "url": "https://triennale.org/eventi/ascolti-autore-colapesce",
+  "note": "",
   "cat": "Musica"
  },
  {
-  "title": "Sentimental Value(s) – listening session",
+  "title": "Paolo Tilche. La libertà del design di tutti i giorni",
   "start": "2026-12-11",
-  "end": "2026-12-11",
-  "time": "15:00",
+  "end": "2027-03-21",
+  "time": "",
   "end_time": "",
   "venue": "Triennale Milano, viale Alemagna 6",
-  "price": "",
-  "url": "https://triennale.org/eventi/sentimental-values",
-  "note": "Sold out · Rassegna SLAM",
-  "cat": "Musica"
+  "price": "Gratuito",
+  "url": "https://triennale.org/eventi/paolo-tilche-liberta-design-tutti-giorni",
+  "note": "",
+  "cat": "Mostra"
  },
  {
   "title": "La rinascita di un cult – laboratorio sul restauro di SMOG (1962)",
@@ -120,6 +108,54 @@
   "cat": "Laboratorio"
  },
  {
+  "title": "Cinémathèque Psychédélique – listening session",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "11:30",
+  "end_time": "",
+  "venue": "Triennale Milano, viale Alemagna 6",
+  "price": "Gratuito",
+  "url": "https://triennale.org/eventi/cinematheque-psychedelique",
+  "note": "Rassegna SLAM",
+  "cat": "Musica"
+ },
+ {
+  "title": "Nino, un film su Nino Rota – incontro",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "12:00",
+  "end_time": "",
+  "venue": "Triennale Milano, viale Alemagna 6",
+  "price": "Gratuito",
+  "url": "https://triennale.org/eventi/nino-rota",
+  "note": "Rassegna SLAM",
+  "cat": "Incontro"
+ },
+ {
+  "title": "Sentimental Value(s) – listening session",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "15:00",
+  "end_time": "",
+  "venue": "Triennale Milano, viale Alemagna 6",
+  "price": "",
+  "url": "https://triennale.org/eventi/sentimental-values",
+  "note": "Sold out · Rassegna SLAM",
+  "cat": "Musica"
+ },
+ {
+  "title": "WhoSampled: exploring the DNA of music – listening session",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "16:30",
+  "end_time": "",
+  "venue": "Triennale Milano, viale Alemagna 6",
+  "price": "",
+  "url": "https://triennale.org/eventi/exploring-the-dna-of-music",
+  "note": "Sold out · Rassegna SLAM",
+  "cat": "Musica"
+ },
+ {
   "title": "Inside the Ultrascore – workshop",
   "start": "2026-12-12",
   "end": "2026-12-12",
@@ -129,6 +165,18 @@
   "price": "Gratuito",
   "url": "https://triennale.org/eventi/inside-ultrascore",
   "note": "Rassegna SLAM",
+  "cat": "Laboratorio"
+ },
+ {
+  "title": "Matì. Design da toccare – percorso multisensoriale al Museo del Design",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "15:30",
+  "end_time": "",
+  "venue": "Triennale Milano, viale Alemagna 6",
+  "price": "",
+  "url": "https://triennale.org/eventi/mati-dicembre-2026",
+  "note": "",
   "cat": "Laboratorio"
  },
  {
@@ -144,42 +192,6 @@
   "cat": "Musica"
  },
  {
-  "title": "Milano. L’epoca nera degli anni Settanta – racconto dal vivo",
-  "start": "2026-12-13",
-  "end": "2026-12-13",
-  "time": "17:30",
-  "end_time": "",
-  "venue": "Triennale Milano, viale Alemagna 6",
-  "price": "",
-  "url": "https://triennale.org/eventi/milano-settanta-nazzi",
-  "note": "Rassegna SLAM",
-  "cat": "Teatro"
- },
- {
-  "title": "Ascolti d'autore: Colapesce presenta “Musica per alberghi”",
-  "start": "2026-12-10",
-  "end": "2026-12-10",
-  "time": "19:00",
-  "end_time": "",
-  "venue": "Triennale Milano, viale Alemagna 6",
-  "price": "Gratuito",
-  "url": "https://triennale.org/eventi/ascolti-autore-colapesce",
-  "note": "",
-  "cat": "Musica"
- },
- {
-  "title": "Matì. Design da toccare – percorso multisensoriale al Museo del Design",
-  "start": "2026-12-12",
-  "end": "2026-12-12",
-  "time": "15:30",
-  "end_time": "",
-  "venue": "Triennale Milano, viale Alemagna 6",
-  "price": "",
-  "url": "https://triennale.org/eventi/mati-dicembre-2026",
-  "note": "",
-  "cat": "Laboratorio"
- },
- {
   "title": "La materia ricorda – laboratorio per bambini e adulti (mostra Nivola)",
   "start": "2026-12-13",
   "end": "2026-12-13",
@@ -193,16 +205,16 @@
   "kids": "adatto"
  },
  {
-  "title": "Nino, un film su Nino Rota – incontro",
-  "start": "2026-12-11",
-  "end": "2026-12-11",
-  "time": "12:00",
+  "title": "Milano. L’epoca nera degli anni Settanta – racconto dal vivo",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "17:30",
   "end_time": "",
   "venue": "Triennale Milano, viale Alemagna 6",
-  "price": "Gratuito",
-  "url": "https://triennale.org/eventi/nino-rota",
-  "note": "Rassegna SLAM",
-  "cat": "Incontro"
+  "price": "",
+  "url": "https://triennale.org/eventi/milano-settanta-nazzi",
+  "note": "Sold out · Rassegna SLAM",
+  "cat": "Teatro"
  },
  {
   "title": "muse – performance (anteprima a Pirelli HangarBicocca)",

@@ -1,29 +1,5 @@
 [
  {
-  "title": "PAAC – Picture as a Concert",
-  "start": "2026-12-02",
-  "end": "2026-12-02",
-  "time": "21:00",
-  "end_time": "23:30",
-  "venue": "Corte dei Miracoli, via Mortara 4",
-  "price": "7€",
-  "url": "https://www.latigredicarta.it/corte_dei_miracoli/evento/paac-picture-as-a-concert/",
-  "note": "",
-  "cat": "Concerto"
- },
- {
-  "title": "CENA POETICA!",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
-  "time": "21:00",
-  "end_time": "23:30",
-  "venue": "Corte dei Miracoli, via Mortara 4",
-  "price": "3€",
-  "url": "https://www.latigredicarta.it/corte_dei_miracoli/evento/cena-poetica/",
-  "note": "",
-  "cat": "Incontro"
- },
- {
   "title": "Jam hip-hop funky r&b, opening: LIGHTWORKS",
   "start": "2026-12-04",
   "end": "2026-12-04",
@@ -144,6 +120,18 @@
   "cat": "Concerto"
  },
  {
+  "title": "#NUOVIPOVERI / Sempre più poverə edition",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "16:30",
+  "end_time": "18:30",
+  "venue": "Corte dei Miracoli, via Mortara 4",
+  "price": "Gratis",
+  "url": "https://www.latigredicarta.it/corte_dei_miracoli/evento/nuovipoveri-sempre-piu-pover%c9%99-edition/",
+  "note": "",
+  "cat": "Teatro"
+ },
+ {
   "title": "Saturday Village Vanguard – Too Seriously Committed People",
   "start": "2026-12-12",
   "end": "2026-12-12",
@@ -228,6 +216,18 @@
   "cat": "Concerto"
  },
  {
+  "title": "Souvenir de Django – Gipsy Jam, opening: Centolanza / Pellegrini",
+  "start": "2026-12-18",
+  "end": "2026-12-18",
+  "time": "21:00",
+  "end_time": "23:30",
+  "venue": "Corte dei Miracoli, via Mortara 4",
+  "price": "7€",
+  "url": "https://www.latigredicarta.it/corte_dei_miracoli/evento/souvenir-de-django-gipsy-jam-opening-woody-gipsy-band/",
+  "note": "",
+  "cat": "Concerto"
+ },
+ {
   "title": "Saturday Village Vanguard – ATACAMA",
   "start": "2026-12-19",
   "end": "2026-12-19",
@@ -248,6 +248,18 @@
   "venue": "Corte dei Miracoli, via Mortara 4",
   "price": "5€",
   "url": "https://www.latigredicarta.it/corte_dei_miracoli/evento/lacortejam-opening-rafael-schilt-4tet/",
+  "note": "",
+  "cat": "Concerto"
+ },
+ {
+  "title": "JAM BRASILIANA!",
+  "start": "2026-12-21",
+  "end": "2026-12-21",
+  "time": "21:00",
+  "end_time": "23:30",
+  "venue": "Corte dei Miracoli, via Mortara 4",
+  "price": "5€",
+  "url": "https://www.latigredicarta.it/corte_dei_miracoli/evento/jam-brasiliana-2/",
   "note": "",
   "cat": "Concerto"
  },

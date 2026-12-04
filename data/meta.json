@@ -1,17 +1,17 @@
 {
  "snapshot": "2026-12-04",
- "updated": "4 dicembre 2026, 11:58",
+ "updated": "4 dicembre 2026, 12:03",
  "sources": [
   {
    "name": "Corte dei Miracoli",
    "url": "https://www.latigredicarta.it/corte_dei_miracoli/calendario/",
-   "status": "OK · 24",
+   "status": "OK · 25",
    "cls": "ok"
   },
   {
    "name": "Biko",
    "url": "https://www.bikoclub.net/",
-   "status": "OK · 16",
+   "status": "OK · 14",
    "cls": "ok"
   },
   {
@@ -23,25 +23,25 @@
   {
    "name": "Better Together (sito)",
    "url": "https://www.bettertogetherspace.it/#ritrovi",
-   "status": "OK · 14",
+   "status": "OK · 12",
    "cls": "ok"
   },
   {
    "name": "Better Together (IG)",
    "url": "https://www.instagram.com/better.together.space/",
-   "status": "OK · 7",
+   "status": "OK · 2",
    "cls": "ok"
   },
   {
    "name": "Nidaba",
    "url": "https://nidaba.it/concerti/concerti/",
-   "status": "OK · 15",
+   "status": "OK · 14",
    "cls": "ok"
   },
   {
    "name": "Planetario",
    "url": "https://booking.lofficina.eu/Sito/Default.aspx?partner=PLAN",
-   "status": "OK · 65",
+   "status": "OK · 62",
    "cls": "ok"
   },
   {
@@ -53,7 +53,7 @@
   {
    "name": "Triennale Milano",
    "url": "https://triennale.org/en/program",
-   "status": "OK · 19",
+   "status": "OK · 20",
    "cls": "ok"
   },
   {
@@ -71,7 +71,7 @@
   {
    "name": "Volontari per Milano",
    "url": "https://volontariato.comune.milano.it/eventi/volontari-per-milano",
-   "status": "OK · 15",
+   "status": "OK · 16",
    "cls": "ok"
   },
   {
@@ -83,19 +83,19 @@
   {
    "name": "Biblioteche di Milano",
    "url": "https://milano.biblioteche.it/events",
-   "status": "OK · 149",
+   "status": "OK · 143",
    "cls": "ok"
   },
   {
    "name": "Milano da Scrocco",
    "url": "https://www.milanodascrocco.com/eventi.php",
-   "status": "OK · 37",
+   "status": "OK · 36",
    "cls": "ok"
   },
   {
    "name": "Teatri Possibili",
    "url": "https://www.teatripossibili.it/eventi/elenco/",
-   "status": "OK · 15",
+   "status": "OK · 20",
    "cls": "ok"
   },
   {
@@ -107,19 +107,19 @@
   {
    "name": "Nati per vivere a Milano (IG)",
    "url": "https://www.instagram.com/natipervivereamilano/",
-   "status": "OK · 5",
+   "status": "OK · 8",
    "cls": "ok"
   },
   {
    "name": "DICE",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-   "status": "OK · 146",
+   "status": "OK · 148",
    "cls": "ok"
   },
   {
    "name": "Milanoguida (visite guidate)",
    "url": "https://www.milanoguida.com/calendario/",
-   "status": "OK · 102",
+   "status": "OK · 101",
    "cls": "ok"
   },
   {
@@ -131,7 +131,7 @@
   {
    "name": "Eventbrite – presentazioni libri",
    "url": "https://www.eventbrite.it/d/italy--milano/presentazione-libro/",
-   "status": "OK · 19",
+   "status": "OK · 23",
    "cls": "ok"
   }
  ]

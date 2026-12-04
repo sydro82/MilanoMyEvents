@@ -12,16 +12,40 @@
   "cat": "Mercatino"
  },
  {
-  "title": "Accensione albero di Natale – Galleria Vittorio Emanuele",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
-  "time": "17:00",
-  "end_time": "18:00",
+  "title": "Portanuova: pista di pattinaggio e albero di Piazza Gae Aulenti",
+  "start": "2026-12-04",
+  "end": "2027-01-10",
+  "time": "",
+  "end_time": "",
+  "venue": "Piazza Gae Aulenti",
+  "price": "",
+  "url": "https://www.instagram.com/natipervivereamilano/reel/DghXnZuxn4y/",
+  "note": "Albero fino al 6/1, pista fino al 10/1. Dal post Instagram del 04/12",
+  "cat": "Natale"
+ },
+ {
+  "title": "Portanuova Holiday Lab – laboratori creativi gratuiti",
+  "start": "2026-12-04",
+  "end": "2026-12-20",
+  "time": "",
+  "end_time": "",
+  "venue": "Portanuova, Piazza Gae Aulenti",
+  "price": "Gratuito",
+  "url": "https://www.instagram.com/natipervivereamilano/reel/DghXnZuxn4y/",
+  "note": "Info-point, Elf Post Office, photo-booth; prenotazione sull'app Portanuova Milano. Dal post Instagram del 04/12",
+  "cat": "Laboratorio"
+ },
+ {
+  "title": "Albero delle Meraviglie e \"Valzer delle Ore\" – Galleria Vittorio Emanuele II",
+  "start": "2026-12-04",
+  "end": "2027-01-06",
+  "time": "10:00",
+  "end_time": "20:00",
   "venue": "Galleria Vittorio Emanuele II",
   "price": "",
-  "url": "https://www.instagram.com/natipervivereamilano/reel/DgPXduHxGul/",
-  "note": "Orario indicativo tra le 17 e le 18, può variare. Dal post Instagram del 27/11",
-  "cat": "Festa"
+  "url": "https://www.instagram.com/natipervivereamilano/reel/Dgfqw8Wxnla/",
+  "note": "Albero di 12 m con casette e trenino; giochi di luce ogni ora dalle 10 alle 20. Dal post Instagram del 03/12",
+  "cat": "Natale"
  },
  {
   "title": "Accensione albero di Natale – Piazza Duomo",
@@ -34,6 +58,18 @@
   "url": "https://www.instagram.com/natipervivereamilano/reel/DgFd8saR9Xw/",
   "note": "Dal post Instagram del 23/11",
   "cat": "Festa"
+ },
+ {
+  "title": "Portanuova: show ed eventi di Natale nei weekend",
+  "start": "2026-12-05",
+  "end": "2026-12-22",
+  "time": "",
+  "end_time": "",
+  "venue": "Portanuova, Piazza Gae Aulenti",
+  "price": "",
+  "url": "https://www.instagram.com/natipervivereamilano/reel/DghXnZuxn4y/",
+  "note": "Nei weekend: pattinaggio sincronizzato, marching band, Babbo Natale; programma sull'app Portanuova Milano. Dal post Instagram del 04/12",
+  "cat": "Natale"
  },
  {
   "title": "Accensione albero di Natale Harry Potter – Piazza della Scala",

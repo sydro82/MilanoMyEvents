@@ -1,30 +1,6 @@
 [
  {
   "title": "Ritrovo Better Together",
-  "start": "2026-12-02",
-  "end": "2026-12-02",
-  "time": "09:00",
-  "end_time": "18:30",
-  "venue": "Lato B, viale Pasubio 14 (M2 Garibaldi)",
-  "price": "5€ primo mese / 12€ singolo / 40€ mese",
-  "url": "https://www.bettertogetherspace.it/#ritrovi",
-  "note": "Coworking 9–19, circoli di dialogo 11 e 16, pasti conviviali. Tessera dello spazio richiesta.",
-  "cat": "Ritrovo"
- },
- {
-  "title": "Ritrovo Better Together",
-  "start": "2026-12-03",
-  "end": "2026-12-03",
-  "time": "09:00",
-  "end_time": "23:00",
-  "venue": "ParteciPrato, via Faravelli 31 (M5 Portello)",
-  "price": "5€ primo mese / 12€ singolo / 40€ mese",
-  "url": "https://www.bettertogetherspace.it/#ritrovi",
-  "note": "Coworking 9–19, circoli di dialogo 11 e 16, pasti conviviali. Tessera dello spazio richiesta.",
-  "cat": "Ritrovo"
- },
- {
-  "title": "Ritrovo Better Together",
   "start": "2026-12-04",
   "end": "2026-12-04",
   "time": "09:00",
@@ -164,7 +140,7 @@
   "venue": "Lato B, viale Pasubio 14 (M2 Garibaldi)",
   "price": "5€ primo mese / 12€ singolo / 40€ mese",
   "url": "https://www.bettertogetherspace.it/#ritrovi",
-  "note": "Coworking 9–19, circoli di dialogo 11 e 16, pasti conviviali. Tessera dello spazio richiesta.",
+  "note": "Coworking 9–19, circoli di dialogo 11 e 16, pasti conviviali. Cena conviviale di Natale. Tessera dello spazio richiesta.",
   "cat": "Ritrovo"
  }
 ]
