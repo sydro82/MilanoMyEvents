@@ -134,5 +134,17 @@
   "url": "https://experience.regione.lombardia.it/it/palazzo-lombardia/belvedere",
   "note": "Apertura natalizia. Prenotazione obbligatoria di giorno e fascia oraria sul portale di Regione Lombardia (link)",
   "cat": "Visita"
+ },
+ {
+  "title": "NAZA – proiezione gratuita del docufilm",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "time": "18:30",
+  "end_time": "20:30",
+  "venue": "Camera del Lavoro di Milano, corso di Porta Vittoria 43",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/naza-proiezione-gratuita-9-dicembre-tickets-2005903715009",
+  "note": "Docufilm indipendente, proiezione alle 18:45. Prenotazione su Eventbrite",
+  "cat": "Cinema"
  }
 ]
