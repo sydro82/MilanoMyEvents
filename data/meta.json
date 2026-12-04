@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-04",
- "updated": "4 dicembre 2026, 11:51",
+ "updated": "4 dicembre 2026, 11:58",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -132,12 +132,6 @@
    "name": "Eventbrite – presentazioni libri",
    "url": "https://www.eventbrite.it/d/italy--milano/presentazione-libro/",
    "status": "OK · 19",
-   "cls": "ok"
-  },
-  {
-   "name": "Empty Festival / FE Fabbrica dell'Esperienza",
-   "url": "https://www.eventbrite.it/o/12453706959",
-   "status": "OK · 1",
    "cls": "ok"
   }
  ]
