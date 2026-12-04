@@ -1,6 +1,6 @@
 {
- "snapshot": "2026-12-03",
- "updated": "3 dicembre 2026, 18:01",
+ "snapshot": "2026-12-04",
+ "updated": "4 dicembre 2026, 11:43",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -120,6 +120,12 @@
    "name": "Milanoguida (visite guidate)",
    "url": "https://www.milanoguida.com/calendario/",
    "status": "OK · 102",
+   "cls": "ok"
+  },
+  {
+   "name": "Libri Corti | Bookclub",
+   "url": "https://www.eventbrite.it/o/121390550061",
+   "status": "OK · 1",
    "cls": "ok"
   }
  ]
