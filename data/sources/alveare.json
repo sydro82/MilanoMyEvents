@@ -1,17 +1,5 @@
 [
  {
-  "title": "Rumori di fondo – Taskayali × Ruperto live",
-  "start": "2026-12-05",
-  "end": "2026-12-05",
-  "time": "21:00",
-  "end_time": "23:00",
-  "venue": "Alveare Culturale Studio, via Carlo Imbonati 12",
-  "price": "Da 12 €",
-  "url": "https://www.eventbrite.it/e/rumori-di-fondo-taskayali-ruperto-live-alveare-culturale-tickets-2004388015511",
-  "note": "Prenotazione su Eventbrite",
-  "cat": "Concerto"
- },
- {
   "title": "ApprofonDISCO – ascolto collettivo con Amore Audio",
   "start": "2026-12-14",
   "end": "2026-12-14",
@@ -22,5 +10,29 @@
   "url": "https://www.eventbrite.it/e/approfondisco-ascolto-collettivo-con-amore-audio-tickets-2005476313640",
   "note": "Prenotazione su Eventbrite",
   "cat": "Musica"
+ },
+ {
+  "title": "Fai a pezzi il tuo CV",
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "time": "19:00",
+  "end_time": "21:00",
+  "venue": "Alveare Culturale Studio, via Carlo Imbonati 12",
+  "price": "38,56 €",
+  "url": "https://www.eventbrite.it/e/fai-a-pezzi-il-tuo-cv-tickets-2004951110744",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Corso"
+ },
+ {
+  "title": "Oroscopo d'inverno – serata di divulgazione astrologica con Xander",
+  "start": "2026-12-18",
+  "end": "2026-12-18",
+  "time": "20:30",
+  "end_time": "22:30",
+  "venue": "Alveare Culturale Studio, via Carlo Imbonati 12",
+  "price": "Da 11,88 €",
+  "url": "https://www.eventbrite.it/e/oroscopo-dinverno-serata-di-divulgazione-astrologica-con-xander-tickets-2005700603497",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Incontro"
  }
 ]

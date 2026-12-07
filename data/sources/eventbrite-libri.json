@@ -1,29 +1,5 @@
 [
  {
-  "title": "Tommaso Zorzi – presentazione e firmacopie de Il Menabò dell'Ozio",
-  "start": "2026-12-04",
-  "end": "2026-12-04",
-  "time": "17:00",
-  "end_time": "20:00",
-  "venue": "Frab's, via Sirtori 11",
-  "price": "Gratuito",
-  "url": "https://www.eventbrite.it/e/tommaso-zorzi-at-frabs-presentazione-e-firmacopie-de-il-menabo-dellozio-tickets-2005580541388",
-  "note": "Prenotazione su Eventbrite",
-  "cat": "Presentazione libro"
- },
- {
-  "title": "\"La guerra segreta\" di Antonio Talia – presentazione",
-  "start": "2026-12-04",
-  "end": "2026-12-04",
-  "time": "17:30",
-  "end_time": "19:00",
-  "venue": "Libreria Egea, viale Bligny 22",
-  "price": "Gratuito",
-  "url": "https://www.eventbrite.it/e/la-guerra-segreta-tickets-2005405227018",
-  "note": "Prenotazione su Eventbrite",
-  "cat": "Presentazione libro"
- },
- {
   "title": "Bestiola di Jonathan Bazzi – presentazione",
   "start": "2026-12-09",
   "end": "2026-12-09",
@@ -32,6 +8,18 @@
   "venue": "Pasticceria Nepà, via San Gregorio 45",
   "price": "Gratuito",
   "url": "https://www.eventbrite.it/e/presentazione-del-libro-bestiola-di-jonathan-bazzi-tickets-2005627576070",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Presentazione libro"
+ },
+ {
+  "title": "Morte o miracoli",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "time": "19:00",
+  "end_time": "",
+  "venue": "Noi Libreria, via delle Leghe 18",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/biglietti-morte-o-miracoli-2004808790059",
   "note": "Prenotazione su Eventbrite",
   "cat": "Presentazione libro"
  },
@@ -253,6 +241,18 @@
   "cat": "Presentazione libro"
  },
  {
+  "title": "\"Magia verde e Ruota dell'Anno\" con Giorgia Farano – presentazione",
+  "start": "2026-12-19",
+  "end": "2026-12-19",
+  "time": "18:30",
+  "end_time": "20:00",
+  "venue": "Libreria Esoterica Ecumenica 1968, via dell'Unione 7",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/presentazione-del-libro-magia-verde-e-ruota-dellanno-con-giorgia-farano-tickets-2004278647388",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Presentazione libro"
+ },
+ {
   "title": "Finché il caffè è caldo – gruppo di lettura: La bastarda di Istanbul di Elif Shafak",
   "start": "2027-01-18",
   "end": "2027-01-18",
@@ -275,5 +275,17 @@
   "url": "https://www.eventbrite.it/e/biglietti-amatissima-di-toni-morrison-parole-rampanti-1999163461730",
   "note": "Prenotazione su Eventbrite",
   "cat": "Bookclub"
+ },
+ {
+  "title": "\"Che fare in caso di… Prontuario di rimedi naturali\" – presentazione",
+  "start": "2027-01-23",
+  "end": "2027-01-23",
+  "time": "17:30",
+  "end_time": "19:00",
+  "venue": "Libreria Esoterica Ecumenica 1968, via dell'Unione 7",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/presentazione-che-fare-in-caso-di-prontuario-di-rimedi-naturali-tickets-2005286039525",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Presentazione libro"
  }
 ]

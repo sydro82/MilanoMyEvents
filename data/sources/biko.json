@@ -1,29 +1,5 @@
 [
  {
-  "title": "Mixed Feelings w/ Devon Rexi live + Venerus B2B Physical Therapy + Blinky",
-  "start": "2026-12-04",
-  "end": "2026-12-04",
-  "time": "22:00",
-  "end_time": "",
-  "venue": "Biko",
-  "price": "16,50€ prev.",
-  "url": "https://dice.fm/event/3kqelg-mixed-feelings-w-devon-rexi-venerus-b2b-physical-therapy-blinky-4th-dec-biko-milano-tickets",
-  "note": "Tessera Arci obbligatoria",
-  "cat": "Concerto"
- },
- {
-  "title": "a nice noise – the cut of your jib",
-  "start": "2026-12-05",
-  "end": "2026-12-05",
-  "time": "21:00",
-  "end_time": "",
-  "venue": "Biko",
-  "price": "da 13,80€ prev.",
-  "url": "https://dice.fm/event/dlg9ge-a-nice-noise-the-cut-of-your-jib-5th-dec-biko-milano-tickets",
-  "note": "Tessera Arci obbligatoria",
-  "cat": "Concerto"
- },
- {
   "title": "Claudio Covato + Vittoria Sciacca",
   "start": "2026-12-09",
   "end": "2026-12-09",
@@ -72,6 +48,30 @@
   "cat": "Concerto"
  },
  {
+  "venue": "Biko",
+  "note": "Tessera Arci obbligatoria · 20:00 principianti, 21:00 intermedi/avanzati",
+  "end_time": "",
+  "title": "Corso di Tango con Roberto Angelica e Natalia Cristofaro",
+  "start": "2026-12-14",
+  "end": "2026-12-14",
+  "time": "20:00",
+  "price": "",
+  "url": "https://www.bikoclub.net/",
+  "cat": "Corso"
+ },
+ {
+  "venue": "Biko",
+  "note": "Tessera Arci obbligatoria",
+  "end_time": "02:00",
+  "title": "Milonga irRIVErente w/ Ausländer",
+  "start": "2026-12-14",
+  "end": "2026-12-14",
+  "time": "22:00",
+  "price": "10€",
+  "url": "https://www.bikoclub.net/",
+  "cat": "Ballo"
+ },
+ {
   "title": "Puntuale Festival 4 – Brian Eno's Music for Airports",
   "start": "2026-12-16",
   "end": "2026-12-16",
@@ -96,6 +96,18 @@
   "cat": "Concerto"
  },
  {
+  "venue": "Biko",
+  "note": "Tessera Arci obbligatoria",
+  "end_time": "",
+  "title": "SOUL CIRCUS – Christmas Party",
+  "start": "2026-12-18",
+  "end": "2026-12-18",
+  "time": "22:00",
+  "price": "16,50€ prev.",
+  "url": "https://dice.fm/event/kx68oq-soul-circus-christmas-party-18th-dec-biko-milano-tickets",
+  "cat": "Concerto"
+ },
+ {
   "title": "Milano Oldies Club w/ Tiny T",
   "start": "2026-12-19",
   "end": "2026-12-19",
@@ -105,6 +117,30 @@
   "price": "da 10€ prev.",
   "url": "https://dice.fm/event/vvp36l-milano-oldies-club-w-tiny-t-19th-dec-biko-milano-tickets",
   "note": "Tessera Arci obbligatoria",
+  "cat": "Ballo"
+ },
+ {
+  "venue": "Biko",
+  "note": "Tessera Arci obbligatoria · 20:00 principianti, 21:00 intermedi/avanzati",
+  "end_time": "",
+  "title": "Corso di Tango con Roberto Angelica e Natalia Cristofaro",
+  "start": "2026-12-21",
+  "end": "2026-12-21",
+  "time": "20:00",
+  "price": "",
+  "url": "https://www.bikoclub.net/",
+  "cat": "Corso"
+ },
+ {
+  "venue": "Biko",
+  "note": "Tessera Arci obbligatoria",
+  "end_time": "02:00",
+  "title": "Milonga irRIVErente w/ Ausländer",
+  "start": "2026-12-21",
+  "end": "2026-12-21",
+  "time": "22:00",
+  "price": "10€",
+  "url": "https://www.bikoclub.net/",
   "cat": "Ballo"
  },
  {

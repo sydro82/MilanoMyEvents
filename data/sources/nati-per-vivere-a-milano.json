@@ -48,18 +48,6 @@
   "cat": "Natale"
  },
  {
-  "title": "Accensione albero di Natale – Piazza Duomo",
-  "start": "2026-12-04",
-  "end": "2026-12-04",
-  "time": "17:00",
-  "end_time": "",
-  "venue": "Piazza Duomo",
-  "price": "",
-  "url": "https://www.instagram.com/natipervivereamilano/reel/DgFd8saR9Xw/",
-  "note": "Dal post Instagram del 23/11",
-  "cat": "Festa"
- },
- {
   "title": "Portanuova: show ed eventi di Natale nei weekend",
   "start": "2026-12-05",
   "end": "2026-12-22",
@@ -72,27 +60,15 @@
   "cat": "Natale"
  },
  {
-  "title": "Accensione albero di Natale Harry Potter – Piazza della Scala",
+  "title": "Fiera degli Oh Bej! Oh Bej! al Castello Sforzesco",
   "start": "2026-12-05",
-  "end": "2026-12-05",
-  "time": "17:00",
-  "end_time": "18:00",
-  "venue": "Piazza della Scala",
-  "price": "",
-  "url": "https://www.instagram.com/natipervivereamilano/reel/DgPXduHxGul/",
-  "note": "Orario indicativo tra le 17 e le 18, può variare. Dal post Instagram del 27/11",
-  "cat": "Festa"
- },
- {
-  "title": "Accensione albero di Natale – Piazza San Babila",
-  "start": "2026-12-06",
-  "end": "2026-12-06",
-  "time": "17:00",
-  "end_time": "18:00",
-  "venue": "Piazza San Babila",
-  "price": "",
-  "url": "https://www.instagram.com/natipervivereamilano/reel/DgPXduHxGul/",
-  "note": "Orario indicativo tra le 17 e le 18, può variare. Dal post Instagram del 27/11",
-  "cat": "Festa"
+  "end": "2026-12-08",
+  "time": "08:30",
+  "end_time": "21:00",
+  "venue": "Piazza Castello, Milano (M1 Cairoli)",
+  "price": "Ingresso libero",
+  "url": "https://www.instagram.com/natipervivereamilano/reel/DgngQIRxmCI/",
+  "note": "Tutti i giorni 8:30–21. Dal post Instagram del 06/12",
+  "cat": "Mercatino"
  }
 ]

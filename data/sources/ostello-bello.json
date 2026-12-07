@@ -1,39 +1,15 @@
 [
  {
-  "title": "La indovino con una – music quiz con Il PoIi",
-  "start": "2026-12-04",
-  "end": "2026-12-04",
-  "time": "20:30",
+  "title": "Comedy Night – open mic",
+  "start": "2026-12-07",
+  "end": "2026-12-07",
+  "time": "21:00",
   "end_time": "",
   "venue": "Ostello Bello Milano Duomo, via Medici 4",
   "price": "Gratuito",
-  "url": "https://www.eventbrite.it/e/biglietti-la-indovino-con-una-music-quiz-con-il-poii-ostello-bello-milano-duomo-2005529190797",
+  "url": "https://www.eventbrite.it/e/biglietti-comedy-night-open-mic-ostello-bello-milano-duomo-2005695686791",
   "note": "Prenotazione su Eventbrite",
-  "cat": "Socialità"
- },
- {
-  "title": "Maledetto karaoke night",
-  "start": "2026-12-05",
-  "end": "2026-12-05",
-  "time": "21:00",
-  "end_time": "",
-  "venue": "Ostello Bello Milano Centrale, via Lepetit 33",
-  "price": "Gratuito",
-  "url": "https://www.eventbrite.it/e/biglietti-maldetto-karaoke-night-ostello-bello-milano-centrale-2003970334215",
-  "note": "Prenotazione su Eventbrite",
-  "cat": "Socialità"
- },
- {
-  "title": "Groove's Band – live music",
-  "start": "2026-12-06",
-  "end": "2026-12-06",
-  "time": "20:30",
-  "end_time": "",
-  "venue": "Ostello Bello Milano Centrale, via Lepetit 33",
-  "price": "Gratuito",
-  "url": "https://www.eventbrite.it/e/biglietti-grooves-band-livemusic-ostello-bello-milano-centrale-2005637662238",
-  "note": "Prenotazione su Eventbrite",
-  "cat": "Concerto"
+  "cat": "Stand-up"
  },
  {
   "title": "Game night con Adriana Tedeschi",
@@ -60,6 +36,30 @@
   "cat": "Laboratorio"
  },
  {
+  "title": "Dura finché dura",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "time": "19:00",
+  "end_time": "",
+  "venue": "Ostello Bello Milano Centrale, via Lepetit 33",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/biglietti-dura-finche-dura-ostello-bello-milano-centrale-2005498302409",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Serata"
+ },
+ {
+  "title": "Suona bene canta male – karaoke con band live",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "time": "20:30",
+  "end_time": "22:30",
+  "venue": "Ostello Bello Milano Centrale, via Lepetit 33",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/suona-bene-canta-male-karaoke-con-band-live-tickets-2005642996192",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Serata"
+ },
+ {
   "title": "Queer Panic!",
   "start": "2026-12-09",
   "end": "2026-12-09",
@@ -70,6 +70,18 @@
   "url": "https://www.eventbrite.it/e/biglietti-queer-panic-ostello-bello-milano-duomo-2005951040561",
   "note": "Prenotazione su Eventbrite",
   "cat": "Socialità"
+ },
+ {
+  "title": "Crochet workshop",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "time": "18:30",
+  "end_time": "",
+  "venue": "Ostello Bello Milano Duomo, via Medici 4",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/biglietti-crochet-workshop-ostello-bello-milano-duomo-2005768853635",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Laboratorio"
  },
  {
   "title": "La indovino con una – music quiz con Il PoIi",
@@ -96,18 +108,6 @@
   "cat": "Socialità"
  },
  {
-  "title": "Crochet workshop",
-  "start": "2026-12-10",
-  "end": "2026-12-10",
-  "time": "18:30",
-  "end_time": "",
-  "venue": "Ostello Bello Milano Duomo, via Medici 4",
-  "price": "Gratuito",
-  "url": "https://www.eventbrite.it/e/biglietti-crochet-workshop-ostello-bello-milano-duomo-2005768853635",
-  "note": "Prenotazione su Eventbrite",
-  "cat": "Laboratorio"
- },
- {
   "title": "Pottery class",
   "start": "2026-12-10",
   "end": "2026-12-10",
@@ -130,6 +130,18 @@
   "url": "https://www.eventbrite.it/e/biglietti-bis-ostello-bello-milano-centrale-2005854527889",
   "note": "Prenotazione su Eventbrite",
   "cat": "Socialità"
+ },
+ {
+  "title": "Bello Unplugged – Diego Gostoso live",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "20:30",
+  "end_time": "",
+  "venue": "Ostello Bello Milano Centrale, via Lepetit 33",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/biglietti-bello-unplugged-diego-gostoso-livemusic-2005909948654",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Concerto"
  },
  {
   "title": "Crochet workshop",

@@ -1,7 +1,7 @@
 [
  {
   "title": "Correspondences – Soundwalk Collective & Patti Smith",
-  "start": "2026-12-04",
+  "start": "2026-12-07",
   "end": "2027-03-07",
   "time": "",
   "end_time": "",
@@ -13,7 +13,7 @@
  },
  {
   "title": "Ettore Sottsass. Design Metaphors",
-  "start": "2026-12-04",
+  "start": "2026-12-07",
   "end": "2027-01-17",
   "time": "",
   "end_time": "",
@@ -25,7 +25,7 @@
  },
  {
   "title": "Collezione Giovanni Sacchi",
-  "start": "2026-12-04",
+  "start": "2026-12-07",
   "end": "2027-01-24",
   "time": "",
   "end_time": "",
@@ -34,18 +34,6 @@
   "url": "https://triennale.org/eventi/collezione-giovanni-sacchi",
   "note": "",
   "cat": "Mostra"
- },
- {
-  "title": "Asma Mhalla – Work in progress",
-  "start": "2026-12-04",
-  "end": "2026-12-04",
-  "time": "18:30",
-  "end_time": "",
-  "venue": "Triennale Milano, viale Alemagna 6",
-  "price": "",
-  "url": "https://triennale.org/eventi/asma-mhalla",
-  "note": "",
-  "cat": "Incontro"
  },
  {
   "title": "Corpo a corpo: Milva – la svolta synth-pop",
@@ -128,6 +116,18 @@
   "venue": "Triennale Milano, viale Alemagna 6",
   "price": "Gratuito",
   "url": "https://triennale.org/eventi/nino-rota",
+  "note": "Rassegna SLAM",
+  "cat": "Incontro"
+ },
+ {
+  "title": "Possiamo smettere di parlare dell’AI? – incontro",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "14:30",
+  "end_time": "",
+  "venue": "Triennale Milano, viale Alemagna 6",
+  "price": "Gratuito",
+  "url": "https://triennale.org/eventi/smettere-parlare-ai",
   "note": "Rassegna SLAM",
   "cat": "Incontro"
  },

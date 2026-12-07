@@ -135,21 +135,6 @@
   "free": true
  },
  {
-  "title": "“Verso il Sol Levante” – mostra gratuita, Fondazione Matalon",
-  "start": "2026-11-05",
-  "end": "2026-12-05",
-  "time": "10:00",
-  "end_time": "19:00",
-  "group": "Altro",
-  "cat": "Mostra",
-  "venue": "Milano",
-  "price": "Gratis / low cost",
-  "url": "https://www.milanodascrocco.com/evento.php?nome=1795_alla-fondazione-luciana-matalon-arriva-verso-il-sol-levante-una-mostra-gratuita-che-racconta-il-viaggio-della-vettor-pisani-in-giappone",
-  "note": "",
-  "kids": "adatto",
-  "free": true
- },
- {
   "title": "Costantino Nivola. Scolpire il vento – Triennale",
   "start": "2026-11-11",
   "end": "2027-02-14",
@@ -324,6 +309,18 @@
   "cat": "Natale"
  },
  {
+  "title": "FLUG MARKET – mercatini, artigianato, musica e workshop",
+  "start": "2026-12-05",
+  "end": "2026-12-07",
+  "time": "",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1882_natale-a-milano-2026-torna-flug-market-con-sei-giornate-tra-mercatini-artigianato-musica-e-workshop",
+  "note": "",
+  "cat": "Mercatino"
+ },
+ {
   "title": "Artigiano in Fiera 2026 (Rho) – espositori da tutto il mondo",
   "start": "2026-12-05",
   "end": "2026-12-13",
@@ -354,28 +351,40 @@
   "free": true
  },
  {
-  "title": "Prima domenica del mese: musei gratis a Milano",
-  "start": "2026-12-06",
-  "end": "2026-12-06",
-  "time": "10:00",
-  "end_time": "20:00",
+  "title": "“Accomodatevi” – installazione gratuita sugli arredi di Frattini, Biblioteca Parco Sempione",
+  "start": "2026-12-07",
+  "end": "2027-01-23",
+  "time": "",
+  "end_time": "19:00",
   "venue": "Milano",
   "price": "Gratis / low cost",
-  "url": "https://www.milanodascrocco.com/evento.php?nome=1790_prima-domenica-del-mese-musei-gratis-a-milano",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1894_alla-biblioteca-parco-sempione-arriva-accomodatevi-uninstallazione-gratuita-per-scoprire-e-utilizzare-gli-arredi-di-gianfranco-frattini",
   "note": "",
   "cat": "Mostra"
  },
  {
-  "title": "Pinacoteca Ambrosiana e Cripta di San Sepolcro – apertura serale a 3€",
-  "start": "2026-12-06",
-  "end": "2026-12-06",
-  "time": "18:00",
-  "end_time": "21:00",
+  "title": "Sant’Ambrogio: Pinacoteca Ambrosiana e Cripta di San Sepolcro gratis per i milanesi",
+  "start": "2026-12-07",
+  "end": "2026-12-07",
+  "time": "",
+  "end_time": "",
   "venue": "Milano",
   "price": "Gratis / low cost",
-  "url": "https://www.milanodascrocco.com/evento.php?nome=1875_pinacoteca-ambrosiana-e-cripta-di-san-sepolcro-apertura-serale-straordinaria-a-3-euro",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1906_santambrogio-2026-pinacoteca-ambrosiana-e-cripta-di-san-sepolcro-gratis-per-i-milanesi-il-7-dicembre",
   "note": "",
   "cat": "Mostra"
+ },
+ {
+  "title": "Prima Diffusa 2026 – la Prima della Scala gratis in 39 location",
+  "start": "2026-12-07",
+  "end": "2026-12-07",
+  "time": "18:00",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1901_prima-diffusa-2026-il-7-dicembre-la-prima-della-scala-si-potra-vedere-gratis-in-39-location-tra-milano-e-dintorni",
+  "note": "",
+  "cat": "Serata"
  },
  {
   "title": "Scintille di Musica – concerto gratuito in Duomo",
@@ -388,6 +397,18 @@
   "url": "https://www.milanodascrocco.com/evento.php?nome=1895_concerto-gratuito-in-duomo-a-milano-dal-2-dicembre-aprono-le-prenotazioni-per-scintille-di-musica",
   "note": "Prenotazioni aperte dal 2 dicembre",
   "cat": "Concerto"
+ },
+ {
+  "title": "Riapre la Pagoda di Piazza Gramsci – tre giorni di festa gratuita",
+  "start": "2026-12-11",
+  "end": "2026-12-13",
+  "time": "",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1904_riapre-la-pagoda-di-piazza-gramsci-tre-giorni-di-festa-gratuita-tra-teatro-musica-e-laboratori-per-bambini",
+  "note": "",
+  "cat": "Festival"
  },
  {
   "title": "ARTINO FAAA 2026 – arte, artigianato e design a Casa degli Artisti",
@@ -412,6 +433,90 @@
   "url": "https://www.milanodascrocco.com/evento.php?nome=1881_piantala-greenchmas-il-12-e-13-dicembre-torna-il-market-botanico-con-oltre-15000-piante-a-base-milano",
   "note": "",
   "cat": "Mercatino"
+ },
+ {
+  "title": "Mercatino di Natale sotto il Bosco Verticale",
+  "start": "2026-12-12",
+  "end": "2026-12-13",
+  "time": "10:00",
+  "end_time": "19:00",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1898_natale-a-milano-2026-sotto-il-bosco-verticale-un-mercatino-di-natale-tra-artigianato-e-creazioni-fatte-a-mano",
+  "note": "",
+  "cat": "Mercatino"
+ },
+ {
+  "title": "Babbo Running – corsa di 5 km vestiti da Babbo Natale",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "13:00",
+  "end_time": "17:00",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1891_natale-a-milano-2026-torna-la-babbo-running-la-corsa-di-5-km-vestiti-da-babbo-natale-e-per-la-prima-volta-da-elfi",
+  "note": "",
+  "cat": "Natale"
+ },
+ {
+  "title": "“Fatto a fette” – degustazioni gratuite di panettone",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "14:30",
+  "end_time": "20:00",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1886_natale-a-milano-2026-fatto-a-fette-un-pomeriggio-di-degustazioni-gratuite-alla-scoperta-del-panettone",
+  "note": "",
+  "cat": "Natale"
+ },
+ {
+  "title": "Le Cannibale e Mercato Isola – serata di Natale gratuita con dj set e street food",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "19:00",
+  "end_time": "23:00",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1899_le-cannibale-e-mercato-isola-festeggiano-il-natale-con-una-serata-gratuita-tra-musica-elettronica-dj-set-e-street-food",
+  "note": "",
+  "cat": "Serata"
+ },
+ {
+  "title": "Concerto gratuito di musica barocca e canti natalizi europei",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "18:00",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1893_natale-a-milano-2026-un-concerto-gratuito-alla-scoperta-dei-grandi-classici-della-musica-barocca-e-dei-canti-natalizi-europei",
+  "note": "",
+  "cat": "Natale"
+ },
+ {
+  "title": "Lost in Translation – serata di poesia gratuita alla LibrOsteria",
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "time": "19:30",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1903_lost-in-translation-alla-librosteria-una-serata-gratuita-di-poesia-in-cui-anche-il-pubblico-puo-leggere-i-propri-versi",
+  "note": "",
+  "cat": "Incontro"
+ },
+ {
+  "title": "Concerto gratuito di Natale a Santa Maria Incoronata – Bach, Chopin e melodie natalizie",
+  "start": "2026-12-17",
+  "end": "2026-12-17",
+  "time": "21:00",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1905_natale-a-milano-2026-nella-chiesa-di-santa-maria-incoronata-un-concerto-gratuito-tra-bach-chopin-e-melodie-natalizie",
+  "note": "",
+  "cat": "Natale"
  },
  {
   "title": "Mercatone dell’Antiquariato sul Naviglio Grande",

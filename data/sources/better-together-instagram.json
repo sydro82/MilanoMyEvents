@@ -1,15 +1,27 @@
 [
  {
-  "title": "BT · Jam session",
-  "start": "2026-12-04",
-  "end": "2026-12-04",
+  "title": "BT · Simposio filosofico",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
   "time": "18:30",
   "end_time": "",
   "venue": "Palazzina Appiani, viale Byron 2 (M2 Lanza)",
   "price": "Incluso nella quota",
-  "url": "https://www.instagram.com/better.together.space/p/DgUZ2fZCInE/",
-  "note": "Attività della settimana dal post Instagram del 27/11",
-  "cat": "Socialità"
+  "url": "https://www.instagram.com/better.together.space/p/DgmbeMNCNZa/",
+  "note": "Attività della settimana dal post Instagram del 04/12",
+  "cat": "Incontro"
+ },
+ {
+  "title": "BT · Yoga e meditazione",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "time": "12:00",
+  "end_time": "",
+  "venue": "ParteciPrato, via Faravelli 31 (M5 Portello)",
+  "price": "Incluso nella quota",
+  "url": "https://www.instagram.com/better.together.space/p/DgmbeMNCNZa/",
+  "note": "Attività della settimana dal post Instagram del 04/12",
+  "cat": "Benessere"
  },
  {
   "title": "BT · Primi passi verso la consapevolezza finanziaria (con Progetto Papere)",
@@ -22,5 +34,29 @@
   "url": "https://www.instagram.com/better.together.space/p/DgfYNK5CNCL/",
   "note": "Dal post Instagram del 03/12",
   "cat": "Incontro"
+ },
+ {
+  "title": "BT · Fortino, concerto live interattivo",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "time": "21:00",
+  "end_time": "",
+  "venue": "ParteciPrato, via Faravelli 31 (M5 Portello)",
+  "price": "Incluso nella quota",
+  "url": "https://www.instagram.com/better.together.space/p/DgmbeMNCNZa/",
+  "note": "Attività della settimana dal post Instagram del 04/12",
+  "cat": "Socialità"
+ },
+ {
+  "title": "BT · Party Together, la festa di Natale di Better Together",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "21:00",
+  "end_time": "02:00",
+  "venue": "Lato B, viale Pasubio 14 (M2/M5 Garibaldi)",
+  "price": "Incluso nella quota",
+  "url": "https://www.instagram.com/better.together.space/p/DgmbeMNCNZa/",
+  "note": "Attività della settimana dal post Instagram del 04/12",
+  "cat": "Socialità"
  }
 ]

@@ -1,17 +1,17 @@
 {
  "snapshot": "2026-12-07",
- "updated": "7 dicembre 2026, 12:31",
+ "updated": "7 dicembre 2026, 13:36",
  "sources": [
   {
    "name": "Corte dei Miracoli",
    "url": "https://www.latigredicarta.it/corte_dei_miracoli/calendario/",
-   "status": "OK · 25",
+   "status": "OK · 22",
    "cls": "ok"
   },
   {
    "name": "Biko",
    "url": "https://www.bikoclub.net/",
-   "status": "OK · 14",
+   "status": "OK · 17",
    "cls": "ok"
   },
   {
@@ -23,25 +23,25 @@
   {
    "name": "Better Together (sito)",
    "url": "https://www.bettertogetherspace.it/#ritrovi",
-   "status": "OK · 12",
+   "status": "OK · 11",
    "cls": "ok"
   },
   {
    "name": "Better Together (IG)",
    "url": "https://www.instagram.com/better.together.space/",
-   "status": "OK · 2",
+   "status": "OK · 5",
    "cls": "ok"
   },
   {
    "name": "Nidaba",
    "url": "https://nidaba.it/concerti/concerti/",
-   "status": "OK · 14",
+   "status": "OK · 8",
    "cls": "ok"
   },
   {
    "name": "Planetario",
    "url": "https://booking.lofficina.eu/Sito/Default.aspx?partner=PLAN",
-   "status": "OK · 62",
+   "status": "OK · 70",
    "cls": "ok"
   },
   {
@@ -83,13 +83,13 @@
   {
    "name": "Biblioteche di Milano",
    "url": "https://milano.biblioteche.it/events",
-   "status": "OK · 143",
+   "status": "OK · 139",
    "cls": "ok"
   },
   {
    "name": "Milano da Scrocco",
    "url": "https://www.milanodascrocco.com/eventi.php",
-   "status": "OK · 36",
+   "status": "OK · 45",
    "cls": "ok"
   },
   {
@@ -107,19 +107,19 @@
   {
    "name": "Nati per vivere a Milano (IG)",
    "url": "https://www.instagram.com/natipervivereamilano/",
-   "status": "OK · 8",
+   "status": "OK · 6",
    "cls": "ok"
   },
   {
    "name": "DICE",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-   "status": "OK · 148",
+   "status": "OK · 137",
    "cls": "ok"
   },
   {
    "name": "Milanoguida (visite guidate)",
    "url": "https://www.milanoguida.com/calendario/",
-   "status": "OK · 101",
+   "status": "OK · 98",
    "cls": "ok"
   },
   {
@@ -131,7 +131,7 @@
   {
    "name": "Eventbrite – presentazioni libri",
    "url": "https://www.eventbrite.it/d/italy--milano/presentazione-libro/",
-   "status": "OK · 23",
+   "status": "OK · 24",
    "cls": "ok"
   },
   {
@@ -149,7 +149,7 @@
   {
    "name": "Spazio Teatro No'hma",
    "url": "https://www.eventbrite.it/o/17477006626",
-   "status": "OK · 2",
+   "status": "OK · 0",
    "cls": "ok"
   },
   {
@@ -167,7 +167,7 @@
   {
    "name": "Alveare Culturale Studio",
    "url": "https://www.eventbrite.it/o/110497569241",
-   "status": "OK · 2",
+   "status": "OK · 3",
    "cls": "ok"
   },
   {
@@ -179,13 +179,13 @@
   {
    "name": "Instituto Cervantes Milano",
    "url": "https://www.eventbrite.it/o/29492052301",
-   "status": "OK · 2",
+   "status": "OK · 1",
    "cls": "ok"
   },
   {
    "name": "Fondazione Carlo Perini (Villa Scheibler)",
    "url": "https://www.eventbrite.it/o/72964137573",
-   "status": "OK · 2",
+   "status": "OK · 1",
    "cls": "ok"
   },
   {
@@ -215,19 +215,19 @@
   {
    "name": "Italia In Tour (visite Milano)",
    "url": "https://www.eventbrite.it/o/89839282453",
-   "status": "Nessun evento a Milano al momento",
+   "status": "OK · 0",
    "cls": "ok"
   },
   {
    "name": "Slow Lake Como (visite Milano)",
    "url": "https://www.eventbrite.it/o/121684589026",
-   "status": "OK · 1",
+   "status": "OK · 0",
    "cls": "ok"
   },
   {
    "name": "Museo Vigili del Fuoco Milano",
    "url": "https://www.eventbrite.it/o/54404926173",
-   "status": "Nessun evento a Milano al momento",
+   "status": "OK · 0",
    "cls": "ok"
   },
   {
@@ -239,7 +239,7 @@
   {
    "name": "Alpi+Milano",
    "url": "https://www.eventbrite.it/o/102598812291",
-   "status": "Nessun evento a Milano al momento",
+   "status": "OK · 0",
    "cls": "ok"
   },
   {
@@ -263,13 +263,13 @@
   {
    "name": "Art and Wine Lab Milano",
    "url": "https://www.eventbrite.it/o/104288618711",
-   "status": "OK · 3",
+   "status": "OK · 2",
    "cls": "ok"
   },
   {
    "name": "Ostello Bello (Centrale e Duomo)",
    "url": "https://www.eventbrite.it/o/39378955533",
-   "status": "OK · 13",
+   "status": "OK · 14",
    "cls": "ok"
   },
   {
