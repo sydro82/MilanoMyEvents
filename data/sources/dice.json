@@ -60,30 +60,6 @@
   "cat": "Cinema"
  },
  {
-  "title": "Prima diffusa | Otello di Giuseppe Verdi",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "time": "17:15",
-  "end_time": "21:30",
-  "venue": "Fondazione Giangiacomo Feltrinelli, Viale Pasubio",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6b0d8c1dde815e00018445c7",
-  "note": "Biglietti su DICE · sold out",
-  "cat": "Incontro"
- },
- {
-  "title": "La Prima Diffusa - Otello",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "time": "17:15",
-  "end_time": "21:15",
-  "venue": "mare culturale urbano - cascina torrette, Via Quinto Cenni 11",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6ab52ff14fd1560001c123a7",
-  "note": "Biglietti su DICE · sold out",
-  "cat": "Teatro"
- },
- {
   "title": "Club Kid",
   "start": "2026-12-07",
   "end": "2026-12-07",
@@ -106,18 +82,6 @@
   "url": "https://dice.fm/event/6ae621d71ba97f0001c7b58e",
   "note": "Biglietti su DICE",
   "cat": "Concerto"
- },
- {
-  "title": "SPAZI BIANCHI con Nanni Mascena e Pippo Ricciardi | Comedy Show",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "time": "20:30",
-  "end_time": "23:30",
-  "venue": "SALONE 14 @ Yellowsquare, Via Serviliano Lattuada",
-  "price": "10 €",
-  "url": "https://dice.fm/event/6b096a9f4ced74000114c790",
-  "note": "Biglietti su DICE · sold out",
-  "cat": "Stand-up"
  },
  {
   "title": "Flotsam and Jetsam @ Legend Club Milan",
@@ -648,18 +612,6 @@
   "cat": "Concerto"
  },
  {
-  "title": "ACCAPPELLA in collaborazione con Marketing Espresso | Comedy Show",
-  "start": "2026-12-11",
-  "end": "2026-12-11",
-  "time": "20:00",
-  "end_time": "22:30",
-  "venue": "SALONE 14 @ Yellowsquare, Via Serviliano Lattuada",
-  "price": "12 €",
-  "url": "https://dice.fm/event/6b00788c7ecbbf0001a018be",
-  "note": "Biglietti su DICE · sold out",
-  "cat": "Stand-up"
- },
- {
   "title": "SPAZIO LIBERO 001",
   "start": "2026-12-11",
   "end": "2026-12-12",
@@ -984,6 +936,18 @@
   "cat": "DJ set"
  },
  {
+  "title": "Puro Perreo w/ Muriel, Jamila Solis & Joel Luego live + Violettmoon & La Reina Del Fomento djset",
+  "start": "2026-12-12",
+  "end": "2026-12-13",
+  "time": "22:00",
+  "end_time": "04:00",
+  "venue": "Circolo Magnolia (Indoor), Via Circonvallazione Idroscalo (Segrate)",
+  "price": "6,50 €",
+  "url": "https://dice.fm/event/6af5f0481bcff300019cdf26",
+  "note": "Biglietti su DICE",
+  "cat": "Party"
+ },
+ {
   "title": "Ragazza Suprema",
   "start": "2026-12-12",
   "end": "2026-12-13",
@@ -1174,18 +1138,6 @@
   "price": "23,58 €",
   "url": "https://dice.fm/event/6b085e995ad8cd00012b8831",
   "note": "Biglietti su DICE",
-  "cat": "Stand-up"
- },
- {
-  "title": "Salvo Di Paola: Stand-Up Comedy a Milano",
-  "start": "2026-12-13",
-  "end": "2026-12-13",
-  "time": "21:00",
-  "end_time": "23:00",
-  "venue": "Santeria Toscana 31, Viale Toscana",
-  "price": "25,88 €",
-  "url": "https://dice.fm/event/6aa036932ca7f50001618221",
-  "note": "Biglietti su DICE · sold out",
   "cat": "Stand-up"
  },
  {
@@ -1549,6 +1501,18 @@
   "cat": "Party"
  },
  {
+  "title": "Valerio Lundini & I Vazzanikki – Tombolata musicale di buon 2027",
+  "start": "2027-01-02",
+  "end": "2027-01-02",
+  "time": "21:00",
+  "end_time": "23:30",
+  "venue": "Santeria Toscana 31, Viale Toscana",
+  "price": "23 €",
+  "url": "https://dice.fm/event/6b082a9e3dc572000141ee3e",
+  "note": "Biglietti su DICE",
+  "cat": "Evento"
+ },
+ {
   "title": "Filippo Spreafico - Anteprima dello Spettacolo Precedente",
   "start": "2027-01-07",
   "end": "2027-01-07",
@@ -1558,18 +1522,6 @@
   "price": "16,50 €",
   "url": "https://dice.fm/event/6b0fdbdfc1abd1000111fb17",
   "note": "Biglietti su DICE",
-  "cat": "Stand-up"
- },
- {
-  "title": "Filippo Spreafico - Anteprima dello Spettacolo Precedente",
-  "start": "2027-01-07",
-  "end": "2027-01-07",
-  "time": "21:15",
-  "end_time": "22:30",
-  "venue": "Santeria Toscana 31, Viale Toscana",
-  "price": "18 €",
-  "url": "https://dice.fm/event/6abe189aa50cb40001fa96c0",
-  "note": "Biglietti su DICE · sold out",
   "cat": "Stand-up"
  },
  {
@@ -1610,6 +1562,31 @@
   "cat": "Teatro"
  },
  {
+  "title": "STEVE MOZZ - MILANO",
+  "start": "2027-01-19",
+  "end": "2027-01-19",
+  "time": "21:00",
+  "end_time": "23:00",
+  "venue": "Teatro Principe, Viale Bligny",
+  "price": "30,81 €",
+  "url": "https://dice.fm/event/6abd28d043db070001267bb0",
+  "note": "Biglietti su DICE · sold out",
+  "cat": "Stand-up"
+ },
+ {
+  "title": "IRBIS37",
+  "start": "2027-01-20",
+  "end": "2027-01-20",
+  "time": "20:30",
+  "end_time": "23:00",
+  "venue": "ARCI Bellezza, Via Giovanni Bellezza",
+  "price": "Da 17,25 €",
+  "url": "https://dice.fm/event/6b06b434da2afa00011f8454",
+  "note": "Biglietti su DICE",
+  "cat": "Concerto",
+  "group": "Concerti"
+ },
+ {
   "title": "\"Piccolo piccolo\" 2/5 anni",
   "start": "2027-01-24",
   "end": "2027-01-24",
@@ -1635,6 +1612,18 @@
   "cat": "DJ set"
  },
  {
+  "title": "Time Together vol.1",
+  "start": "2027-01-30",
+  "end": "2027-01-31",
+  "time": "15:00",
+  "end_time": "01:00",
+  "venue": "BASE Milano, Via Bergognone",
+  "price": "23,98 €",
+  "url": "https://dice.fm/event/6b06bee9ede4b10001ab6f56",
+  "note": "Biglietti su DICE",
+  "cat": "Evento"
+ },
+ {
   "title": "One Step Closer + Big Lie & Sevil live a Magnolia",
   "start": "2027-02-02",
   "end": "2027-02-02",
@@ -1645,5 +1634,18 @@
   "url": "https://dice.fm/event/6b0d5ab0d715c50001b2bee5",
   "note": "Biglietti su DICE",
   "cat": "Concerto"
+ },
+ {
+  "title": "\"On – Off\" 1/4 anni",
+  "start": "2027-02-07",
+  "end": "2027-02-07",
+  "time": "11:00",
+  "end_time": "12:00",
+  "venue": "Spazio Teatro 89, Via Fratelli Zoia 89",
+  "price": "10 €",
+  "url": "https://dice.fm/event/6a9696b06ea0210001d6f859",
+  "note": "Biglietti su DICE",
+  "cat": "Teatro",
+  "kids": "per"
  }
 ]
