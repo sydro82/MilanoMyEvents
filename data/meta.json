@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-08",
- "updated": "8 dicembre 2026, 19:47",
+ "updated": "8 dicembre 2026, 19:48",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -282,6 +282,12 @@
    "name": "EKADEA Studio",
    "url": "https://www.eventbrite.it/o/122035327126",
    "status": "OK · 1",
+   "cls": "ok"
+  },
+  {
+   "name": "Pirelli HangarBicocca",
+   "url": "https://pirellihangarbicocca.org/",
+   "status": "OK · 4",
    "cls": "ok"
   }
  ]
