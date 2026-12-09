@@ -6,9 +6,21 @@
   "time": "16:00",
   "end_time": "",
   "venue": "Pirelli HangarBicocca, via Chiese 2",
-  "price": "",
+  "price": "8 €",
   "url": "https://pirellihangarbicocca.org/visite-guidate/",
   "note": "Prenotazione sul sito di HangarBicocca (ingresso alle mostre gratuito con prenotazione)",
+  "cat": "Visita"
+ },
+ {
+  "title": "Visita guidata in LIS e italiano: Aki Sasamoto",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "11:00",
+  "end_time": "12:30",
+  "venue": "Pirelli HangarBicocca, via Chiese 2",
+  "price": "Gratuito",
+  "url": "https://pirellihangarbicocca.org/visite-guidate/",
+  "note": "Visita in LIS (Lingua dei Segni Italiana) e italiano, max 18 persone · prenotazione sul sito di HangarBicocca",
   "cat": "Visita"
  },
  {
@@ -18,7 +30,7 @@
   "time": "11:00",
   "end_time": "",
   "venue": "Pirelli HangarBicocca, via Chiese 2",
-  "price": "",
+  "price": "8 €",
   "url": "https://pirellihangarbicocca.org/visite-guidate/",
   "note": "Prenotazione sul sito di HangarBicocca (ingresso alle mostre gratuito con prenotazione)",
   "cat": "Visita"
@@ -30,7 +42,7 @@
   "time": "16:00",
   "end_time": "",
   "venue": "Pirelli HangarBicocca, via Chiese 2",
-  "price": "",
+  "price": "8 €",
   "url": "https://pirellihangarbicocca.org/visite-guidate/",
   "note": "Prenotazione sul sito di HangarBicocca (ingresso alle mostre gratuito con prenotazione)",
   "cat": "Visita"
@@ -42,9 +54,21 @@
   "time": "16:00",
   "end_time": "",
   "venue": "Pirelli HangarBicocca, via Chiese 2",
-  "price": "",
+  "price": "8 €",
   "url": "https://pirellihangarbicocca.org/visite-guidate/",
   "note": "Prenotazione sul sito di HangarBicocca (ingresso alle mostre gratuito con prenotazione)",
+  "cat": "Visita"
+ },
+ {
+  "title": "Visita guidata in LIS e italiano: Luciano Fabro",
+  "start": "2027-01-24",
+  "end": "2027-01-24",
+  "time": "11:00",
+  "end_time": "12:30",
+  "venue": "Pirelli HangarBicocca, via Chiese 2",
+  "price": "Gratuito",
+  "url": "https://pirellihangarbicocca.org/visite-guidate/",
+  "note": "Visita in LIS (Lingua dei Segni Italiana) e italiano · prenotazione sul sito di HangarBicocca",
   "cat": "Visita"
  }
 ]

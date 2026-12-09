@@ -1,41 +1,5 @@
 [
  {
-  "title": "Storyville Sessions: Jam di Swing e Dixieland",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "time": "21:00",
-  "end_time": "23:30",
-  "venue": "Corte dei Miracoli, via Mortara 4",
-  "price": "5€",
-  "url": "https://www.latigredicarta.it/corte_dei_miracoli/evento/storyville-sessions-jam-di-jazz-tradizionale/",
-  "note": "",
-  "cat": "Concerto"
- },
- {
-  "title": "Tradurre l'impossibile / slang, dialetti e vernacoli",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "19:00",
-  "end_time": "20:30",
-  "venue": "Corte dei Miracoli, via Mortara 4",
-  "price": "6€",
-  "url": "https://www.latigredicarta.it/corte_dei_miracoli/evento/samizdat-romanzi-sovietici-1-solzenycin/",
-  "note": "",
-  "cat": "Incontro"
- },
- {
-  "title": "UFO – Film a sorpresa!",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "21:30",
-  "end_time": "23:30",
-  "venue": "Corte dei Miracoli, via Mortara 4",
-  "price": "6€",
-  "url": "https://www.latigredicarta.it/corte_dei_miracoli/evento/ufo-film-a-sorpresa-2/",
-  "note": "",
-  "cat": "Cinema"
- },
- {
   "title": "BEATLES NIGHT!",
   "start": "2026-12-09",
   "end": "2026-12-09",
@@ -168,7 +132,7 @@
   "cat": "Concerto"
  },
  {
-  "title": "Souvenir de Django – Gipsy Jam, opening: Centolanza / Pellegrini",
+  "title": "Souvenir de Django – Gipsy Jam – Festa finale!",
   "start": "2026-12-18",
   "end": "2026-12-18",
   "time": "21:00",

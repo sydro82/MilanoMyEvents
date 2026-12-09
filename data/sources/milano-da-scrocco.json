@@ -246,18 +246,6 @@
   "cat": "Natale"
  },
  {
-  "title": "The Car of the Year 2027 a CityLife – auto finaliste e test drive gratuiti",
-  "start": "2026-11-28",
-  "end": "2026-12-08",
-  "time": "",
-  "end_time": "",
-  "venue": "Milano",
-  "price": "Gratis / low cost",
-  "url": "https://www.milanodascrocco.com/evento.php?nome=1878_the-car-of-the-year-2027-a-citylife-in-mostra-le-sette-auto-finaliste-con-test-drive-gratuiti",
-  "note": "",
-  "cat": "Mostra"
- },
- {
   "title": "Frammenti di Portfolio – mostra fotografica, Biblioteca Baggio",
   "start": "2026-11-30",
   "end": "2026-12-11",
@@ -271,18 +259,6 @@
   "note": "",
   "kids": "",
   "free": true
- },
- {
-  "title": "KO=GHEI all’ADI Design Museum – mostra gratuita sull’artigianato giapponese",
-  "start": "2026-12-01",
-  "end": "2026-12-08",
-  "time": "10:00",
-  "end_time": "22:00",
-  "venue": "Milano",
-  "price": "Gratis / low cost",
-  "url": "https://www.milanodascrocco.com/evento.php?nome=1863_koghei-alladi-design-museum-la-mostra-gratuita-dedicata-allartigianato-giapponese",
-  "note": "",
-  "cat": "Mostra"
  },
  {
   "title": "Christmas Wonderland – villaggio natalizio con giostre e pista di pattinaggio",
@@ -307,18 +283,6 @@
   "url": "https://www.milanodascrocco.com/evento.php?nome=1892_natale-a-milano-2026-il-parco-trotter-si-trasforma-in-un-villaggio-natalizio-tra-pattinaggio-mercatino-e-spettacoli",
   "note": "",
   "cat": "Natale"
- },
- {
-  "title": "FLUG MARKET – mercatini, artigianato, musica e workshop",
-  "start": "2026-12-05",
-  "end": "2026-12-07",
-  "time": "",
-  "end_time": "",
-  "venue": "Milano",
-  "price": "Gratis / low cost",
-  "url": "https://www.milanodascrocco.com/evento.php?nome=1882_natale-a-milano-2026-torna-flug-market-con-sei-giornate-tra-mercatini-artigianato-musica-e-workshop",
-  "note": "",
-  "cat": "Mercatino"
  },
  {
   "title": "Artigiano in Fiera 2026 (Rho) – espositori da tutto il mondo",
@@ -361,30 +325,6 @@
   "url": "https://www.milanodascrocco.com/evento.php?nome=1894_alla-biblioteca-parco-sempione-arriva-accomodatevi-uninstallazione-gratuita-per-scoprire-e-utilizzare-gli-arredi-di-gianfranco-frattini",
   "note": "",
   "cat": "Mostra"
- },
- {
-  "title": "Sant’Ambrogio: Pinacoteca Ambrosiana e Cripta di San Sepolcro gratis per i milanesi",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "time": "",
-  "end_time": "",
-  "venue": "Milano",
-  "price": "Gratis / low cost",
-  "url": "https://www.milanodascrocco.com/evento.php?nome=1906_santambrogio-2026-pinacoteca-ambrosiana-e-cripta-di-san-sepolcro-gratis-per-i-milanesi-il-7-dicembre",
-  "note": "",
-  "cat": "Mostra"
- },
- {
-  "title": "Prima Diffusa 2026 – la Prima della Scala gratis in 39 location",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "time": "18:00",
-  "end_time": "",
-  "venue": "Milano",
-  "price": "Gratis / low cost",
-  "url": "https://www.milanodascrocco.com/evento.php?nome=1901_prima-diffusa-2026-il-7-dicembre-la-prima-della-scala-si-potra-vedere-gratis-in-39-location-tra-milano-e-dintorni",
-  "note": "",
-  "cat": "Serata"
  },
  {
   "title": "Scintille di Musica – concerto gratuito in Duomo",

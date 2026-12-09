@@ -1,29 +1,5 @@
 [
  {
-  "title": "Succederà questa notte",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "10:40",
-  "end_time": "12:45",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0ffddc41636f0001c3d42f",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "Storie parallele",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "12:30",
-  "end_time": "14:30",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0ffe326cb727000152cbd9",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
   "title": "MEET Digital Culture Center",
   "start": "2026-12-09",
   "end": "2026-12-09",

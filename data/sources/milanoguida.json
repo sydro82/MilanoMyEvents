@@ -1,66 +1,5 @@
 [
  {
-  "title": "Gioco Tour di Milano per bambini",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "11:00",
-  "end_time": "12:30",
-  "venue": "Milano",
-  "price": "16 €",
-  "url": "https://www.milanoguida.com/visite-guidate/visite-guidate-bambini-e-ragazzi/giocotour-per-bambini/",
-  "note": "Visita guidata Milanoguida · durata 1h30m · prenotazione online",
-  "cat": "Visita",
-  "kids": "per"
- },
- {
-  "title": "I Caffè storici di Milano: visita guidata con caffè e assaggio di pasticceria",
-  "start": "2026-12-09",
-  "end": "2027-01-03",
-  "time": "",
-  "end_time": "",
-  "venue": "Milano",
-  "price": "19 €",
-  "url": "https://www.milanoguida.com/visite-guidate/itinerari-milano/i-caffè-di-milano/",
-  "note": "Visita guidata Milanoguida, più date: 9/12, 12/12, 13/12, 19/12, 20/12, 27/12, 2/1, 3/1 · orari e posti sul link",
-  "cat": "Visita"
- },
- {
-  "title": "Mostra fotografica \"Attraverso i miei occhi. Frida Kahlo e la costruzione del mito\"",
-  "start": "2026-12-09",
-  "end": "2027-01-03",
-  "time": "",
-  "end_time": "",
-  "venue": "Milano",
-  "price": "26 €",
-  "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-fotografica-frida-kahlo-milano/",
-  "note": "Visita guidata Milanoguida, più date: 9/12, 13/12, 19/12, 20/12, 27/12, 29/12, 3/1 · orari e posti sul link",
-  "cat": "Visita"
- },
- {
-  "title": "Visita guidata in esclusiva alla Fornace Curti, artigiani della terracotta dal 1400",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "10:30",
-  "end_time": "12:30",
-  "venue": "Milano",
-  "price": "24 €",
-  "url": "https://www.milanoguida.com/visite-guidate/altri-monumenti-milano/fornace-curti-milano/",
-  "note": "Visita guidata Milanoguida · durata 2h · prenotazione online",
-  "cat": "Visita"
- },
- {
-  "title": "Mostra Brueghel a Milano",
-  "start": "2026-12-10",
-  "end": "2027-01-06",
-  "time": "",
-  "end_time": "",
-  "venue": "Milano",
-  "price": "27 €",
-  "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-brueghel-milano/",
-  "note": "Visita guidata Milanoguida, più date: 10/12, 11/12, 12/12, 13/12, 15/12, 16/12, 18/12, 19/12, 20/12, 22/12, 23/12, 24/12, 27/12, 29/12, 30/12, 31/12, 2/1, 3/1, 5/1, 6/1 · orari e posti sul link",
-  "cat": "Visita"
- },
- {
   "title": "L'Osservatorio Astronomico di Brera con salita in esclusiva alla Cupola Schiaparelli",
   "start": "2026-12-10",
   "end": "2026-12-10",
@@ -73,13 +12,25 @@
   "cat": "Visita"
  },
  {
+  "title": "Mostra Brueghel a Milano",
+  "start": "2026-12-11",
+  "end": "2027-01-07",
+  "time": "",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "da 27 €",
+  "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-brueghel-milano/",
+  "note": "Visita guidata Milanoguida, più date: 11/12, 12/12, 13/12, 15/12, 16/12, 18/12, 19/12, 20/12, 22/12, 23/12, 24/12, 27/12, 29/12, 30/12, 31/12, 2/1, 3/1, 5/1, 6/1, 7/1 · orari e posti sul link",
+  "cat": "Visita"
+ },
+ {
   "title": "Mostra di Francis Picabia a Palazzo Reale",
   "start": "2026-12-11",
   "end": "2027-01-03",
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "29 €",
+  "price": "da 29 €",
   "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-picabia-milano/",
   "note": "Visita guidata Milanoguida, più date: 11/12, 13/12, 15/12, 29/12, 2/1, 3/1 · orari e posti sul link",
   "cat": "Visita"
@@ -91,7 +42,7 @@
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "24 €",
+  "price": "da 24 €",
   "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-segno-leonardo-milano/",
   "note": "Visita guidata Milanoguida, più date: 12/12, 13/12, 19/12, 27/12, 30/12, 2/1 · orari e posti sul link",
   "cat": "Visita"
@@ -103,9 +54,9 @@
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "32 €",
+  "price": "da 32 €",
   "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-matisse-mudec-milano/",
-  "note": "Visita guidata Milanoguida, più date: 12/12, 13/12, 19/12, 20/12, 27/12, 30/12, 2/1, 3/1 · orari e posti sul link",
+  "note": "Visita guidata Milanoguida, più date: 12/12, 13/12, 19/12, 20/12, 27/12, 29/12, 30/12, 2/1, 3/1 · orari e posti sul link",
   "cat": "Visita"
  },
  {
@@ -115,9 +66,9 @@
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "27 €",
+  "price": "da 27 €",
   "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-dalì-e-la-moda-milano/",
-  "note": "Visita guidata Milanoguida, più date: 12/12, 13/12, 17/12, 19/12, 20/12, 23/12, 27/12, 29/12, 2/1, 3/1, 6/1 · orari e posti sul link",
+  "note": "Visita guidata Milanoguida, più date: 12/12, 19/12, 20/12, 23/12, 27/12, 29/12, 2/1, 3/1, 6/1 · orari e posti sul link",
   "cat": "Visita"
  },
  {
@@ -127,7 +78,7 @@
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "22 €",
+  "price": "da 22 €",
   "url": "https://www.milanoguida.com/visite-guidate/visite-guidate-bambini-e-ragazzi/nel-regno-dei-faraoni/",
   "note": "Visita guidata Milanoguida, più date: 12/12, 13/12, 19/12, 27/12 · orari e posti sul link",
   "cat": "Visita",
@@ -140,7 +91,7 @@
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "14 €",
+  "price": "da 14 €",
   "url": "https://www.milanoguida.com/visite-guidate/chiese-e-basiliche-milano/san-maurizio-monastero-maggiore/",
   "note": "Visita guidata Milanoguida, più date: 12/12, 13/12, 19/12, 20/12 · orari e posti sul link",
   "cat": "Visita"
@@ -152,7 +103,7 @@
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "32 €",
+  "price": "da 32 €",
   "url": "https://www.milanoguida.com/visite-guidate/itinerari-milano/navigazione-sui-navigli-itinerario-della-darsena/",
   "note": "Visita guidata Milanoguida, più date: 12/12, 19/12, 27/12 · orari e posti sul link",
   "cat": "Visita"
@@ -164,9 +115,21 @@
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "14 €",
+  "price": "da 14 €",
   "url": "https://www.milanoguida.com/visite-guidate/altri-monumenti-milano/castello-sforzesco-dai-visconti-agli-sforza/",
   "note": "Visita guidata Milanoguida, più date: 12/12, 13/12, 27/12, 2/1 · orari e posti sul link",
+  "cat": "Visita"
+ },
+ {
+  "title": "I Caffè storici di Milano: visita guidata con caffè e assaggio di pasticceria",
+  "start": "2026-12-12",
+  "end": "2027-01-03",
+  "time": "",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "da 19 €",
+  "url": "https://www.milanoguida.com/visite-guidate/itinerari-milano/i-caffè-di-milano/",
+  "note": "Visita guidata Milanoguida, più date: 12/12, 13/12, 19/12, 20/12, 27/12, 2/1, 3/1 · orari e posti sul link",
   "cat": "Visita"
  },
  {
@@ -176,7 +139,7 @@
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "14 €",
+  "price": "da 14 €",
   "url": "https://www.milanoguida.com/visite-guidate/altri-monumenti-milano/cimitero-monumentale/",
   "note": "Visita guidata Milanoguida, più date: 12/12, 13/12, 19/12, 20/12, 27/12, 3/1 · orari e posti sul link",
   "cat": "Visita"
@@ -188,7 +151,7 @@
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "39 €",
+  "price": "da 39 €",
   "url": "https://www.milanoguida.com/visite-guidate/altri-monumenti-milano/teatro-gerolamo/",
   "note": "Visita guidata Milanoguida, più date: 12/12, 17/12, 21/12 · orari e posti sul link",
   "cat": "Visita"
@@ -279,18 +242,6 @@
   "cat": "Visita"
  },
  {
-  "title": "Pinacoteca di Brera, breve storia dell'arte italiana dal Rinascimento all'Ottocento",
-  "start": "2026-12-12",
-  "end": "2026-12-12",
-  "time": "15:15",
-  "end_time": "17:15",
-  "venue": "Milano",
-  "price": "30 €",
-  "url": "https://www.milanoguida.com/visite-guidate/musei-milano/visita-introduttiva-a-brera/",
-  "note": "Visita guidata Milanoguida · durata 2h · prenotazione online",
-  "cat": "Visita"
- },
- {
   "title": "Santa Maria alla Fontana, dalle acque miracolose agli affreschi",
   "start": "2026-12-12",
   "end": "2026-12-12",
@@ -327,13 +278,25 @@
   "cat": "Visita"
  },
  {
+  "title": "Mostra fotografica \"Attraverso i miei occhi. Frida Kahlo e la costruzione del mito\"",
+  "start": "2026-12-13",
+  "end": "2027-01-03",
+  "time": "",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "da 26 €",
+  "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-fotografica-frida-kahlo-milano/",
+  "note": "Visita guidata Milanoguida, più date: 13/12, 19/12, 20/12, 27/12, 29/12, 3/1 · orari e posti sul link",
+  "cat": "Visita"
+ },
+ {
   "title": "Museo del Teatro alla Scala, il tempio della lirica",
   "start": "2026-12-13",
   "end": "2027-01-03",
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "24 €",
+  "price": "da 24 €",
   "url": "https://www.milanoguida.com/visite-guidate/musei-milano/museo-teatro-alla-scala/",
   "note": "Visita guidata Milanoguida, più date: 13/12, 19/12, 20/12, 30/12, 2/1, 3/1 · orari e posti sul link",
   "cat": "Visita"
@@ -391,7 +354,7 @@
   "start": "2026-12-13",
   "end": "2026-12-13",
   "time": "11:00",
-  "end_time": "",
+  "end_time": "12:30",
   "venue": "Milano",
   "price": "14 €",
   "url": "https://www.milanoguida.com/visite-guidate/visite-guidate-bambini-e-ragazzi/castello-per-bambini/",
@@ -515,7 +478,7 @@
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "22 €",
+  "price": "da 22 €",
   "url": "https://www.milanoguida.com/visite-guidate/musei-milano/museo-diocesano-milano/",
   "note": "Visita guidata Milanoguida, più date: 15/12, 29/12, 3/1 · orari e posti sul link",
   "cat": "Visita"
@@ -551,7 +514,7 @@
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "24 €",
+  "price": "da 24 €",
   "url": "https://www.milanoguida.com/visite-guidate/musei-milano/casa-museo-necchi-campiglio/",
   "note": "Visita guidata Milanoguida, più date: 19/12, 27/12, 2/1 · orari e posti sul link",
   "cat": "Visita"
@@ -563,7 +526,7 @@
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "36 €",
+  "price": "da 36 €",
   "url": "https://www.milanoguida.com/visite-guidate/itinerari-milano/visita-guidata-tram-storico-milano/",
   "note": "Visita guidata Milanoguida, più date: 19/12, 20/12, 27/12, 30/12, 3/1, 4/1 · orari e posti sul link",
   "cat": "Visita"
@@ -575,21 +538,9 @@
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "29 €",
+  "price": "da 29 €",
   "url": "https://www.milanoguida.com/visite-guidate/chiese-e-basiliche-milano/duomo-di-milano/",
   "note": "Visita guidata Milanoguida, più date: 19/12, 27/12, 2/1 · orari e posti sul link",
-  "cat": "Visita"
- },
- {
-  "title": "Mostra ''Oriana Fallaci'' a Milano",
-  "start": "2026-12-19",
-  "end": "2027-01-02",
-  "time": "",
-  "end_time": "",
-  "venue": "Milano",
-  "price": "28 €",
-  "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-fallaci-milano/",
-  "note": "Visita guidata Milanoguida, più date: 19/12, 30/12, 2/1 · orari e posti sul link",
   "cat": "Visita"
  },
  {
@@ -645,7 +596,7 @@
   "start": "2026-12-19",
   "end": "2026-12-19",
   "time": "14:30",
-  "end_time": "",
+  "end_time": "16:00",
   "venue": "Milano",
   "price": "15 €",
   "url": "https://www.milanoguida.com/visite-guidate/itinerari-milano/natale-a-milano/",
@@ -703,13 +654,25 @@
   "kids": "per"
  },
  {
+  "title": "Mostra \"Oriana Fallaci\" a Milano",
+  "start": "2026-12-20",
+  "end": "2027-01-02",
+  "time": "",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "da 28 €",
+  "url": "https://www.milanoguida.com/visite-guidate/mostre-milano/mostra-fallaci-milano/",
+  "note": "Visita guidata Milanoguida, più date: 20/12, 30/12, 2/1 · orari e posti sul link",
+  "cat": "Visita"
+ },
+ {
   "title": "La Galleria Campari: visita guidata con assaggio",
   "start": "2026-12-20",
   "end": "2027-01-03",
   "time": "",
   "end_time": "",
   "venue": "Milano",
-  "price": "26 €",
+  "price": "da 26 €",
   "url": "https://www.milanoguida.com/visite-guidate/musei-milano/museo-galleria-campari/",
   "note": "Visita guidata Milanoguida, più date: 20/12, 27/12, 3/1 · orari e posti sul link",
   "cat": "Visita"
@@ -784,18 +747,6 @@
   "price": "28 €",
   "url": "https://www.milanoguida.com/visite-guidate/musei-milano/palazzo-citterio/",
   "note": "Visita guidata Milanoguida · durata 1h30m · prenotazione online",
-  "cat": "Visita"
- },
- {
-  "title": "Pinacoteca di Brera, breve storia dell'arte italiana dal Rinascimento all'Ottocento",
-  "start": "2026-12-20",
-  "end": "2026-12-20",
-  "time": "11:15",
-  "end_time": "13:15",
-  "venue": "Milano",
-  "price": "30 €",
-  "url": "https://www.milanoguida.com/visite-guidate/musei-milano/visita-introduttiva-a-brera/",
-  "note": "Visita guidata Milanoguida · durata 2h · prenotazione online",
   "cat": "Visita"
  },
  {
@@ -887,18 +838,6 @@
   "cat": "Visita"
  },
  {
-  "title": "L'Osservatorio Astronomico di Brera con salita in esclusiva alla Cupola Schiaparelli",
-  "start": "2026-12-23",
-  "end": "2026-12-23",
-  "time": "14:40",
-  "end_time": "16:40",
-  "venue": "Milano",
-  "price": "29 €",
-  "url": "https://www.milanoguida.com/visite-guidate/visite-scientifiche-milano/osservatorio-astronomico-di-brera/",
-  "note": "Visita guidata Milanoguida · durata 2h · prenotazione online",
-  "cat": "Visita"
- },
- {
   "title": "Teatro Franco Parenti: visita, aperitivo e spettacolo",
   "start": "2026-12-23",
   "end": "2026-12-23",
@@ -908,30 +847,6 @@
   "price": "46 €",
   "url": "https://www.milanoguida.com/visite-guidate/altri-monumenti-milano/teatro-franco-parenti/",
   "note": "Visita guidata Milanoguida · durata 4h · prenotazione online",
-  "cat": "Visita"
- },
- {
-  "title": "Scultura e terrazze del Duomo di Milano: salita in ascensore",
-  "start": "2026-12-27",
-  "end": "2026-12-27",
-  "time": "11:00",
-  "end_time": "13:00",
-  "venue": "Milano",
-  "price": "30 €",
-  "url": "https://www.milanoguida.com/visite-guidate/chiese-e-basiliche-milano/scultura-e-terrazze-duomo-di-milano-con-ascensore/",
-  "note": "Visita guidata Milanoguida · durata 2h · prenotazione online",
-  "cat": "Visita"
- },
- {
-  "title": "I capolavori della Pinacoteca Ambrosiana",
-  "start": "2026-12-27",
-  "end": "2026-12-27",
-  "time": "11:00",
-  "end_time": "13:00",
-  "venue": "Milano",
-  "price": "30 €",
-  "url": "https://www.milanoguida.com/pinacoteca-ambrosiana-milano/capolavori-della-pinacoteca-ambrosiana/",
-  "note": "Visita guidata Milanoguida · durata 2h · prenotazione online",
   "cat": "Visita"
  },
  {
