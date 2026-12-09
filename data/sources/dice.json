@@ -1,269 +1,5 @@
 [
  {
-  "title": "FLUG MARKET @ DEPARTMENT 184",
-  "start": "2026-12-05",
-  "end": "2026-12-08",
-  "time": "14:00",
-  "end_time": "20:00",
-  "venue": "Department 184, Via Varesina 184",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6ad243eedf05190001bcf385",
-  "note": "Biglietti su DICE",
-  "cat": "Mercatino"
- },
- {
-  "title": "Kiki consegne a domicilio",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "time": "13:20",
-  "end_time": "15:00",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0ffec941636f0001910651",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "Succederà questa notte",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "time": "15:10",
-  "end_time": "17:00",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0d7534dc0cc00001b133b2",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "WORKSHOP DI RAMMENDO VISIBILE",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "time": "17:00",
-  "end_time": "19:30",
-  "venue": "Department 184, Via Varesina 184",
-  "price": "21,80 €",
-  "url": "https://dice.fm/event/6af31c0050a43e0001cce7c7",
-  "note": "Biglietti su DICE",
-  "cat": "Corso"
- },
- {
-  "title": "Wild Horse Nine",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "time": "17:00",
-  "end_time": "19:10",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0d75b4036bc200018c6a1d",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "Club Kid",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "time": "19:10",
-  "end_time": "21:20",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0d75fbdc0cc00001adb7db",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "Pogo w/ Siberian Meat Grinder, Undertakers & Mad Pain",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "time": "20:00",
-  "end_time": "23:30",
-  "venue": "Circolo Magnolia (Indoor), Via Circonvallazione Idroscalo",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6ae621d71ba97f0001c7b58e",
-  "note": "Biglietti su DICE",
-  "cat": "Concerto"
- },
- {
-  "title": "Flotsam and Jetsam @ Legend Club Milan",
-  "start": "2026-12-07",
-  "end": "2026-12-08",
-  "time": "20:30",
-  "end_time": "00:30",
-  "venue": "Legend Club, Viale Enrico Fermi",
-  "price": "28,75 €",
-  "url": "https://dice.fm/event/6a954b123f47ff0001b792d8",
-  "note": "Biglietti su DICE",
-  "cat": "Concerto"
- },
- {
-  "title": "Comedy Night! | Open Mic",
-  "start": "2026-12-07",
-  "end": "2026-12-08",
-  "time": "21:00",
-  "end_time": "01:00",
-  "venue": "Ostello Bello Milano Duomo, Via Medici",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6b0ed1fa3152ba0001e5eaf4",
-  "note": "Biglietti su DICE",
-  "cat": "Stand-up"
- },
- {
-  "title": "56° Depeche Mode Party Milano",
-  "start": "2026-12-07",
-  "end": "2026-12-08",
-  "time": "21:30",
-  "end_time": "04:30",
-  "venue": "Black Hole, Viale Umbria 118",
-  "price": "16,35 €",
-  "url": "https://dice.fm/event/6ae2057ff3fab60001c79b40",
-  "note": "Biglietti su DICE",
-  "cat": "Party"
- },
- {
-  "title": "Succederà questa notte - Moretti e Trinca in sala",
-  "start": "2026-12-07",
-  "end": "2026-12-07",
-  "time": "21:30",
-  "end_time": "23:30",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 9 €",
-  "url": "https://dice.fm/event/6b009053e94b770001fffbbb",
-  "note": "Biglietti su DICE · sold out",
-  "cat": "Cinema"
- },
- {
-  "title": "NUEVAYOL – BAD BUNNY LOVERS PARTY",
-  "start": "2026-12-07",
-  "end": "2026-12-08",
-  "time": "23:00",
-  "end_time": "05:45",
-  "venue": "Alcatraz Milano, Via Valtellina",
-  "price": "Da 12 €",
-  "url": "https://dice.fm/event/6aeb0e5ad7024000010acbf9",
-  "note": "Biglietti su DICE",
-  "cat": "Party"
- },
- {
-  "title": "Gang's Affairs present \"Immaculate Vibes\"",
-  "start": "2026-12-07",
-  "end": "2026-12-08",
-  "time": "23:45",
-  "end_time": "05:00",
-  "venue": "Main Club - Club 44, Via Carlo Boncompagni",
-  "price": "11,30 €",
-  "url": "https://dice.fm/event/6b0da5fec567720001a9f894",
-  "note": "Biglietti su DICE",
-  "cat": "DJ set"
- },
- {
-  "title": "Club Kid",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "10:40",
-  "end_time": "12:50",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0d769609762b0001da61c3",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "Succederà questa notte",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "13:00",
-  "end_time": "14:30",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0ffca3671cf600017525b6",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "È andata così",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "14:50",
-  "end_time": "16:30",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0ffd32671cf60001980b0a",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "WORKSHOP COLLAGE a cura di Ellen Creativity",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "17:00",
-  "end_time": "19:00",
-  "venue": "Department 184, Via Varesina 184",
-  "price": "11 €",
-  "url": "https://dice.fm/event/6af31d538013e200018d1b4a",
-  "note": "Biglietti su DICE",
-  "cat": "Corso"
- },
- {
-  "title": "Fjord",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "17:00",
-  "end_time": "19:15",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0ffd9207f5610001049636",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "DAN BYRNE",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "19:30",
-  "end_time": "23:30",
-  "venue": "Station Live Club, Via Custoza 43",
-  "price": "17,25 €",
-  "url": "https://dice.fm/event/6af1693f0c17cd000142426c",
-  "note": "Biglietti su DICE",
-  "cat": "Concerto"
- },
- {
-  "title": "Succederà questa notte",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "19:50",
-  "end_time": "21:40",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0d77bee406e800014672cf",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "FÖLLAKZOID",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "20:30",
-  "end_time": "23:00",
-  "venue": "ARCI Bellezza, Via Giovanni Bellezza",
-  "price": "Da 18 €",
-  "url": "https://dice.fm/event/6a9b2de3a3791b0001b82037",
-  "note": "Biglietti su DICE",
-  "cat": "Concerto"
- },
- {
-  "title": "Wild Horse Nine",
-  "start": "2026-12-08",
-  "end": "2026-12-08",
-  "time": "21:40",
-  "end_time": "23:50",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0d77f7f6645f0001d22769",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
   "title": "Succederà questa notte",
   "start": "2026-12-09",
   "end": "2026-12-09",
@@ -346,18 +82,6 @@
   "url": "https://dice.fm/event/6b044b044d39c70001942bbe",
   "note": "Biglietti su DICE",
   "cat": "Mostra"
- },
- {
-  "title": "Pescato del Giorno XMAS EDITION | Comedy Show - primo turno",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "19:30",
-  "end_time": "23:30",
-  "venue": "SALONE 14 @ Yellowsquare, Via Serviliano Lattuada",
-  "price": "12 €",
-  "url": "https://dice.fm/event/6b05a679a0842300011cf7f5",
-  "note": "Biglietti su DICE",
-  "cat": "Stand-up"
  },
  {
   "title": "Wild Horse Nine",
@@ -468,6 +192,30 @@
   "cat": "Stand-up"
  },
  {
+  "title": "Wild Horse Nine",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "time": "10:40",
+  "end_time": "13:30",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17fbd2effeb4000190f587",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
+  "title": "Club Kid",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "time": "12:50",
+  "end_time": "15:00",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17fc080c292b000128274e",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
   "title": "MEET Digital Culture Center",
   "start": "2026-12-10",
   "end": "2026-12-10",
@@ -480,6 +228,30 @@
   "cat": "Mostra"
  },
  {
+  "title": "I swear",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "time": "15:00",
+  "end_time": "16:30",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17fc7feffeb40001764594",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
+  "title": "Il caso Marie-Claire",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "time": "17:10",
+  "end_time": "19:00",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17fcf57e297f0001cd2e1b",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
   "title": "Sempre al bar | Double e Bar Sport",
   "start": "2026-12-10",
   "end": "2026-12-10",
@@ -490,6 +262,18 @@
   "url": "https://dice.fm/event/6b0d70b5b2c0370001f5be32",
   "note": "Biglietti su DICE",
   "cat": "Socialità"
+ },
+ {
+  "title": "Storie parallele",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "time": "19:00",
+  "end_time": "21:15",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17fd35effeb400011a37a3",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
  },
  {
   "title": "TINY LIBRARY w/ INVERNO",
@@ -552,6 +336,66 @@
   "cat": "Concerto"
  },
  {
+  "title": "Stand-Up Comedy",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "time": "21:00",
+  "end_time": "23:00",
+  "venue": "Mas Milano, Ripa Di Porta Ticinese 11",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b18041deffeb40001ff90d2",
+  "note": "Biglietti su DICE",
+  "cat": "Stand-up"
+ },
+ {
+  "title": "Succederà questa notte",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "time": "21:30",
+  "end_time": "23:30",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17fd5c2fe9020001495848",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
+  "title": "Se domani non torno",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "09:00",
+  "end_time": "11:00",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17fd90ff40360001d15342",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
+  "title": "Fjord",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "11:30",
+  "end_time": "14:00",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17fdd86076560001efde53",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
+  "title": "Il corsetto",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "14:10",
+  "end_time": "15:30",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17fe647e297f0001cbd686",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
   "title": "MEET Digital Culture Center",
   "start": "2026-12-11",
   "end": "2026-12-11",
@@ -562,6 +406,30 @@
   "url": "https://dice.fm/event/6aec5cc76315440001a842db",
   "note": "Biglietti su DICE",
   "cat": "Mostra"
+ },
+ {
+  "title": "Il caso Marie-Claire",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "15:50",
+  "end_time": "17:30",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17fe906076560001ee03a5",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
+  "title": "I swear",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "17:40",
+  "end_time": "19:45",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17fed16076560001101fe1",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
  },
  {
   "title": "TECHNO PILATES 3rd Edition",
@@ -612,6 +480,18 @@
   "cat": "Concerto"
  },
  {
+  "title": "Succederà questa notte",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "19:50",
+  "end_time": "21:30",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17fef90c292b0001ce827a",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
   "title": "SPAZIO LIBERO 001",
   "start": "2026-12-11",
   "end": "2026-12-12",
@@ -621,18 +501,6 @@
   "price": "Gratis",
   "url": "https://dice.fm/event/6b0d8d29f8dc520001e2e888",
   "note": "Biglietti su DICE",
-  "cat": "Concerto"
- },
- {
-  "title": "John Grant",
-  "start": "2026-12-11",
-  "end": "2026-12-11",
-  "time": "20:30",
-  "end_time": "23:00",
-  "venue": "ARCI Bellezza, Via Giovanni Bellezza",
-  "price": "Da 26,99 €",
-  "url": "https://dice.fm/event/69dd2035abfa4100013a89ab",
-  "note": "Biglietti su DICE · sold out",
   "cat": "Concerto"
  },
  {
@@ -672,6 +540,31 @@
   "cat": "Concerto"
  },
  {
+  "title": "Nasty Work: Ozone Dehumanizer – Click Head – Doye",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "21:00",
+  "end_time": "23:45",
+  "venue": "Circolo Agorà, Via Monte Grappa 27 (Cusano Milanino)",
+  "price": "15 €",
+  "url": "https://dice.fm/event/6ae3753586f6dc0001df8f0b",
+  "note": "Biglietti su DICE",
+  "cat": "Concerto",
+  "group": "Concerti"
+ },
+ {
+  "title": "Club Kid",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "21:40",
+  "end_time": "23:45",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17ff266076560001dfcf89",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
   "title": "BalleremoXPaimonia - Ep.2",
   "start": "2026-12-11",
   "end": "2026-12-12",
@@ -705,18 +598,6 @@
   "price": "Da 10 €",
   "url": "https://dice.fm/event/6af5fb1eb5081e00011558bf",
   "note": "Biglietti su DICE",
-  "cat": "DJ set"
- },
- {
-  "title": "Electric Wave w/ Noisia",
-  "start": "2026-12-11",
-  "end": "2026-12-12",
-  "time": "22:00",
-  "end_time": "04:00",
-  "venue": "Circolo Magnolia (Indoor), Via Circonvallazione Idroscalo",
-  "price": "21,99 €",
-  "url": "https://dice.fm/event/6acccd433cb5e90001426b74",
-  "note": "Biglietti su DICE · sold out",
   "cat": "DJ set"
  },
  {
@@ -840,6 +721,42 @@
   "cat": "DJ set"
  },
  {
+  "title": "Diazepam by Rollover",
+  "start": "2026-12-11",
+  "end": "2026-12-12",
+  "time": "23:45",
+  "end_time": "04:30",
+  "venue": "APOLLO CLUB MILANO, Via Giosuè Borsi",
+  "price": "20 €",
+  "url": "https://dice.fm/event/6b17d3811eeb3e000190feb6",
+  "note": "Biglietti su DICE",
+  "cat": "DJ set"
+ },
+ {
+  "title": "Kiki consegne a domicilio",
+  "start": "2026-12-11",
+  "end": "2026-12-12",
+  "time": "23:50",
+  "end_time": "01:30",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17ff5160765600019fe61f",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
+  "title": "Kiki consegne a domicilio – v. doppiata",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "10:40",
+  "end_time": "12:30",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17ff8960765600013723ce",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
   "title": "Natale in cascina",
   "start": "2026-12-12",
   "end": "2026-12-12",
@@ -852,6 +769,30 @@
   "cat": "Festa"
  },
  {
+  "title": "I swear",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "12:30",
+  "end_time": "14:30",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17ffb77ae02e000147cec7",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
+  "title": "Natalento – mercatino di Natale e concertini (day 1)",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "14:00",
+  "end_time": "20:00",
+  "venue": "SALONE 14 @ Yellowsquare, Via Serviliano Lattuada",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b0b259baa7e2900017ce0f2",
+  "note": "Biglietti su DICE",
+  "cat": "Mercatino"
+ },
+ {
   "title": "MEET Digital Culture Center",
   "start": "2026-12-12",
   "end": "2026-12-12",
@@ -862,6 +803,55 @@
   "url": "https://dice.fm/event/6aec5ce03908760001c229b5",
   "note": "Biglietti su DICE",
   "cat": "Mostra"
+ },
+ {
+  "title": "Un giorno senza donne",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "14:40",
+  "end_time": "16:00",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b17ffefd643920001712c0d",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
+  "title": "Il caso Marie-Claire",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "16:00",
+  "end_time": "17:45",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b1800317e297f0001a97402",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
+  "title": "Milano canta Guccini",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "16:30",
+  "end_time": "18:30",
+  "venue": "ARCI Bellezza, Via Giovanni Bellezza",
+  "price": "Da 13,80 €",
+  "url": "https://dice.fm/event/6ae4073306f99f0001156428",
+  "note": "Biglietti su DICE",
+  "cat": "Concerto",
+  "group": "Concerti"
+ },
+ {
+  "title": "Succederà questa notte",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "17:50",
+  "end_time": "19:30",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b18077d6076560001077c82",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
  },
  {
   "title": "SEEUTHERE // Taglialatela + Delio",
@@ -886,6 +876,31 @@
   "url": "https://dice.fm/event/6b0d4280a8196900016ddb88",
   "note": "Biglietti su DICE",
   "cat": "DJ set"
+ },
+ {
+  "title": "Spaghetti Unplugged",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "19:00",
+  "end_time": "22:00",
+  "venue": "APOLLO CLUB MILANO, Via Giosuè Borsi",
+  "price": "7 €",
+  "url": "https://dice.fm/event/6b12ef1f3e290900016b6591",
+  "note": "Biglietti su DICE",
+  "cat": "Concerto",
+  "group": "Concerti"
+ },
+ {
+  "title": "Club Kid",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "19:40",
+  "end_time": "21:30",
+  "venue": "Cinema Beltrade, Via Nino Oxilia",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b1807a90c292b000194bae7",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
  },
  {
   "title": "Le Cannibale x Mercato Isola - la grande festa di Natale",
@@ -981,18 +996,6 @@
   "price": "Da 7 €",
   "url": "https://dice.fm/event/6aea025c7426be00012dda8b",
   "note": "Biglietti su DICE",
-  "cat": "Party"
- },
- {
-  "title": "CHAINSAW NITE PRIVATE PARTY",
-  "start": "2026-12-12",
-  "end": "2026-12-13",
-  "time": "23:00",
-  "end_time": "05:00",
-  "venue": "Black Hole, Viale Umbria 118",
-  "price": "20 €",
-  "url": "https://dice.fm/event/6b0455581ce85d0001e01688",
-  "note": "Biglietti su DICE · sold out",
   "cat": "Party"
  },
  {
@@ -1141,6 +1144,18 @@
   "cat": "Stand-up"
  },
  {
+  "title": "Annodati Open Mic",
+  "start": "2026-12-14",
+  "end": "2026-12-14",
+  "time": "19:30",
+  "end_time": "23:30",
+  "venue": "NODO bar, Via Marco Aurelio 8",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b183f6252e02e0001a8ba49",
+  "note": "Biglietti su DICE",
+  "cat": "Stand-up"
+ },
+ {
   "title": "Magnolia Secret Comedy | Ep 2",
   "start": "2026-12-14",
   "end": "2026-12-14",
@@ -1163,6 +1178,18 @@
   "url": "https://dice.fm/event/6b1293487e037600016aa6a4",
   "note": "Biglietti su DICE",
   "cat": "Party"
+ },
+ {
+  "title": "mosso comedy",
+  "start": "2026-12-15",
+  "end": "2026-12-15",
+  "time": "19:30",
+  "end_time": "21:30",
+  "venue": "mosso, Via Angelo Mosso",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b17df845f81cf0001f0b444",
+  "note": "Biglietti su DICE",
+  "cat": "Stand-up"
  },
  {
   "title": "MEET Digital Culture Center",
@@ -1333,18 +1360,6 @@
   "cat": "Mostra"
  },
  {
-  "title": "DE CORE live! | con Scintilla e Federico Basso",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "time": "20:30",
-  "end_time": "23:00",
-  "venue": "SALONE 14 @ Yellowsquare, Via Serviliano Lattuada",
-  "price": "17,50 €",
-  "url": "https://dice.fm/event/6b12c50cfebea100011e910c",
-  "note": "Biglietti su DICE · sold out",
-  "cat": "Stand-up"
- },
- {
   "title": "NATALE A CASA KHARFI - La festa più nonsense dell'anno",
   "start": "2026-12-19",
   "end": "2026-12-20",
@@ -1379,6 +1394,18 @@
   "url": "https://dice.fm/event/6b06f612d741530001f46761",
   "note": "Biglietti su DICE",
   "cat": "Mercatino"
+ },
+ {
+  "title": "MEET Digital Culture Center",
+  "start": "2026-12-20",
+  "end": "2026-12-20",
+  "time": "14:30",
+  "end_time": "19:30",
+  "venue": "MEET Digital Culture Center, Viale Vittorio Veneto 2",
+  "price": "Da 8,80 €",
+  "url": "https://dice.fm/event/6aec5dbd3908760001d572e4",
+  "note": "Biglietti su DICE",
+  "cat": "Mostra"
  },
  {
   "title": "MAGIC SUNDAY | Derrick May",
@@ -1461,6 +1488,18 @@
   "venue": "Alcatraz Milano, Via Valtellina",
   "price": "Da 7 €",
   "url": "https://dice.fm/event/6af2f27a0ffaf60001dda1e2",
+  "note": "Biglietti su DICE",
+  "cat": "Party"
+ },
+ {
+  "title": "Maglione Brutto Party | Hogwarts Edition",
+  "start": "2026-12-26",
+  "end": "2026-12-27",
+  "time": "23:00",
+  "end_time": "04:00",
+  "venue": "Circolo Magnolia (Indoor), Via Circonvallazione Idroscalo (Segrate)",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b0d6535d6c4030001643110",
   "note": "Biglietti su DICE",
   "cat": "Party"
  },
@@ -1548,6 +1587,19 @@
   "url": "https://dice.fm/event/6afeee3c51cdf80001624498",
   "note": "Biglietti su DICE",
   "cat": "Incontro"
+ },
+ {
+  "title": "24 Grana",
+  "start": "2027-01-13",
+  "end": "2027-01-14",
+  "time": "20:00",
+  "end_time": "00:00",
+  "venue": "Magazzini Generali, Via Pietrasanta",
+  "price": "28 €",
+  "url": "https://dice.fm/event/6b112820e2f2d500013ca9d1",
+  "note": "Biglietti su DICE",
+  "cat": "Concerto",
+  "group": "Concerti"
  },
  {
   "title": "Biutiful > Un Bellissimo Torneo di Poetry Slam!",
@@ -1647,5 +1699,18 @@
   "note": "Biglietti su DICE",
   "cat": "Teatro",
   "kids": "per"
+ },
+ {
+  "title": "COSMO",
+  "start": "2027-02-08",
+  "end": "2027-02-08",
+  "time": "21:00",
+  "end_time": "23:30",
+  "venue": "Alcatraz Milano, Via Valtellina",
+  "price": "38 €",
+  "url": "https://dice.fm/event/6af1a538d0f2610001a57a96",
+  "note": "Biglietti su DICE",
+  "cat": "Concerto",
+  "group": "Concerti"
  }
 ]
