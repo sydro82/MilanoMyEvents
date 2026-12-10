@@ -1,185 +1,5 @@
 [
  {
-  "title": "MEET Digital Culture Center",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "14:30",
-  "end_time": "19:30",
-  "venue": "MEET Digital Culture Center, Viale Vittorio Veneto 2",
-  "price": "Da 8,80 €",
-  "url": "https://dice.fm/event/6aec5c932876750001b05188",
-  "note": "Biglietti su DICE",
-  "cat": "Mostra"
- },
- {
-  "title": "È andata così",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "15:30",
-  "end_time": "17:40",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0d78c2ffbffb0001d35ac9",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "Succederà questa notte",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "17:40",
-  "end_time": "19:30",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0d790109762b000198b8fe",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "DURA FINCHÈ DURA • Speed date",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "19:00",
-  "end_time": "23:00",
-  "venue": "Ostello Bello Milano Centrale, Via Roberto Lepetit 33",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6b08054d4583b90001191494",
-  "note": "Biglietti su DICE",
-  "cat": "Socialità"
- },
- {
-  "title": "3 anni di Yugen Studio",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "19:00",
-  "end_time": "23:00",
-  "venue": "Litostudio, Via Giuseppe Ripamonti 110",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6b044b044d39c70001942bbe",
-  "note": "Biglietti su DICE",
-  "cat": "Mostra"
- },
- {
-  "title": "Wild Horse Nine",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "19:30",
-  "end_time": "21:40",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0d794af6645f000133d051",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "Bestierare & Dj Drugo + Staramama, Rave Over & Ghost Party live a Magnolia",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "20:00",
-  "end_time": "23:30",
-  "venue": "Circolo Magnolia (Indoor), Via Circonvallazione Idroscalo",
-  "price": "16,95 €",
-  "url": "https://dice.fm/event/69a9937b944e0400016a6523",
-  "note": "Biglietti su DICE",
-  "cat": "Concerto"
- },
- {
-  "title": "Suona Bene canta Male | Karaoke con band live",
-  "start": "2026-12-09",
-  "end": "2026-12-10",
-  "time": "20:30",
-  "end_time": "00:30",
-  "venue": "Ostello Bello Milano Centrale, Via Roberto Lepetit 33",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6b0da42f092d8700014c2c57",
-  "note": "Biglietti su DICE",
-  "cat": "Party"
- },
- {
-  "title": "QUEER PANIC!",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "21:00",
-  "end_time": "23:00",
-  "venue": "Ostello Bello Milano Duomo, Via Medici",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6b128f14a26ba50001af5c2c",
-  "note": "Biglietti su DICE",
-  "cat": "Stand-up"
- },
- {
-  "title": "The Seekers live",
-  "start": "2026-12-09",
-  "end": "2026-12-10",
-  "time": "21:00",
-  "end_time": "01:00",
-  "venue": "Bachelite cLab, Via Vertoiba",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6b1041e3e2cab3000167a8fc",
-  "note": "Biglietti su DICE",
-  "cat": "Concerto"
- },
- {
-  "title": "La Leva Musicale del '76",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "21:00",
-  "end_time": "23:00",
-  "venue": "ARCI Bellezza, Via Giovanni Bellezza",
-  "price": "Da 6 €",
-  "url": "https://dice.fm/event/6aff33a33eb973000197fbb5",
-  "note": "Biglietti su DICE",
-  "cat": "Concerto"
- },
- {
-  "title": "La Meneghina: Il tango a Milano",
-  "start": "2026-12-09",
-  "end": "2026-12-10",
-  "time": "21:30",
-  "end_time": "01:30",
-  "venue": "Club Dept 184, Via Varesina 184",
-  "price": "11,50 €",
-  "url": "https://dice.fm/event/6b01a863f8420a0001799fb0",
-  "note": "Biglietti su DICE",
-  "cat": "DJ set"
- },
- {
-  "title": "Club Kid",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "21:40",
-  "end_time": "23:50",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b0d79fdf6645f0001a80b62",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
-  "title": "Pescato del Giorno XMAS EDITION | Comedy Show - secondo turno",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "21:45",
-  "end_time": "23:45",
-  "venue": "SALONE 14 @ Yellowsquare, Via Serviliano Lattuada",
-  "price": "12 €",
-  "url": "https://dice.fm/event/6b05a75b8e1fc90001c2f033",
-  "note": "Biglietti su DICE",
-  "cat": "Stand-up"
- },
- {
-  "title": "Wild Horse Nine",
-  "start": "2026-12-10",
-  "end": "2026-12-10",
-  "time": "10:40",
-  "end_time": "13:30",
-  "venue": "Cinema Beltrade, Via Nino Oxilia",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6b17fbd2effeb4000190f587",
-  "note": "Biglietti su DICE",
-  "cat": "Cinema"
- },
- {
   "title": "Club Kid",
   "start": "2026-12-10",
   "end": "2026-12-10",
@@ -272,18 +92,6 @@
   "venue": "Circolo Magnolia (Indoor), Via Circonvallazione Idroscalo",
   "price": "Gratis",
   "url": "https://dice.fm/event/6af3371da1d6de000100907e",
-  "note": "Biglietti su DICE",
-  "cat": "Concerto"
- },
- {
-  "title": "1269 SKIANTOS",
-  "start": "2026-12-10",
-  "end": "2026-12-11",
-  "time": "20:00",
-  "end_time": "00:00",
-  "venue": "Legend Club, Viale Enrico Fermi",
-  "price": "23 €",
-  "url": "https://dice.fm/event/6abe1a3cfc7c070001d5f773",
   "note": "Biglietti su DICE",
   "cat": "Concerto"
  },
@@ -432,15 +240,15 @@
   "cat": "Socialità"
  },
  {
-  "title": "Geoff Tate's: Operation Mindcrime + Guests",
+  "title": "Hi-Fi Dining - Global Sounds",
   "start": "2026-12-11",
   "end": "2026-12-12",
   "time": "19:00",
-  "end_time": "00:30",
-  "venue": "La Cripta Club, Via Giuseppe Zucchi 39g",
-  "price": "37,76 €",
-  "url": "https://dice.fm/event/6aeef3466d330600016a1bec",
-  "note": "Biglietti su DICE · sold out",
+  "end_time": "00:00",
+  "venue": "Lost Bar, Via Ascanio Sforza 47",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b197c7f38b3180001229ee7",
+  "note": "Biglietti su DICE",
   "cat": "Concerto"
  },
  {
@@ -468,6 +276,30 @@
   "cat": "Cinema"
  },
  {
+  "title": "BIS! • Ostello Bello Milano Centrale",
+  "start": "2026-12-11",
+  "end": "2026-12-12",
+  "time": "20:00",
+  "end_time": "00:00",
+  "venue": "Ostello Bello Milano Centrale, Via Roberto Lepetit 33",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b112bb57b99730001829533",
+  "note": "Biglietti su DICE",
+  "cat": "Concerto"
+ },
+ {
+  "title": "ACCAPPELLA in collaborazione con Marketing Espresso | Comedy Show",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "20:00",
+  "end_time": "22:30",
+  "venue": "SALONE 14 @ Yellowsquare, Via Serviliano Lattuada 14",
+  "price": "14 €",
+  "url": "https://dice.fm/event/6b00788c7ecbbf0001a018be",
+  "note": "Biglietti su DICE · sold out",
+  "cat": "Stand-up"
+ },
+ {
   "title": "SPAZIO LIBERO 001",
   "start": "2026-12-11",
   "end": "2026-12-12",
@@ -477,6 +309,18 @@
   "price": "Gratis",
   "url": "https://dice.fm/event/6b0d8d29f8dc520001e2e888",
   "note": "Biglietti su DICE",
+  "cat": "Concerto"
+ },
+ {
+  "title": "John Grant",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "time": "20:30",
+  "end_time": "23:00",
+  "venue": "ARCI Bellezza, Via Giovanni Bellezza 16a",
+  "price": "Da 26,99 €",
+  "url": "https://dice.fm/event/69dd2035abfa4100013a89ab",
+  "note": "Biglietti su DICE · sold out",
   "cat": "Concerto"
  },
  {
@@ -492,18 +336,6 @@
   "cat": "Stand-up"
  },
  {
-  "title": "The Blues Ensemble // La Jam Blues",
-  "start": "2026-12-11",
-  "end": "2026-12-12",
-  "time": "21:00",
-  "end_time": "01:00",
-  "venue": "Bachelite cLab, Via Vertoiba",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6b1043331e3bdf0001b04e63",
-  "note": "Biglietti su DICE",
-  "cat": "Concerto"
- },
- {
   "title": "JNIGHT - SPECIAL EDITION \"THE LAST CALL 2026\"",
   "start": "2026-12-11",
   "end": "2026-12-12",
@@ -512,6 +344,18 @@
   "venue": "Legend Club, Viale Enrico Fermi",
   "price": "12,08 €",
   "url": "https://dice.fm/event/6b0d4763d42e310001a19274",
+  "note": "Biglietti su DICE",
+  "cat": "Concerto"
+ },
+ {
+  "title": "The Blues Ensemble // La Jam Blues",
+  "start": "2026-12-11",
+  "end": "2026-12-12",
+  "time": "21:00",
+  "end_time": "01:00",
+  "venue": "Bachelite cLab, Via Vertoiba",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b1043331e3bdf0001b04e63",
   "note": "Biglietti su DICE",
   "cat": "Concerto"
  },
@@ -527,6 +371,18 @@
   "note": "Biglietti su DICE",
   "cat": "Concerto",
   "group": "Concerti"
+ },
+ {
+  "title": "Jazz Night + Jam Session",
+  "start": "2026-12-11",
+  "end": "2026-12-12",
+  "time": "21:30",
+  "end_time": "00:00",
+  "venue": "Cascina Nascosta, Viale Emilio Alemagna 14",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b195904313e6d000176e5e4",
+  "note": "Biglietti su DICE",
+  "cat": "Concerto"
  },
  {
   "title": "Club Kid",
@@ -577,6 +433,18 @@
   "cat": "DJ set"
  },
  {
+  "title": "Electric Wave w/ Noisia - SOLD OUT",
+  "start": "2026-12-11",
+  "end": "2026-12-12",
+  "time": "22:00",
+  "end_time": "04:00",
+  "venue": "Circolo Magnolia (Indoor), Via Circonvallazione Idroscalo 41",
+  "price": "21,99 €",
+  "url": "https://dice.fm/event/6acccd433cb5e90001426b74",
+  "note": "Biglietti su DICE · sold out",
+  "cat": "DJ set"
+ },
+ {
   "title": "Pony Club",
   "start": "2026-12-11",
   "end": "2026-12-12",
@@ -597,18 +465,6 @@
   "venue": "SALONE 14 @ Yellowsquare, Via Serviliano Lattuada",
   "price": "Gratis",
   "url": "https://dice.fm/event/6b007a73cfcd400001d59afc",
-  "note": "Biglietti su DICE",
-  "cat": "Party"
- },
- {
-  "title": "WTF x MÁTALO",
-  "start": "2026-12-11",
-  "end": "2026-12-12",
-  "time": "23:00",
-  "end_time": "05:45",
-  "venue": "Alcatraz Milano, Via Valtellina",
-  "price": "Da 12 €",
-  "url": "https://dice.fm/event/6ae9c757a68f1a000185f1db",
   "note": "Biglietti su DICE",
   "cat": "Party"
  },
@@ -673,6 +529,18 @@
   "cat": "DJ set"
  },
  {
+  "title": "WTF x MÁTALO",
+  "start": "2026-12-11",
+  "end": "2026-12-12",
+  "time": "23:00",
+  "end_time": "05:45",
+  "venue": "Alcatraz Milano, Via Valtellina",
+  "price": "Da 12 €",
+  "url": "https://dice.fm/event/6ae9c757a68f1a000185f1db",
+  "note": "Biglietti su DICE",
+  "cat": "Party"
+ },
+ {
   "title": "Apollo Icons presents Folamour",
   "start": "2026-12-11",
   "end": "2026-12-12",
@@ -685,18 +553,6 @@
   "cat": "DJ set"
  },
  {
-  "title": "HARMONIA w/ CHRIS BOWL",
-  "start": "2026-12-11",
-  "end": "2026-12-12",
-  "time": "23:45",
-  "end_time": "05:30",
-  "venue": "Spazio Diaz, Piazza Armando Diaz 5",
-  "price": "11,30 €",
-  "url": "https://dice.fm/event/6b081350a6e943000199c609",
-  "note": "Biglietti su DICE",
-  "cat": "DJ set"
- },
- {
   "title": "Diazepam by Rollover",
   "start": "2026-12-11",
   "end": "2026-12-12",
@@ -705,6 +561,18 @@
   "venue": "APOLLO CLUB MILANO, Via Giosuè Borsi",
   "price": "20 €",
   "url": "https://dice.fm/event/6b17d3811eeb3e000190feb6",
+  "note": "Biglietti su DICE",
+  "cat": "DJ set"
+ },
+ {
+  "title": "HARMONIA w/ CHRIS BOWL",
+  "start": "2026-12-11",
+  "end": "2026-12-12",
+  "time": "23:45",
+  "end_time": "05:30",
+  "venue": "Spazio Diaz, Piazza Armando Diaz 5",
+  "price": "11,30 €",
+  "url": "https://dice.fm/event/6b081350a6e943000199c609",
   "note": "Biglietti su DICE",
   "cat": "DJ set"
  },
@@ -830,6 +698,18 @@
   "cat": "Cinema"
  },
  {
+  "title": "FVTVRISTICA PRESENTS ACVSTICA",
+  "start": "2026-12-12",
+  "end": "2026-12-13",
+  "time": "18:00",
+  "end_time": "02:00",
+  "venue": "Club Giovanile Milano, Via Antonio Raimondi 15",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b0d4280a8196900016ddb88",
+  "note": "Biglietti su DICE",
+  "cat": "DJ set"
+ },
+ {
   "title": "SEEUTHERE // Taglialatela + Delio",
   "start": "2026-12-12",
   "end": "2026-12-13",
@@ -842,16 +722,16 @@
   "cat": "DJ set"
  },
  {
-  "title": "FVTVRISTICA PRESENTS ACVSTICA",
+  "title": "Hi-Fi Dining w/ Discoamore",
   "start": "2026-12-12",
   "end": "2026-12-13",
-  "time": "18:00",
-  "end_time": "02:00",
-  "venue": "Club Giovanile Milano, Via Antonio Raimondi 15",
+  "time": "19:00",
+  "end_time": "01:00",
+  "venue": "Lost Bar, Via Ascanio Sforza 47",
   "price": "Gratis",
-  "url": "https://dice.fm/event/6b0d4280a8196900016ddb88",
+  "url": "https://dice.fm/event/6b19a1f45573b7000167d405",
   "note": "Biglietti su DICE",
-  "cat": "DJ set"
+  "cat": "Concerto"
  },
  {
   "title": "Spaghetti Unplugged",
@@ -891,16 +771,40 @@
   "cat": "Festa"
  },
  {
-  "title": "COOLKYDZ",
+  "title": "MILANO CANTA GUCCINI",
   "start": "2026-12-12",
-  "end": "2026-12-13",
-  "time": "22:00",
-  "end_time": "03:00",
-  "venue": "Santeria Toscana 31, Viale Toscana",
-  "price": "10 €",
-  "url": "https://dice.fm/event/6afd9a08843a4300015d7949",
+  "end": "2026-12-12",
+  "time": "20:30",
+  "end_time": "23:00",
+  "venue": "ARCI Bellezza, Via Giovanni Bellezza 16a",
+  "price": "Da 15,80 €",
+  "url": "https://dice.fm/event/6aa0a8d9144e060001620132",
+  "note": "Biglietti su DICE · sold out",
+  "cat": "Concerto"
+ },
+ {
+  "title": "GHTTOBLSTR SATELLITE - Circolo Agorà",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "21:00",
+  "end_time": "23:45",
+  "venue": "Circolo Agorà, Via Monte Grappa 27",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b0838e43dc572000100c0f7",
   "note": "Biglietti su DICE",
-  "cat": "Party"
+  "cat": "Concerto"
+ },
+ {
+  "title": "Wild Horse Nine",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "21:50",
+  "end_time": "23:45",
+  "venue": "Cinema Beltrade, Via Nino Oxilia 10",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b1807f3d6439200012a1e20",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
  },
  {
   "title": "Puro Perreo w/ Muriel, Jamila Solis & Joel Luego live + Violettmoon & La Reina Del Fomento djset",
@@ -927,14 +831,14 @@
   "cat": "DJ set"
  },
  {
-  "title": "Puro Perreo w/ Muriel, Jamila Solis & Joel Luego live + Violettmoon & La Reina Del Fomento djset",
+  "title": "COOLKYDZ",
   "start": "2026-12-12",
   "end": "2026-12-13",
   "time": "22:00",
-  "end_time": "04:00",
-  "venue": "Circolo Magnolia (Indoor), Via Circonvallazione Idroscalo (Segrate)",
-  "price": "6,50 €",
-  "url": "https://dice.fm/event/6af5f0481bcff300019cdf26",
+  "end_time": "03:00",
+  "venue": "Santeria Toscana 31, Viale Toscana",
+  "price": "10 €",
+  "url": "https://dice.fm/event/6afd9a08843a4300015d7949",
   "note": "Biglietti su DICE",
   "cat": "Party"
  },
@@ -951,18 +855,6 @@
   "cat": "Party"
  },
  {
-  "title": "THIS IS INDIE | MILANO",
-  "start": "2026-12-12",
-  "end": "2026-12-13",
-  "time": "23:00",
-  "end_time": "04:00",
-  "venue": "BASE Milano, Via Bergognone",
-  "price": "11,50 €",
-  "url": "https://dice.fm/event/6b05a2041662b80001b2478a",
-  "note": "Biglietti su DICE",
-  "cat": "Party"
- },
- {
   "title": "Voglio Tornare negli Anni 90",
   "start": "2026-12-12",
   "end": "2026-12-13",
@@ -973,6 +865,18 @@
   "url": "https://dice.fm/event/6aea025c7426be00012dda8b",
   "note": "Biglietti su DICE",
   "cat": "Party"
+ },
+ {
+  "title": "CHAINSAW NITE PRIVATE PARTY",
+  "start": "2026-12-12",
+  "end": "2026-12-13",
+  "time": "23:00",
+  "end_time": "05:00",
+  "venue": "Black Hole, Viale Umbria 118",
+  "price": "21,84 €",
+  "url": "https://dice.fm/event/6b0455581ce85d0001e01688",
+  "note": "Biglietti su DICE · sold out",
+  "cat": "DJ set"
  },
  {
   "title": "DISCO EXOTICA",
@@ -1023,6 +927,18 @@
   "cat": "Party"
  },
  {
+  "title": "THIS IS INDIE | MILANO",
+  "start": "2026-12-12",
+  "end": "2026-12-13",
+  "time": "23:00",
+  "end_time": "04:00",
+  "venue": "BASE Milano, Via Bergognone",
+  "price": "11,50 €",
+  "url": "https://dice.fm/event/6b05a2041662b80001b2478a",
+  "note": "Biglietti su DICE",
+  "cat": "Party"
+ },
+ {
   "title": "Fervo Fluxo @ Super Club + DJ Bia Marques",
   "start": "2026-12-12",
   "end": "2026-12-13",
@@ -1033,6 +949,54 @@
   "url": "https://dice.fm/event/6afdc83c67ead80001ff2245",
   "note": "Biglietti su DICE",
   "cat": "DJ set"
+ },
+ {
+  "title": "DISCO AMORE",
+  "start": "2026-12-12",
+  "end": "2026-12-13",
+  "time": "23:45",
+  "end_time": "04:00",
+  "venue": "APOLLO CLUB MILANO, Via Giosuè Borsi 9/2",
+  "price": "10 €",
+  "url": "https://dice.fm/event/6b156d7482f23b00015b1462",
+  "note": "Biglietti su DICE",
+  "cat": "DJ set"
+ },
+ {
+  "title": "m2o Morning Club - 13 dicembre",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "10:00",
+  "end_time": "15:00",
+  "venue": "Fabbrica del Vapore, Via Giulio Cesare Procaccini 4",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b099247e0714c000147dcfc",
+  "note": "Biglietti su DICE · sold out",
+  "cat": "Evento"
+ },
+ {
+  "title": "Il corsetto - v. doppiata in italiano",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "10:40",
+  "end_time": "12:15",
+  "venue": "Cinema Beltrade, Via Nino Oxilia 10",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b1809873a5c060001f1dcd1",
+  "note": "Biglietti su DICE",
+  "cat": "Cinema"
+ },
+ {
+  "title": "Wunder Mrkt – il mercato di Natale nell'ex fabbrica di profumi",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "11:00",
+  "end_time": "20:30",
+  "venue": "Spazio Profumo, Via Ambrogio Binda 29",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6af4a975c957d800019ef471",
+  "note": "Biglietti su DICE",
+  "cat": "Mercatino"
  },
  {
   "title": "\"Il baule di Natale\" 3/7 anni",
@@ -1048,16 +1012,16 @@
   "kids": "per"
  },
  {
-  "title": "Wunder Mrkt – il mercato di Natale nell'ex fabbrica di profumi",
+  "title": "Fjord",
   "start": "2026-12-13",
   "end": "2026-12-13",
-  "time": "11:00",
-  "end_time": "20:30",
-  "venue": "Spazio Profumo, Via Ambrogio Binda 29",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6af4a975c957d800019ef471",
+  "time": "12:20",
+  "end_time": "15:00",
+  "venue": "Cinema Beltrade, Via Nino Oxilia 10",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b1809b3fbee6a0001a4b663",
   "note": "Biglietti su DICE",
-  "cat": "Mercatino"
+  "cat": "Cinema"
  },
  {
   "title": "MEET Digital Culture Center",
@@ -1072,16 +1036,16 @@
   "cat": "Mostra"
  },
  {
-  "title": "N STY Spotlight",
+  "title": "I swear",
   "start": "2026-12-13",
   "end": "2026-12-13",
-  "time": "16:00",
-  "end_time": "22:00",
-  "venue": "BASE Milano, Via Bergognone",
-  "price": "Gratis",
-  "url": "https://dice.fm/event/6b06bdd3da2afa0001bfe76c",
+  "time": "15:00",
+  "end_time": "16:30",
+  "venue": "Cinema Beltrade, Via Nino Oxilia 10",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6b180d813b70ad00017864a5",
   "note": "Biglietti su DICE",
-  "cat": "Evento"
+  "cat": "Cinema"
  },
  {
   "title": "Ultima Festa",
@@ -1108,6 +1072,18 @@
   "cat": "Evento"
  },
  {
+  "title": "N STY Spotlight",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "16:00",
+  "end_time": "22:00",
+  "venue": "BASE Milano, Via Bergognone",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b06bdd3da2afa0001bfe76c",
+  "note": "Biglietti su DICE",
+  "cat": "Evento"
+ },
+ {
   "title": "Salvo Di Paola: Stand-Up Comedy a Milano",
   "start": "2026-12-13",
   "end": "2026-12-13",
@@ -1117,6 +1093,18 @@
   "price": "23,58 €",
   "url": "https://dice.fm/event/6b085e995ad8cd00012b8831",
   "note": "Biglietti su DICE",
+  "cat": "Stand-up"
+ },
+ {
+  "title": "Salvo Di Paola: Stand-Up Comedy a Milano (ore 21)",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "21:00",
+  "end_time": "23:00",
+  "venue": "Santeria Toscana 31, Viale Toscana 31",
+  "price": "25,88 €",
+  "url": "https://dice.fm/event/6aa036932ca7f50001618221",
+  "note": "Biglietti su DICE · sold out",
   "cat": "Stand-up"
  },
  {
@@ -1140,6 +1128,18 @@
   "venue": "Circolo Magnolia (Indoor), Via Circonvallazione Idroscalo (Segrate)",
   "price": "5 €",
   "url": "https://dice.fm/event/6afc5518c830cb0001e6a1ca",
+  "note": "Biglietti su DICE",
+  "cat": "Stand-up"
+ },
+ {
+  "title": "English stand-up comedy by Delia",
+  "start": "2026-12-14",
+  "end": "2026-12-15",
+  "time": "20:30",
+  "end_time": "00:30",
+  "venue": "Ostello Bello Milano Duomo, Via Medici 4",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b1297b182f23b0001722078",
   "note": "Biglietti su DICE",
   "cat": "Stand-up"
  },
@@ -1240,6 +1240,18 @@
   "cat": "Mostra"
  },
  {
+  "title": "DRAMA CLUB • EP.02 • Ostello Bello Milano Duomo",
+  "start": "2026-12-17",
+  "end": "2026-12-17",
+  "time": "19:30",
+  "end_time": "23:30",
+  "venue": "Ostello Bello Milano Duomo, Via Medici 4",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b196aa4521bbb0001ffe21c",
+  "note": "Biglietti su DICE",
+  "cat": "Stand-up"
+ },
+ {
   "title": "Simonetta Musitano - CERCO SOLO DIVERTIMENTO",
   "start": "2026-12-17",
   "end": "2026-12-17",
@@ -1334,6 +1346,18 @@
   "url": "https://dice.fm/event/6aec5da328767500014674a3",
   "note": "Biglietti su DICE",
   "cat": "Mostra"
+ },
+ {
+  "title": "DE CORE live! | con Scintilla e Federico Basso",
+  "start": "2026-12-19",
+  "end": "2026-12-19",
+  "time": "20:30",
+  "end_time": "23:00",
+  "venue": "SALONE 14 @ Yellowsquare, Via Serviliano Lattuada 14",
+  "price": "17,50 €",
+  "url": "https://dice.fm/event/6b12c50cfebea100011e910c",
+  "note": "Biglietti su DICE · sold out",
+  "cat": "Evento"
  },
  {
   "title": "NATALE A CASA KHARFI - La festa più nonsense dell'anno",
@@ -1432,6 +1456,18 @@
   "cat": "Party"
  },
  {
+  "title": "MEET Digital Culture Center",
+  "start": "2026-12-23",
+  "end": "2026-12-23",
+  "time": "14:30",
+  "end_time": "19:30",
+  "venue": "MEET Digital Culture Center, Viale Vittorio Veneto 2",
+  "price": "Da 8,80 €",
+  "url": "https://dice.fm/event/6aec62bd3b4da50001c6f619",
+  "note": "Biglietti su DICE",
+  "cat": "Mostra"
+ },
+ {
   "title": "Natale a Magnolia con Vito War & Tamburo Gio",
   "start": "2026-12-25",
   "end": "2026-12-26",
@@ -1456,18 +1492,6 @@
   "cat": "Party"
  },
  {
-  "title": "SECRET SANTA – REGGAETON PARTY",
-  "start": "2026-12-26",
-  "end": "2026-12-27",
-  "time": "23:00",
-  "end_time": "05:45",
-  "venue": "Alcatraz Milano, Via Valtellina",
-  "price": "Da 7 €",
-  "url": "https://dice.fm/event/6af2f27a0ffaf60001dda1e2",
-  "note": "Biglietti su DICE",
-  "cat": "Party"
- },
- {
   "title": "Maglione Brutto Party | Hogwarts Edition",
   "start": "2026-12-26",
   "end": "2026-12-27",
@@ -1476,6 +1500,18 @@
   "venue": "Circolo Magnolia (Indoor), Via Circonvallazione Idroscalo (Segrate)",
   "price": "Gratis",
   "url": "https://dice.fm/event/6b0d6535d6c4030001643110",
+  "note": "Biglietti su DICE",
+  "cat": "Party"
+ },
+ {
+  "title": "SECRET SANTA – REGGAETON PARTY",
+  "start": "2026-12-26",
+  "end": "2026-12-27",
+  "time": "23:00",
+  "end_time": "05:45",
+  "venue": "Alcatraz Milano, Via Valtellina",
+  "price": "Da 7 €",
+  "url": "https://dice.fm/event/6af2f27a0ffaf60001dda1e2",
   "note": "Biglietti su DICE",
   "cat": "Party"
  },
@@ -1516,16 +1552,16 @@
   "cat": "Party"
  },
  {
-  "title": "Valerio Lundini & I Vazzanikki – Tombolata musicale di buon 2027",
-  "start": "2027-01-02",
-  "end": "2027-01-02",
-  "time": "21:00",
-  "end_time": "23:30",
-  "venue": "Santeria Toscana 31, Viale Toscana",
-  "price": "23 €",
-  "url": "https://dice.fm/event/6b082a9e3dc572000141ee3e",
+  "title": "THE LAST DANCE NEW YEAR’S EVE 2027",
+  "start": "2026-12-31",
+  "end": "2027-01-01",
+  "time": "20:00",
+  "end_time": "04:00",
+  "venue": "Vapore 1928, Via Messina 26",
+  "price": "Gratis",
+  "url": "https://dice.fm/event/6b06f2b7d1ab820001fc0ac5",
   "note": "Biglietti su DICE",
-  "cat": "Evento"
+  "cat": "Party"
  },
  {
   "title": "Filippo Spreafico - Anteprima dello Spettacolo Precedente",
@@ -1537,6 +1573,18 @@
   "price": "16,50 €",
   "url": "https://dice.fm/event/6b0fdbdfc1abd1000111fb17",
   "note": "Biglietti su DICE",
+  "cat": "Stand-up"
+ },
+ {
+  "title": "Filippo Spreafico - Anteprima dello Spettacolo Precedente [h.21:15]",
+  "start": "2027-01-07",
+  "end": "2027-01-07",
+  "time": "21:15",
+  "end_time": "22:30",
+  "venue": "Santeria Toscana 31, Viale Toscana 31",
+  "price": "18 €",
+  "url": "https://dice.fm/event/6abe189aa50cb40001fa96c0",
+  "note": "Biglietti su DICE · sold out",
   "cat": "Stand-up"
  },
  {
@@ -1565,19 +1613,6 @@
   "cat": "Incontro"
  },
  {
-  "title": "24 Grana",
-  "start": "2027-01-13",
-  "end": "2027-01-14",
-  "time": "20:00",
-  "end_time": "00:00",
-  "venue": "Magazzini Generali, Via Pietrasanta",
-  "price": "28 €",
-  "url": "https://dice.fm/event/6b112820e2f2d500013ca9d1",
-  "note": "Biglietti su DICE",
-  "cat": "Concerto",
-  "group": "Concerti"
- },
- {
   "title": "Biutiful > Un Bellissimo Torneo di Poetry Slam!",
   "start": "2027-01-15",
   "end": "2027-01-15",
@@ -1588,31 +1623,6 @@
   "url": "https://dice.fm/event/6b159b491cceb60001ce05b4",
   "note": "Biglietti su DICE",
   "cat": "Teatro"
- },
- {
-  "title": "STEVE MOZZ - MILANO",
-  "start": "2027-01-19",
-  "end": "2027-01-19",
-  "time": "21:00",
-  "end_time": "23:00",
-  "venue": "Teatro Principe, Viale Bligny",
-  "price": "30,81 €",
-  "url": "https://dice.fm/event/6abd28d043db070001267bb0",
-  "note": "Biglietti su DICE · sold out",
-  "cat": "Stand-up"
- },
- {
-  "title": "IRBIS37",
-  "start": "2027-01-20",
-  "end": "2027-01-20",
-  "time": "20:30",
-  "end_time": "23:00",
-  "venue": "ARCI Bellezza, Via Giovanni Bellezza",
-  "price": "Da 17,25 €",
-  "url": "https://dice.fm/event/6b06b434da2afa00011f8454",
-  "note": "Biglietti su DICE",
-  "cat": "Concerto",
-  "group": "Concerti"
  },
  {
   "title": "\"Piccolo piccolo\" 2/5 anni",
@@ -1626,30 +1636,6 @@
   "note": "Biglietti su DICE",
   "cat": "Teatro",
   "kids": "per"
- },
- {
-  "title": "KERRI CHANDLER – 4 HOURS DJ SET",
-  "start": "2027-01-29",
-  "end": "2027-01-30",
-  "time": "23:30",
-  "end_time": "03:30",
-  "venue": "Magazzini Generali, Via Pietrasanta",
-  "price": "25 €",
-  "url": "https://dice.fm/event/6b082dc8cbc2c9000161793b",
-  "note": "Biglietti su DICE",
-  "cat": "DJ set"
- },
- {
-  "title": "Time Together vol.1",
-  "start": "2027-01-30",
-  "end": "2027-01-31",
-  "time": "15:00",
-  "end_time": "01:00",
-  "venue": "BASE Milano, Via Bergognone",
-  "price": "23,98 €",
-  "url": "https://dice.fm/event/6b06bee9ede4b10001ab6f56",
-  "note": "Biglietti su DICE",
-  "cat": "Evento"
  },
  {
   "title": "One Step Closer + Big Lie & Sevil live a Magnolia",
