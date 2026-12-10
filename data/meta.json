@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-10",
- "updated": "10 dicembre 2026, 11:48",
+ "updated": "10 dicembre 2026, 11:53",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -41,7 +41,7 @@
   {
    "name": "Planetario",
    "url": "https://booking.lofficina.eu/Sito/Default.aspx?partner=PLAN",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
@@ -53,7 +53,7 @@
   {
    "name": "Triennale Milano",
    "url": "https://triennale.org/en/program",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
@@ -65,14 +65,14 @@
   {
    "name": "BAM – Biblioteca degli Alberi",
    "url": "https://bam.milano.it/programma/",
-   "status": "Errore · non riletta (browser offline)",
-   "cls": "ko"
+   "status": "OK · 0",
+   "cls": "ok"
   },
   {
    "name": "Volontari per Milano",
    "url": "https://volontariato.comune.milano.it/eventi/volontari-per-milano",
-   "status": "Errore · non riletta (browser offline)",
-   "cls": "ko"
+   "status": "OK · 16",
+   "cls": "ok"
   },
   {
    "name": "Natale solidale (manuale)",
@@ -83,20 +83,20 @@
   {
    "name": "Biblioteche di Milano",
    "url": "https://milano.biblioteche.it/events",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Milano da Scrocco",
    "url": "https://www.milanodascrocco.com/eventi.php",
-   "status": "Errore · non riletta (browser offline)",
-   "cls": "ko"
+   "status": "OK · 41",
+   "cls": "ok"
   },
   {
    "name": "Teatri Possibili",
    "url": "https://www.teatripossibili.it/eventi/elenco/",
-   "status": "Errore · non riletta (browser offline)",
-   "cls": "ko"
+   "status": "OK · 20",
+   "cls": "ok"
   },
   {
    "name": "ParteciPrato (newsletter)",
@@ -119,176 +119,176 @@
   {
    "name": "Milanoguida (visite guidate)",
    "url": "https://www.milanoguida.com/calendario/",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Libri Corti | Bookclub",
    "url": "https://www.eventbrite.it/o/121390550061",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Eventbrite – presentazioni libri",
    "url": "https://www.eventbrite.it/d/italy--milano/presentazione-libro/",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Materia Talk (Librokilo)",
    "url": "https://www.eventbrite.it/o/47245085683",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "LaFil – Filarmonica di Milano",
    "url": "https://www.eventbrite.it/o/66305017763",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Spazio Teatro No'hma",
    "url": "https://www.eventbrite.it/o/17477006626",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Istituto Svizzero",
    "url": "https://www.eventbrite.it/o/31055758153",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Centro Culturale di Milano",
    "url": "https://www.eventbrite.it/o/17358545160",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Alveare Culturale Studio",
    "url": "https://www.eventbrite.it/o/110497569241",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Compagnia Carnevale (La Pagoda)",
    "url": "https://www.eventbrite.it/o/18026064313",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Instituto Cervantes Milano",
    "url": "https://www.eventbrite.it/o/29492052301",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Fondazione Carlo Perini (Villa Scheibler)",
    "url": "https://www.eventbrite.it/o/72964137573",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Lombardia Experience (Regione)",
    "url": "https://experience.regione.lombardia.it/it/esplora-eventi?day=all",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Cascina Cuccagna",
    "url": "https://www.eventbrite.it/o/105751608451",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Boristene ETS",
    "url": "https://www.eventbrite.it/o/120545596501",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "ResQ – People Saving People",
    "url": "https://www.eventbrite.it/o/63915054313",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Italia In Tour (visite Milano)",
    "url": "https://www.eventbrite.it/o/89839282453",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Slow Lake Como (visite Milano)",
    "url": "https://www.eventbrite.it/o/121684589026",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Museo Vigili del Fuoco Milano",
    "url": "https://www.eventbrite.it/o/54404926173",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Deodato Arte",
    "url": "https://www.eventbrite.it/o/17808631866",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Alpi+Milano",
    "url": "https://www.eventbrite.it/o/102598812291",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Arte Milano",
    "url": "https://www.eventbrite.it/o/17504169444",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Opera e Lirica",
    "url": "https://www.eventbrite.it/o/15994801312",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Milano Painting Academy",
    "url": "https://www.eventbrite.it/o/34754499363",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Art and Wine Lab Milano",
    "url": "https://www.eventbrite.it/o/104288618711",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Ostello Bello (Centrale e Duomo)",
    "url": "https://www.eventbrite.it/o/39378955533",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "spazioBACCA",
    "url": "https://www.eventbrite.it/o/121095047925",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "EKADEA Studio",
    "url": "https://www.eventbrite.it/o/122035327126",
-   "status": "Errore · non riletta (browser offline)",
+   "status": "Errore · non riletta (dati del 9/12)",
    "cls": "ko"
   },
   {
    "name": "Pirelli HangarBicocca",
    "url": "https://pirellihangarbicocca.org/",
-   "status": "Errore · non riletta (browser offline)",
-   "cls": "ko"
+   "status": "OK · 6",
+   "cls": "ok"
   }
  ]
 }

@@ -327,18 +327,6 @@
   "cat": "Mostra"
  },
  {
-  "title": "Scintille di Musica – concerto gratuito in Duomo",
-  "start": "2026-12-09",
-  "end": "2026-12-09",
-  "time": "",
-  "end_time": "",
-  "venue": "Milano",
-  "price": "Gratis / low cost",
-  "url": "https://www.milanodascrocco.com/evento.php?nome=1895_concerto-gratuito-in-duomo-a-milano-dal-2-dicembre-aprono-le-prenotazioni-per-scintille-di-musica",
-  "note": "Prenotazioni aperte dal 2 dicembre",
-  "cat": "Concerto"
- },
- {
   "title": "Riapre la Pagoda di Piazza Gramsci – tre giorni di festa gratuita",
   "start": "2026-12-11",
   "end": "2026-12-13",
@@ -387,6 +375,18 @@
   "cat": "Mercatino"
  },
  {
+  "title": "NOISE MARKET – mercatino gratuito sui Navigli tra vintage, vinili e dj set",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "time": "11:30",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1908_sui-navigli-debutta-noise-market-un-mercatino-a-ingresso-gratuito-con-18-espositori-tra-vintage-artigianato-vinili-e-dj-set",
+  "note": "",
+  "cat": "Mercatino"
+ },
+ {
   "title": "Babbo Running – corsa di 5 km vestiti da Babbo Natale",
   "start": "2026-12-12",
   "end": "2026-12-12",
@@ -421,6 +421,18 @@
   "url": "https://www.milanodascrocco.com/evento.php?nome=1899_le-cannibale-e-mercato-isola-festeggiano-il-natale-con-una-serata-gratuita-tra-musica-elettronica-dj-set-e-street-food",
   "note": "",
   "cat": "Serata"
+ },
+ {
+  "title": "Merkatino Kolbe – shopping solidale di Natale",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "time": "15:30",
+  "end_time": "18:00",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1907_natale-a-milano-2026-torna-il-merkatino-kolbe-con-un-pomeriggio-di-shopping-solidale-tra-abbigliamento-accessori-e-idee-regalo",
+  "note": "",
+  "cat": "Mercatino"
  },
  {
   "title": "Concerto gratuito di musica barocca e canti natalizi europei",
