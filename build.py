@@ -144,6 +144,11 @@ def load():
                 e["kids"] = kids_for(e)
             if "free" not in e:
                 e["free"] = free_for(e)
+        if f == "corte-dei-miracoli":  # orari < 16:30 = errore del calendario del sito (8:00-17:00)
+            for e in data:
+                if e.get("time") and e["time"] < "16:30":
+                    e["time"] = ""; e["end_time"] = ""
+                    e["note"] = ((e.get("note") or "") + " Orario da verificare sulla locandina.").strip()
         data = [e for e in data if (min_price(e["price"]) is None or min_price(e["price"]) < PRICE_MAX)]
         counts[name] = len(data)
         events += data
