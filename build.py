@@ -144,7 +144,7 @@ def load():
                 e["kids"] = kids_for(e)
             if "free" not in e:
                 e["free"] = free_for(e)
-        if f == "corte-dei-miracoli":  # orari < 16:30 = errore del calendario del sito (8:00-17:00)
+        if key == "corte-dei-miracoli":  # orari < 16:30 = errore del calendario del sito (8:00-17:00)
             for e in data:
                 if e.get("time") and e["time"] < "16:30":
                     e["time"] = ""; e["end_time"] = ""
