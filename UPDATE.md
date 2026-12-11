@@ -34,6 +34,10 @@ La pagina è generata da `build.py` a partire da `template.html`, `data/meta.jso
 - Prezzo massimo: `build.py` scarta gli eventi con prezzo minimo indicato ≥ 40 € (PRICE_MAX); non serve filtrarli a mano.
 - Niente doppioni: se un evento (stesso titolo/luogo e stesse date) è già presente in un'altra fonte, non aggiungerlo di nuovo.
 - Non inventare nulla: prezzi, orari e luoghi solo se la fonte li riporta.
+- Zona (filtro avanzato): `build.py` la assegna dal campo `venue` con le parole chiave di `data/zones.json`
+  (Centro = Municipio 1; Nord = 2+9; Est = 3+4; Sud = 5+6; Ovest = 7+8; Fuori Milano). Se aggiungi un luogo nuovo
+  con indirizzo, aggiungi una parola chiave nella zona giusta di `data/zones.json`; se la zona non è certa lascialo fuori
+  (finisce in "Non indicata"). Non mettere `zone` negli eventi, salvo per forzarla.
 
 ## Fonti automatiche
 

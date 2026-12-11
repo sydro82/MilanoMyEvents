@@ -150,6 +150,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
   </div>
     <div class="lbl">Tag categorie</div><div class="chips" id="groups"></div>
   <details class="acc"><summary>Filtri avanzati <span id="advN"></span></summary>
+    <div class="lbl">Zona</div><div class="chips" id="zones"></div>
     <div class="lbl">Tipo</div><div class="chips" id="cats"></div>
     <div class="lbl">Fonte</div><div class="chips" id="srcs"></div>
   </details>
@@ -162,7 +163,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
       <div style="margin:-4px 0 16px"><div class="actions"><a class="propose" href="https://docs.google.com/forms/d/e/1FAIpQLSfFnA3kNeLXcWYXN6R-b5OzC9S1ODKIlm3F49-tJBzIdMUWrA/viewform" target="_blank" rel="noopener">＋ Proponi un evento o una fonte</a><button class="sharebtn" aria-label="Condividi" title="Condividi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button></div></div>
       <details class="acc"><summary>Stato fonti e legenda</summary>
         <div class="lbl">Stato fonti</div><div id="status"></div>
-        <div class="lbl">Legenda</div><div class="legend">La categoria Gratis è trasversale e include gli eventi dichiarati gratuiti dalla fonte più tutti quelli di Milano da Scrocco (sito di eventi gratis o low cost: per alcuni la gratuità non è confermata). La categoria Bambini è un filtro trasversale e una mia classificazione: le fonti lo indicano solo per gli eventi "per bambini" (laboratori, teatro ragazzi); "adatto" = diurno, mostre, mercatini, eventi natalizi. I dati vengono dalle pagine pubbliche delle fonti: prima di andare, controlla orari e prezzi sul link dell'evento.</div>
+        <div class="lbl">Legenda</div><div class="legend">La categoria Gratis è trasversale e include gli eventi dichiarati gratuiti dalla fonte più tutti quelli di Milano da Scrocco (sito di eventi gratis o low cost: per alcuni la gratuità non è confermata). La categoria Bambini è un filtro trasversale e una mia classificazione: le fonti lo indicano solo per gli eventi "per bambini" (laboratori, teatro ragazzi); "adatto" = diurno, mostre, mercatini, eventi natalizi. La Zona segue i municipi: Centro = Municipio 1; Nord = 2 e 9; Est = 3 e 4; Sud = 5 e 6; Ovest = 7 e 8. "Non indicata" = la fonte non dà il luogo (es. visite guidate, Milano da Scrocco). I dati vengono dalle pagine pubbliche delle fonti: prima di andare, controlla orari e prezzi sul link dell'evento.</div>
       </details>
     </aside>
   </div>
@@ -173,7 +174,7 @@ const DATA = __DATA__;
 const META = __META__;
 const GROUP_COL = {"Concerti":"var(--c-concerti)","Better":"var(--c-bt)","Teatro":"#be185d","Cinema":"#4f46e5","Corsi":"#a16207","Mostre e visite":"#0e7490","Planetario":"#7c3aed","Preferiti":"#eab308","Feste":"#ea580c","Volontariato":"#db2777","Bambini":"#2563eb","Gratis":"#15803d","Altro":"var(--c-altro)"};
 const LONG_DAYS = 3;
-const st = {view:"agenda", range:"all", q:"", kids:"", groups:new Set(), cats:new Set(), srcs:new Set(), month:null};
+const st = {view:"agenda", range:"all", q:"", kids:"", groups:new Set(), cats:new Set(), srcs:new Set(), zones:new Set(), month:null};
 const $ = s => document.querySelector(s);
 const favKey = e => (e.url||e.title)+"|"+e.start+"|"+(e.time||"");
 let FAV = new Set();
@@ -203,6 +204,7 @@ function chipRow(el, key, values, colorFn){
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
 function match(e){
   if(st.groups.size && !(st.groups.has(e.group) || (st.groups.has("Bambini") && e.kids) || (st.groups.has("Gratis") && e.free) || (st.groups.has("Preferiti") && FAV.has(favKey(e))))) return false;
+  if(st.zones.size && !st.zones.has(e.zone||"Non indicata")) return false;
   if(st.cats.size && !st.cats.has(e.cat)) return false;
   if(st.srcs.size && !st.srcs.has(e.source)) return false;
   if(st.q){const q=st.q.toLowerCase(); if(!(e.title+" "+e.venue+" "+e.source+" "+e.cat).toLowerCase().includes(q)) return false;}
@@ -274,12 +276,13 @@ function render(){
   const all=DATA.filter(match);
   const short=all.filter(e=>!isLong(e)), long=all.filter(isLong);
   chipRow($("#groups"),"groups",["Preferiti","Better","Concerti","Teatro","Cinema","Mostre e visite","Planetario","Feste","Corsi","Volontariato","Bambini","Gratis","Altro"],g=>GROUP_COL[g]);
+  chipRow($("#zones"),"zones",["Centro","Nord","Est","Sud","Ovest","Fuori Milano","Non indicata"].filter(z=>DATA.some(e=>(e.zone||"Non indicata")===z)));
   chipRow($("#cats"),"cats",[...new Set(DATA.map(e=>e.cat))].sort());
   chipRow($("#srcs"),"srcs",[...new Set(DATA.map(e=>e.source))]);
   const [from,to]=rangeBounds(); const inRange=short.filter(e=>e.start<=to&&e.end>=from);
   const wkEnd=iso(new Date(pd(today).getTime()+6*864e5));
   $("#stats").innerHTML=`<span><b>${inRange.length}</b>eventi nel periodo</span>`;
-  const nAdv=st.cats.size+st.srcs.size; $("#advN").textContent=nAdv?`· ${nAdv} attivi`:"";
+  const nAdv=st.zones.size+st.cats.size+st.srcs.size; $("#advN").textContent=nAdv?`· ${nAdv} attivi`:"";
   $("#main").innerHTML = st.view==="agenda" ? renderAgenda(short) : renderMonth(short);
   $("#range").classList.toggle("off",st.view!=="agenda");
   if(st.view==="month"){

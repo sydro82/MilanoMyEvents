@@ -120,6 +120,18 @@ def min_price(p):
     return min(nums) if nums else None
 
 
+ZONES = json.load(open(os.path.join(ROOT, "data", "zones.json"), encoding="utf-8"))
+ZONE_ORDER = ["Fuori Milano", "Centro", "Nord", "Est", "Sud", "Ovest"]  # Fuori Milano prima: vince su parole chiave generiche
+
+
+def zone_for(e):
+    v = (e.get("venue") or "").lower()
+    for z in ZONE_ORDER:
+        if any(k in v for k in ZONES[z]):
+            return z
+    return "Non indicata"
+
+
 def load():
     events, counts = [], {}
     for path in sorted(glob.glob(os.path.join(ROOT, "data", "sources", "*.json"))):
@@ -144,6 +156,8 @@ def load():
                 e["kids"] = kids_for(e)
             if "free" not in e:
                 e["free"] = free_for(e)
+            if not e.get("zone"):
+                e["zone"] = zone_for(e)
         if key == "corte-dei-miracoli":  # orari < 16:30 = errore del calendario del sito (8:00-17:00)
             for e in data:
                 if e.get("time") and e["time"] < "16:30":
