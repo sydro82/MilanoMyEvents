@@ -58,5 +58,29 @@
   "url": "https://experience.regione.lombardia.it/it/i-segreti-di-stradivari",
   "note": "Fabrizio von Arx al violino Stradivari \"The Angel\" (1720) e Antonio Valentino al pianoforte. Ingresso dalle 17:15, prenotazione sul link",
   "cat": "Concerto"
+ },
+ {
+  "title": "Lombardia, il luogo dell'anima – mostra di Antonio Pedretti",
+  "start": "2026-12-11",
+  "end": "2027-01-02",
+  "time": "10:00",
+  "end_time": "19:00",
+  "venue": "Palazzo Lombardia, piazza Città di Lombardia 1",
+  "price": "",
+  "url": "https://experience.regione.lombardia.it/it/lombardia-il-luogo-dellanima",
+  "note": "Mostra a Palazzo Lombardia (Regione Lombardia)",
+  "cat": "Mostra"
+ },
+ {
+  "title": "La leggenda del saggio Artabàn – racconto musicale natalizio",
+  "start": "2026-12-17",
+  "end": "2026-12-17",
+  "time": "18:30",
+  "end_time": "20:00",
+  "venue": "Palazzo Lombardia, piazza Città di Lombardia 1",
+  "price": "",
+  "url": "https://experience.regione.lombardia.it/it/la-leggenda-del-saggio-artab-n",
+  "note": "Coro di voci bianche, narratore e pianoforte",
+  "cat": "Concerto"
  }
 ]

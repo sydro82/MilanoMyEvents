@@ -556,5 +556,29 @@
   "note": "",
   "kids": "adatto",
   "free": true
+ },
+ {
+  "title": "L'ultima goccia: mostra sulla crisi idrica al Museo di Storia Naturale",
+  "start": "2026-11-25",
+  "end": "2027-03-21",
+  "time": "10:00",
+  "end_time": "17:30",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1912_lultima-goccia-una-mostra-sulla-crisi-idrica-con-una-giraffa-alta-cinque-metri-al-museo-di-storia-naturale",
+  "note": "",
+  "cat": "Mostra"
+ },
+ {
+  "title": "Natale nei Borghi: visite guidate gratuite a 20 luoghi storici",
+  "start": "2026-12-12",
+  "end": "2027-01-03",
+  "time": "",
+  "end_time": "",
+  "venue": "Milano",
+  "price": "Gratis / low cost",
+  "url": "https://www.milanodascrocco.com/evento.php?nome=1911_natale-a-milano-2026-torna-natale-nei-borghi-con-visite-guidate-gratuite-alla-scoperta-di-20-luoghi-storici-della-citta",
+  "note": "",
+  "cat": "Natale"
  }
 ]

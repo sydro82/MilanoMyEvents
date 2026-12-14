@@ -121,5 +121,41 @@
   "url": "https://www.eventbrite.it/e/laboratorio-di-acquerello-tickets-2004581162218",
   "note": "Prenotazione su Eventbrite",
   "cat": "Laboratorio"
+ },
+ {
+  "title": "Be-COMING | La strada verso casa",
+  "start": "2026-12-15",
+  "end": "2026-12-15",
+  "time": "20:00",
+  "end_time": "21:30",
+  "venue": "Cascina Cuccagna, via Cuccagna 2/4",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/be-coming-la-strada-verso-casa-tickets-2006252745970",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Incontro"
+ },
+ {
+  "title": "Mamma, mi racconti una favola? – spettacolo teatrale",
+  "start": "2026-12-16",
+  "end": "2026-12-16",
+  "time": "21:00",
+  "end_time": "22:00",
+  "venue": "Cascina Cuccagna, via Cuccagna 2/4",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/mamma-mi-racconti-una-favola-spettacolo-teatrale-tickets-2005772752296",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Teatro"
+ },
+ {
+  "title": "Salotto Cuccagna – Harry Potter e il potere delle comfort stories",
+  "start": "2026-12-17",
+  "end": "2026-12-17",
+  "time": "19:30",
+  "end_time": "21:00",
+  "venue": "Cascina Cuccagna, via Cuccagna 2/4",
+  "price": "Gratuito",
+  "url": "https://www.eventbrite.it/e/salotto-cuccagna-harry-potter-e-il-potere-delle-comfort-stories-tickets-2006369117039",
+  "note": "Prenotazione su Eventbrite",
+  "cat": "Incontro"
  }
 ]
