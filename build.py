@@ -62,6 +62,7 @@ SOURCES = {
     "mpa": ("Milano Painting Academy", "Corsi", True),
     "art-and-wine": ("Art and Wine Lab Milano", "Altro", True),
     "ostello-bello": ("Ostello Bello (Centrale e Duomo)", "Altro", True),
+    "puntello":      ("Puntello", "Altro", True),
     "spazio-bacca": ("spazioBACCA", "Altro", True),
     "ekadea": ("EKADEA Studio", "Altro", True),
     "hangar-bicocca": ("Pirelli HangarBicocca", "Mostre e visite", True),

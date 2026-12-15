@@ -1,6 +1,6 @@
 {
- "snapshot": "2026-12-14",
- "updated": "14 dicembre 2026, 12:40",
+ "snapshot": "2026-12-15",
+ "updated": "15 dicembre 2026, 16:30",
  "sources": [
   {
    "name": "Corte dei Miracoli",
@@ -288,6 +288,12 @@
    "name": "Pirelli HangarBicocca",
    "url": "https://pirellihangarbicocca.org/",
    "status": "OK · 4",
+   "cls": "ok"
+  },
+  {
+   "name": "Puntello",
+   "url": "https://puntello.org/",
+   "status": "OK · 24",
    "cls": "ok"
   }
  ]

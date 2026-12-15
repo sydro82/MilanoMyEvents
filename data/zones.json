@@ -6,10 +6,12 @@
   "segrate",
   "idroscalo",
   "vignate",
-  "monza",
+  ", monza",
   "carro social club",
   "sesto san giovanni",
-  "circolo agor"
+  "circolo agor",
+  "csa baraonda",
+  "(monza)"
  ],
  "Centro": [
   "planetario",
@@ -45,7 +47,10 @@
   "unacosa",
   "spaziobacca",
   "biblioteca parco sempione",
-  "biblioteca sormani"
+  "biblioteca sormani",
+  "lume, viale vittorio veneto",
+  "dogana occupata",
+  "auletta occupata"
  ],
  "Nord": [
   "alcatraz",
@@ -77,7 +82,11 @@
   "biblioteca cassina anna",
   "biblioteca crescenzago",
   "biblioteca niguarda",
-  "biblioteca zara"
+  "biblioteca zara",
+  "coa t28",
+  "viale monza 255",
+  "piano terra, via federico confalonieri",
+  "villa occupata"
  ],
  "Est": [
   "bachelite",
@@ -104,7 +113,8 @@
   "biblioteca lambrate",
   "biblioteca venezia",
   "mercato del suffragio",
-  "onest, via gerolamo turroni"
+  "onest, via gerolamo turroni",
+  "piazza durante"
  ],
  "Sud": [
   "10gradinord",
@@ -129,7 +139,9 @@
   "biblioteca fra cristoforo",
   "biblioteca sant'ambrogio",
   "biblioteca tibaldi",
-  "libreria libraccio, viale romolo"
+  "libreria libraccio, viale romolo",
+  "cox18",
+  "flora et labora"
  ],
  "Ovest": [
   "club dept 184",
@@ -148,6 +160,9 @@
   "biblioteca quarto oggiaro",
   "biblioteca sicilia",
   "biblioteca villapizzone",
-  "osteria del jazz"
+  "osteria del jazz",
+  "cascina torchiera",
+  "spazio di mutuo soccorso",
+  "centro sociale cantiere"
  ]
 }
