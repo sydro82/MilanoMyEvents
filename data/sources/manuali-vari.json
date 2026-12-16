@@ -51,5 +51,17 @@
   "note": "Non si prendono prenotazioni",
   "cat": "Concerto",
   "group": "Concerti"
+ },
+ {
+  "title": "Cena degli Avanzi – la cena di Natale con la seconda famiglia",
+  "start": "2026-12-25",
+  "end": "2026-12-25",
+  "time": "20:00",
+  "end_time": "",
+  "venue": "Lato B, viale Pasubio 14 (M2 Garibaldi, Monumentale)",
+  "price": "Gratuito",
+  "url": "https://www.instagram.com/latobmilano/",
+  "note": "Porta gli avanzi da condividere · tessera ARCI obbligatoria · dalla locandina Instagram di Lato B",
+  "cat": "Socialità"
  }
 ]
