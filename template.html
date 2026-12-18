@@ -137,7 +137,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <body>
 <header>
   <h1 class="brand"><img src="logo.png" alt="MME" width="44" height="44">Milano My Events</h1>
-  <div class="sub">Concerti, ritrovi ed eventi unificati dalle tue fonti · aggiornato il <span id="upd"></span></div>
+  <div class="sub"><b id="tot"></b> eventi in programma</div>
   <div class="actions"><button id="favbtn" class="tbtn" aria-pressed="false"><span class="st">★</span> Preferiti</button><button id="zonebtn" class="tbtn" aria-expanded="false">📍 Zona</button><button class="sharebtn" aria-label="Condividi" title="Condividi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button><button id="qbtn" class="sharebtn" aria-label="Cerca" title="Cerca"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button></div><div id="zonepanel" hidden><div class="lbl">Zona</div><div class="chips" id="zones"></div></div>
   <input type="search" id="q" class="hsearch" placeholder="Cerca artista, luogo, titolo…" hidden>
 </header>
@@ -193,7 +193,7 @@ const fmtD = (s,opt) => pd(s).toLocaleDateString("it-IT",opt);
 let today = iso(new Date());
 if (today < META.snapshot) today = META.snapshot;
 st.month = today.slice(0,7);
-$("#upd").textContent = META.updated;
+$("#tot").textContent = DATA.length;
 
 function chipRow(el, key, values, colorFn){
   el.innerHTML = "";
